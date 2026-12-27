@@ -38,10 +38,26 @@ panic = "abort"
 [package.metadata.android]
 package = "com.kenktra.darksoulstrilogieguide"
 label = "DS Guide Platine"
-version_code = 3
 build_targets = ["aarch64-linux-android"]
-fullscreen = true
+resources = "res"
 
 [package.metadata.android.sdk]
 min_sdk_version = 24
 target_sdk_version = 35
+
+[package.metadata.android.application]
+theme = "@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen"
+icon = "@mipmap/ic_launcher"
+debuggable = false
+
+[[package.metadata.android.application.activity]]
+name = "android.app.NativeActivity"
+exported = true
+
+[[package.metadata.android.application.activity.meta_data]]
+name = "android.app.lib_name"
+value = "dark_souls_trilogie_guide"
+
+[[package.metadata.android.application.activity.intent_filter]]
+actions = ["android.intent.action.MAIN"]
+categories = ["android.intent.category.LAUNCHER"]

@@ -134,6 +134,15 @@ jobs:
             echo "HAS_RELEASE_KEY=false" >> $GITHUB_ENV
           fi
 
+      - name: Cache Cargo Android
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target/aarch64-linux-android
+          key: android-cargo-${{ hashFiles('**/Cargo.toml') }}
+
       - name: Compiler l'APK Release arm64-v8a
         run: cargo apk2 build --target aarch64-linux-android --lib --release
 
@@ -144,7 +153,12 @@ jobs:
           KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           mkdir -p dist-android
-          APK_IN=$(ls target/release/apk/*.apk | head -n 1)
+          APK_IN=$(find target -name "*.apk" -type f | head -n 1)
+          if [ -z "$APK_IN" ]; then
+            echo "ERREUR: aucun APK trouvé sous target/"
+            exit 1
+          fi
+          echo "APK trouvé : $APK_IN"
           if [ "$HAS_RELEASE_KEY" = "true" ]; then
             "${ANDROID_HOME}/build-tools/35.0.0/zipalign" -f -v 4 "$APK_IN" dist-android/aligned.apk >/dev/null
             "${ANDROID_HOME}/build-tools/35.0.0/apksigner" sign \
