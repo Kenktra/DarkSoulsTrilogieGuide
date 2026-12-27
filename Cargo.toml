@@ -1,6 +1,6 @@
 [package]
 name = "dark-souls-trilogie-guide"
-version = "0.1.0"
+version = "0.3.0"
 edition = "2024"
 description = "Guide pratique hors ligne et anti-spoil pour le platine de la trilogie Dark Souls (PS4/PS5)"
 license = "LicenseRef-Slint-Royalty-free-2.0"
@@ -38,8 +38,7 @@ panic = "abort"
 [package.metadata.android]
 package = "com.kenktra.darksoulstrilogieguide"
 label = "DS Guide Platine"
-version_code = 1
-version_name = "0.1.0"
+version_code = 3
 build_targets = ["aarch64-linux-android"]
 fullscreen = true
 
