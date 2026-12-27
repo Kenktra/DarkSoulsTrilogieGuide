@@ -2,7 +2,7 @@
 
 Application **Rust + Slint** ultra-légère, **100 % hors ligne**, **sans pub ni traçage**, et **zéro spoil par défaut** pour suivre le platine, les builds, les prévisions et l'histoire de la trilogie *Dark Souls* (pack *Dark Souls Trilogy* sur PS4/PS5).
 
-> **État actuel (jalon 2)** : **Dark Souls Remastered (41 trophées)** et **Dark Souls II: Scholar of the First Sin (38 trophées, 3 DLC obligatoires inclus)** sont intégrés en entier. **Dark Souls III** sera ajouté après ta validation de DS1/DS2 et le test d'installation sur téléphone Samsung Android.
+> **État actuel (Trilogie complète — v0.3.0)** : **Dark Souls Remastered (41 trophées)**, **Dark Souls II: Scholar of the First Sin (38 trophées, 3 DLC obligatoires)** et **Dark Souls III: The Fire Fades Edition (43 trophées)** sont tous intégrés et validés (122 trophées au total, 100 % hors ligne).
 
 ## Ce que fait l'application
 

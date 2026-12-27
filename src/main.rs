@@ -10,13 +10,17 @@ fn main() {
             .expect("Échec validation des données DS1");
         let ds2 = dark_souls_trilogie_guide::data_loader::load_game("ds2")
             .expect("Échec validation des données DS2");
+        let ds3 = dark_souls_trilogie_guide::data_loader::load_game("ds3")
+            .expect("Échec validation des données DS3");
         let elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
         println!(
-            "SMOKE_OK ds1_trophies={} ds1_zones={} ds2_trophies={} ds2_zones={} load_ms={:.3}",
+            "SMOKE_OK ds1_trophies={} ds1_zones={} ds2_trophies={} ds2_zones={} ds3_trophies={} ds3_zones={} load_ms={:.3}",
             ds1.trophies.len(),
             ds1.zones.len(),
             ds2.trophies.len(),
             ds2.zones.len(),
+            ds3.trophies.len(),
+            ds3.zones.len(),
             elapsed_ms
         );
         return;

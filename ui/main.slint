@@ -249,9 +249,9 @@ export component AppWindow inherits Window {
                     }
                     TouchButton {
                         horizontal-stretch: 1;
-                        label: "DS3 (bientôt)";
+                        label: "Dark Souls 3";
                         min_h: 34px;
-                        fg_color: Theme.text_muted;
+                        active: root.selected_game == "ds3";
                         clicked => { root.select_game("ds3"); }
                     }
                 }
@@ -868,7 +868,7 @@ export component AppWindow inherits Window {
                             spacing: 6px;
                             Text { text: root.reliability_report; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
                             Text { text: "Raccourcis PC (C1) : Ctrl+Z = Annuler | Échap = Retour | M = Tout masquer."; color: Theme.info; font-size: 11px; wrap: word-wrap; }
-                            Text { text: "DS1 & DS2 intégrés — DS3 volontairement en attente de ta validation et du test Android."; color: Theme.accent; font-size: 11px; wrap: word-wrap; }
+                            Text { text: "Trilogie complète intégrée (DS1, DS2 SotFS, DS3 Fire Fades) — données séparées et hors ligne."; color: Theme.ok; font-size: 11px; wrap: word-wrap; }
                             Text { text: "Interface réalisée avec Slint (LicenseRef-Slint-Royalty-free-2.0) — logique 100 % Rust — 0 télémétrie, 0 pub, 0 serveur."; color: Theme.text_muted; font-size: 11px; wrap: word-wrap; }
                         }
                     }

@@ -29,6 +29,7 @@ impl AppRuntime {
         let store = StateStore::new(&data_dir);
         let initial_game = match store.state.selected_game.as_str() {
             "ds2" => "ds2",
+            "ds3" => "ds3",
             _ => "ds1",
         };
         let data = load_game(initial_game)?;

@@ -99,6 +99,12 @@ pub fn compute_progress_and_forecast(data: &GameData, state: &UserState) -> Prog
             "Ne libère pas le sorcier royal dans le manoir tardif et vérifie les 3 invocations survivantes avant de parler aux PNJ de fin de quête.".to_string(),
             "Les Ascètes de feu ne débloquent PAS l'inventaire NG++ du marchand fantôme du château : il faut atteindre le vrai NG++.".to_string(),
         ],
+        "ds3" => vec![
+            "Les 2 extensions DLC de DS3 ne sont PAS requises pour le platine.".to_string(),
+            "3 cycles (NG, NG+, NG++) sont requis pour les 107 anneaux (+1, +2, +3) et les 3 fins.".to_string(),
+            "Ne vends aucun anneau et répartis les 2 quêtes PNJ conflictuelles entre NG et NG+.".to_string(),
+            "Prévois de l'équipement de Découverte d'objets (ou un ami en ligne pour les médailles et vertèbres) pour accélérer les serments.".to_string(),
+        ],
         _ => vec![
             "Garde TOUTES les âmes de boss (notamment l'âme à utiliser 3 fois sur NG / NG+ / NG++).".to_string(),
             "Conserve une épée droite brisée (ou garde d'épée) et prépare les armes de base en +10 avant de finir le NG.".to_string(),

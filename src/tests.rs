@@ -26,8 +26,16 @@ fn ds1_data_integrity_and_exact_trophy_counts() {
     assert_eq!(ds2.trophies.iter().filter(|t| t.grade == "bronze").count(), 12);
     assert_eq!(ds2.zones.len(), 20);
     assert_eq!(ds2.zones.iter().filter(|z| z.is_dlc).count(), 3);
-    // Vérifie que DS3 refuse proprement (pas de fausses données !)
-    assert!(load_game("ds3").is_err());
+    // Vérifie que DS3 se charge avec exactitude (43 trophées, 1 P / 3 O / 13 A / 26 B, 12 zones)
+    let ds3 = load_game("ds3").expect("DS3 doit se charger et passer toutes les validations");
+    assert_eq!(ds3.trophies.len(), 43);
+    assert_eq!(ds3.trophies.iter().filter(|t| t.grade == "platine").count(), 1);
+    assert_eq!(ds3.trophies.iter().filter(|t| t.grade == "or").count(), 3);
+    assert_eq!(ds3.trophies.iter().filter(|t| t.grade == "argent").count(), 13);
+    assert_eq!(ds3.trophies.iter().filter(|t| t.grade == "bronze").count(), 26);
+    assert_eq!(ds3.zones.len(), 12);
+    // Vérifie qu'un identifiant inconnu renvoie bien une erreur propre
+    assert!(load_game("ds99").is_err());
 }
 
 #[test]
