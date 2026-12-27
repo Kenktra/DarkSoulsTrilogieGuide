@@ -92,12 +92,20 @@ pub fn compute_progress_and_forecast(data: &GameData, state: &UserState) -> Prog
         })
         .collect();
 
-    let mut prep_ahead = vec![
-        "Garde TOUTES les âmes de boss (notamment l'âme à utiliser 3 fois sur NG / NG+ / NG++).".to_string(),
-        "Conserve une épée droite brisée (ou garde d'épée) et prépare les armes de base en +10 avant de finir le NG.".to_string(),
-        "Prépare 15 en Intelligence pour la progression d'un vendeur de sorcellerie (ou 25 en Foi pour un serment, -5 par boss aidé en ligne).".to_string(),
-    ];
-    if state.selected_cycle == 1 {
+    let mut prep_ahead = match data.meta.id.as_str() {
+        "ds2" => vec![
+            "Édition Scholar of the First Sin : les sorts des 3 DLC SONT OBLIGATOIRES pour les trophées de magie !".to_string(),
+            "Garde TOUTES les âmes de boss (notamment les 4 âmes NG+ des boss primordiaux et les 12 fragments d'âme du DLC 2).".to_string(),
+            "Ne libère pas le sorcier royal dans le manoir tardif et vérifie les 3 invocations survivantes avant de parler aux PNJ de fin de quête.".to_string(),
+            "Les Ascètes de feu ne débloquent PAS l'inventaire NG++ du marchand fantôme du château : il faut atteindre le vrai NG++.".to_string(),
+        ],
+        _ => vec![
+            "Garde TOUTES les âmes de boss (notamment l'âme à utiliser 3 fois sur NG / NG+ / NG++).".to_string(),
+            "Conserve une épée droite brisée (ou garde d'épée) et prépare les armes de base en +10 avant de finir le NG.".to_string(),
+            "Prépare 15 en Intelligence pour la progression d'un vendeur de sorcellerie (ou 25 en Foi pour un serment, -5 par boss aidé en ligne).".to_string(),
+        ],
+    };
+    if data.meta.id == "ds1" && state.selected_cycle == 1 {
         prep_ahead.push(
             "Économise les plaques rares (standard, blanche, bleue) : la copie de sauvegarde PS4/PS5 évite de tout refarmer.".to_string(),
         );

@@ -6,14 +6,17 @@ fn main() {
     // Mode diagnostic rapide de démarrage pour mesure réelle (zéro interface bloquante)
     if std::env::args().any(|a| a == "--smoke-check") {
         let t0 = std::time::Instant::now();
-        let data = dark_souls_trilogie_guide::data_loader::load_ds1()
+        let ds1 = dark_souls_trilogie_guide::data_loader::load_game("ds1")
             .expect("Échec validation des données DS1");
+        let ds2 = dark_souls_trilogie_guide::data_loader::load_game("ds2")
+            .expect("Échec validation des données DS2");
         let elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
         println!(
-            "SMOKE_OK game={} trophies={} zones={} load_ms={:.3}",
-            data.meta.id,
-            data.trophies.len(),
-            data.zones.len(),
+            "SMOKE_OK ds1_trophies={} ds1_zones={} ds2_trophies={} ds2_zones={} load_ms={:.3}",
+            ds1.trophies.len(),
+            ds1.zones.len(),
+            ds2.trophies.len(),
+            ds2.zones.len(),
             elapsed_ms
         );
         return;

@@ -15,6 +15,7 @@ export component AppWindow inherits Window {
 
     // État principal
     in-out property <string> current_screen: "guide";
+    in-out property <string> selected_game: "ds1";
     in-out property <bool> can_go_back: false;
     in-out property <bool> can_undo: false;
     in-out property <string> status_banner: "";
@@ -107,6 +108,7 @@ export component AppWindow inherits Window {
 
     // Callbacks Rust
     callback navigate(string);
+    callback select_game(string);
     callback go_back();
     callback undo_action();
     callback hide_all_spoilers();
@@ -225,6 +227,32 @@ export component AppWindow inherits Window {
                         stroke_color: Theme.danger;
                         fg_color: Theme.danger;
                         clicked => { root.hide_all_spoilers(); }
+                    }
+                }
+
+                // Sélecteur de jeu (DS1 / DS2 actifs, DS3 en attente)
+                HorizontalLayout {
+                    spacing: 6px;
+                    TouchButton {
+                        horizontal-stretch: 1;
+                        label: "Dark Souls 1";
+                        min_h: 34px;
+                        active: root.selected_game == "ds1";
+                        clicked => { root.select_game("ds1"); }
+                    }
+                    TouchButton {
+                        horizontal-stretch: 1;
+                        label: "Dark Souls 2";
+                        min_h: 34px;
+                        active: root.selected_game == "ds2";
+                        clicked => { root.select_game("ds2"); }
+                    }
+                    TouchButton {
+                        horizontal-stretch: 1;
+                        label: "DS3 (bientôt)";
+                        min_h: 34px;
+                        fg_color: Theme.text_muted;
+                        clicked => { root.select_game("ds3"); }
                     }
                 }
 
@@ -421,7 +449,7 @@ export component AppWindow inherits Window {
                 // ===== ÉCRAN 2 : TROPHÉES =====
                 if root.current_screen == "trophies" : VerticalLayout {
                     spacing: 10px;
-                    SectionBanner { title: "Progression Trophées (DS1 — 41 officiels PS4/PS5)"; }
+                    SectionBanner { title: "Progression Trophées (" + root.game_label + ")"; }
                     Text {
                         text: "Coche les trophées déjà obtenus : l'appli adapte automatiquement ce qui peut être démasqué et recalcule le temps restant estimé.";
                         color: Theme.text_muted;
@@ -545,6 +573,7 @@ export component AppWindow inherits Window {
                                 spacing: 6px;
                                 VerticalLayout { horizontal-stretch: 1; Text { text: "FOR"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_str; } }
                                 VerticalLayout { horizontal-stretch: 1; Text { text: "DEX"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_dex; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "RES/ADP"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_res; } }
                                 VerticalLayout { horizontal-stretch: 1; Text { text: "INT"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_int; } }
                                 VerticalLayout { horizontal-stretch: 1; Text { text: "FOI"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_fai; } }
                             }
@@ -839,7 +868,7 @@ export component AppWindow inherits Window {
                             spacing: 6px;
                             Text { text: root.reliability_report; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
                             Text { text: "Raccourcis PC (C1) : Ctrl+Z = Annuler | Échap = Retour | M = Tout masquer."; color: Theme.info; font-size: 11px; wrap: word-wrap; }
-                            Text { text: "DS2 & DS3 : volontairement en attente de validation de DS1 et du test Android."; color: Theme.accent; font-size: 11px; wrap: word-wrap; }
+                            Text { text: "DS1 & DS2 intégrés — DS3 volontairement en attente de ta validation et du test Android."; color: Theme.accent; font-size: 11px; wrap: word-wrap; }
                             Text { text: "Interface réalisée avec Slint (LicenseRef-Slint-Royalty-free-2.0) — logique 100 % Rust — 0 télémétrie, 0 pub, 0 serveur."; color: Theme.text_muted; font-size: 11px; wrap: word-wrap; }
                         }
                     }

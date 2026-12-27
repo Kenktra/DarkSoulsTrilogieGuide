@@ -184,6 +184,8 @@ fn stat_value_for_label(input: &BuildInput, label: &str) -> u16 {
         input.int_stat
     } else if l.contains("FOI") || l.contains("FAI") {
         input.fai
+    } else if l.contains("ADP") || l.contains("RES") {
+        input.res
     } else {
         input.level
     }

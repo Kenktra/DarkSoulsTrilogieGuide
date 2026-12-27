@@ -1,5 +1,5 @@
 use crate::build_advisor::compute_build_advice;
-use crate::data_loader::load_ds1;
+use crate::data_loader::load_game;
 use crate::lore_engine::{build_recap_so_far, is_entry_unlocked_safe, unlocked_glossary};
 use crate::models::{ChecklistItem, GameData, SourceRef, UserState};
 use crate::planner::compute_progress_and_forecast;
@@ -26,8 +26,12 @@ struct AppRuntime {
 
 impl AppRuntime {
     fn new(data_dir: PathBuf) -> Result<Self, String> {
-        let data = load_ds1()?;
         let store = StateStore::new(&data_dir);
+        let initial_game = match store.state.selected_game.as_str() {
+            "ds2" => "ds2",
+            _ => "ds1",
+        };
+        let data = load_game(initial_game)?;
         let initial_screen = if store.state.last_screen.is_empty() {
             "guide".to_string()
         } else {
@@ -56,6 +60,7 @@ impl AppRuntime {
     fn sync_ui(&self, ui: &AppWindow) {
         let state = &self.store.state;
         ui.set_current_screen(self.current_screen().into());
+        ui.set_selected_game(state.selected_game.clone().into());
         ui.set_can_go_back(self.screen_stack.len() > 1);
         ui.set_can_undo(self.store.can_undo());
         ui.set_game_label(format!("{} (PS4/PS5)", self.data.meta.title).into());
@@ -561,6 +566,32 @@ pub fn attach_and_run(ui: &AppWindow, data_dir: PathBuf) -> Result<(), String> {
             }
         }
     };
+
+    // Sélection du jeu (DS1 / DS2 — DS3 bloqué proprement en attente de validation)
+    {
+        let rt_c = rt.clone();
+        let ui_w = ui.as_weak();
+        ui.on_select_game(move |gid: SharedString| {
+            if let Some(u) = ui_w.upgrade() {
+                let mut r = rt_c.borrow_mut();
+                match load_game(&gid) {
+                    Ok(new_data) => {
+                        r.store.state.selected_game = gid.to_string();
+                        r.store.state.selected_zone_id = new_data.zones[0].id.clone();
+                        r.data = new_data;
+                        r.spoilers.hide_all();
+                        r.trophy_levels.clear();
+                        let _ = r.store.save();
+                        u.set_status_banner(format!("Jeu sélectionné : {}.", r.data.meta.title).into());
+                    }
+                    Err(msg) => {
+                        u.set_status_banner(msg.into());
+                    }
+                }
+                r.sync_ui(&u);
+            }
+        });
+    }
 
     // Navigation & pile Retour (Android + PC Échap)
     {

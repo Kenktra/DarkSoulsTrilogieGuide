@@ -17,8 +17,16 @@ fn ds1_data_integrity_and_exact_trophy_counts() {
     assert_eq!(data.trophies.iter().filter(|t| t.grade == "bronze").count(), 18);
     assert_eq!(data.zones.len(), 18);
     assert!(data.planning.boss_souls.len() >= 8);
-    // Vérifie que DS2 et DS3 refusent proprement (pas de fausses données !)
-    assert!(load_game("ds2").is_err());
+    // Vérifie que DS2 se charge avec exactitude (38 trophées SotFS, 1 P / 2 O / 23 A / 12 B, 20 zones dont 3 DLC)
+    let ds2 = load_game("ds2").expect("DS2 doit se charger et passer toutes les validations");
+    assert_eq!(ds2.trophies.len(), 38);
+    assert_eq!(ds2.trophies.iter().filter(|t| t.grade == "platine").count(), 1);
+    assert_eq!(ds2.trophies.iter().filter(|t| t.grade == "or").count(), 2);
+    assert_eq!(ds2.trophies.iter().filter(|t| t.grade == "argent").count(), 23);
+    assert_eq!(ds2.trophies.iter().filter(|t| t.grade == "bronze").count(), 12);
+    assert_eq!(ds2.zones.len(), 20);
+    assert_eq!(ds2.zones.iter().filter(|z| z.is_dlc).count(), 3);
+    // Vérifie que DS3 refuse proprement (pas de fausses données !)
     assert!(load_game("ds3").is_err());
 }
 

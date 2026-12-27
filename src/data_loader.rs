@@ -9,6 +9,13 @@ const DS1_BUILDS_JSON: &str = include_str!("../data/ds1/builds.json");
 const DS1_PLANNING_JSON: &str = include_str!("../data/ds1/planning.json");
 const DS1_LORE_JSON: &str = include_str!("../data/ds1/lore.json");
 
+const DS2_META_JSON: &str = include_str!("../data/ds2/meta.json");
+const DS2_TROPHIES_JSON: &str = include_str!("../data/ds2/trophies.json");
+const DS2_ZONES_JSON: &str = include_str!("../data/ds2/zones.json");
+const DS2_BUILDS_JSON: &str = include_str!("../data/ds2/builds.json");
+const DS2_PLANNING_JSON: &str = include_str!("../data/ds2/planning.json");
+const DS2_LORE_JSON: &str = include_str!("../data/ds2/lore.json");
+
 #[derive(serde::Deserialize)]
 struct TrophiesWrapper {
     trophies: Vec<TrophyDef>,
@@ -22,10 +29,36 @@ struct ZonesWrapper {
 pub fn load_game(game_id: &str) -> Result<GameData, String> {
     match game_id {
         "ds1" => load_ds1(),
-        "ds2" => Err("Dark Souls 2 n'est pas encore intégré : en attente de validation de DS1 et du test Android.".to_string()),
+        "ds2" => load_ds2(),
         "ds3" => Err("Dark Souls 3 n'est pas encore intégré : en attente de validation de DS1 et DS2.".to_string()),
         other => Err(format!("Jeu inconnu : {other}")),
     }
+}
+
+pub fn load_ds2() -> Result<GameData, String> {
+    let meta: GameMeta =
+        serde_json::from_str(DS2_META_JSON).map_err(|e| format!("Erreur meta.json DS2 : {e}"))?;
+    let trophies: TrophiesWrapper = serde_json::from_str(DS2_TROPHIES_JSON)
+        .map_err(|e| format!("Erreur trophies.json DS2 : {e}"))?;
+    let zones: ZonesWrapper =
+        serde_json::from_str(DS2_ZONES_JSON).map_err(|e| format!("Erreur zones.json DS2 : {e}"))?;
+    let builds: BuildsData = serde_json::from_str(DS2_BUILDS_JSON)
+        .map_err(|e| format!("Erreur builds.json DS2 : {e}"))?;
+    let planning: PlanningData = serde_json::from_str(DS2_PLANNING_JSON)
+        .map_err(|e| format!("Erreur planning.json DS2 : {e}"))?;
+    let lore: LoreData =
+        serde_json::from_str(DS2_LORE_JSON).map_err(|e| format!("Erreur lore.json DS2 : {e}"))?;
+
+    let data = GameData {
+        meta,
+        trophies: trophies.trophies,
+        zones: zones.zones,
+        builds,
+        planning,
+        lore,
+    };
+    validate_game_data(&data)?;
+    Ok(data)
 }
 
 pub fn load_ds1() -> Result<GameData, String> {
