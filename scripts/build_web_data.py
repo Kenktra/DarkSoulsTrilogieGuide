@@ -520,6 +520,337 @@ DS2_MAPS = {
     }
 }
 
+FEX_DS3 = "https://darksouls3.wiki.fextralife.com/Game+Progress+Route"
+WIK_DS3_T = "https://darksouls3.wikidot.com/trophies"
+WIK_DS3_C = "https://darksouls3.wikidot.com/covenants"
+WIK_DS3_G = "https://darksouls3.wikidot.com/gestures"
+WIK_DS3_R = "https://darksouls3.wikidot.com/rings"
+
+DS3_SRC = [
+    {"label": "Wikidot DS3 — Trophies", "url": WIK_DS3_T, "status": "verifie"},
+    {"label": "Fextralife DS3 — Game Progress Route", "url": FEX_DS3, "status": "verifie"},
+]
+
+DS3_MAPS = {
+    "ds3_zone_01": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : arène tutoriel et sanctuaire/toit). Positions logiques vérifiées sur Wikidot DS3 & Fextralife DS3.",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Firelink+Shrine",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Cimetière & Arène",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 32, "w": 26, "h": 28, "lbl": "Feu départ"},
+                    {"t": "rect", "x": 50, "y": 28, "w": 34, "h": 34, "lbl": "Arène boss 1"}
+                ],
+                "pins": [
+                    pin(1, "fire", 29, 46, "Premier feu", "Cimetière des cendres (trophée Bronze)", "Impossible à rater.", WIK_DS3_T, "Allée de départ", True, DS3_SRC, "ds3_z1_todo_1"),
+                    pin(2, "danger", 67, 45, "Boss tutoriel", "Iudex Gundyr", "Reste collé derrière lui ; ouvre le hub.", WIK_DS3_T, "Arène circulaire", True, DS3_SRC, "ds3_z1_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Sanctuaire & Toit",
+                "shapes": [
+                    {"t": "rect", "x": 20, "y": 30, "w": 38, "h": 34, "lbl": "5 trônes & PNJ"},
+                    {"t": "rect", "x": 64, "y": 26, "w": 24, "h": 36, "lbl": "Toit / Nid"}
+                ],
+                "pins": [
+                    pin(1, "npc", 39, 47, "Forgeron & alliés", "Andre (geste Hurrah), Hawkwood (Collapse), Ludleth (transposition)", "Pense à parler deux fois au forgeron.", WIK_DS3_G, "Intérieur du sanctuaire", True, [{"label": "Wikidot DS3 — Gestures", "url": WIK_DS3_G, "status": "verifie"}, {"label": "Wikidot DS3 — Trophies", "url": WIK_DS3_T, "status": "verifie"}], "ds3_z1_todo_1"),
+                    pin(2, "item", 76, 44, "Fragment Estus + geste nid", "Échange un os du retour au nid sur le toit (geste Call Over)", "Accessible via la clé de la tour ou le saut depuis l'arbre.", WIK_DS3_G, "Toit extérieur du sanctuaire", True, DS3_SRC, "ds3_z1_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_02": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : remparts/prison et cathédrale basse/boss).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/High+Wall+of+Lothric",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Remparts & Prison",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 28, "w": 34, "h": 34, "lbl": "Tour haute"},
+                    {"t": "rect", "x": 56, "y": 28, "w": 28, "h": 34, "lbl": "Cellule basse"}
+                ],
+                "pins": [
+                    pin(1, "npc", 70, 45, "Voleur prisonnier", "Greirat (geste Curl Up après l'os)", "La clé de cellule est au niveau inférieur.", WIK_DS3_G, "Cellule fermée de la tour", True, DS3_SRC, "ds3_z2_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Cathédrale & Boss",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 28, "h": 30, "lbl": "Prêtresse (Serment)"},
+                    {"t": "rect", "x": 54, "y": 30, "w": 30, "h": 30, "lbl": "Arène porte"}
+                ],
+                "pins": [
+                    pin(1, "npc", 30, 45, "Serment 2", "Emma — Voie bleue (bannière + insigne)", "Parle-lui face à l'escalier.", WIK_DS3_C, "Petite église haute", True, DS3_SRC, "ds3_t_cov_wob"),
+                    pin(2, "danger", 69, 45, "Boss zone 2", "Vordt (garde son âme pour un anneau !)", "Glisse-toi sous son ventre.", WIK_DS3_T, "Cour face au pont", True, DS3_SRC, "ds3_z2_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_03": {
+        "schematic_note": "Schéma non contractuel de la zone critique (2 niveaux : pont/PNJ et cage secrète/boss).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Undead+Settlement",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Pont & Village haut",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 28, "w": 24, "h": 32, "lbl": "Pont brisé"},
+                    {"t": "rect", "x": 42, "y": 24, "w": 22, "h": 36, "lbl": "Maisons / Sol"},
+                    {"t": "rect", "x": 70, "y": 28, "w": 20, "h": 32, "lbl": "Tour / Prêtresse"}
+                ],
+                "pins": [
+                    pin(1, "npc", 24, 44, "PÈLERIN RATABLE !", "Yoel de Londor (5 niveaux + geste AVANT le 1er seigneur)", "Point de départ de la fin C !", WIK_DS3_G, "Bout du pont brisé", True, DS3_SRC, "ds3_z3_alert_1"),
+                    pin(2, "item", 53, 42, "Insigne solaire + pyromancien", "Warrior of Sunlight (sous le plancher) + Cornyx (geste Welcome)", "Explore les maisons avant de descendre.", WIK_DS3_C, "Maisons du village", True, DS3_SRC, "ds3_t_cov_sun"),
+                    pin(3, "npc", 80, 44, "Prêtresse (geste Prayer)", "Irina (tomes divins uniquement pour sa bonne fin !)", "Dans l'égout/cellule vers la tour.", WIK_DS3_G, "Sous-sol près de la tour", True, DS3_SRC, "ds3_z3_alert_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Cage secrète & Boss",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 30, "h": 32, "lbl": "Ennemi à cage"},
+                    {"t": "rect", "x": 52, "y": 30, "w": 32, "h": 32, "lbl": "Arène arbre"}
+                ],
+                "pins": [
+                    pin(1, "danger", 31, 46, "SERMENT 6 RATABLE !", "Mound-makers — monte dans la cage AVANT de battre le boss !", "Apporte 30 vertèbres plus tard pour la pyromancie Warmth.", WIK_DS3_C, "Cour derrière les toits", True, DS3_SRC, "ds3_z3_alert_1"),
+                    pin(2, "danger", 68, 46, "Boss optionnel indispensable", "Curse-rotted Greatwood (donne le fourneau de transposition !)", "Vise les sacs blancs.", WIK_DS3_T, "Cour effondrée du village", True, DS3_SRC, "ds3_t_b_tree")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_04": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : route des sacrifices et marais/1er Seigneur).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Farron+Keep",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Route des sacrifices",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 30, "h": 30, "lbl": "Ruines (serment)"},
+                    {"t": "rect", "x": 52, "y": 30, "w": 32, "h": 30, "lbl": "Fort & Mage"}
+                ],
+                "pins": [
+                    pin(1, "npc", 31, 45, "Serment 3 + voyageurs", "Horace (Blue Sentinels) + Anri", "Près du feu de la forteresse en ruines.", WIK_DS3_C, "Salle près du feu", True, DS3_SRC, "ds3_t_cov_blue"),
+                    pin(2, "npc", 68, 45, "Sorcier & Boss mage", "Orbeck (donne 1 parchemin vite !) + Crystal Sage (âme sort)", "Vise le mage violet en phase 2.", WIK_DS3_T, "Cour et ruines supérieures", True, DS3_SRC, "ds3_t_b_sage")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Marais & 1er Seigneur",
+                "shapes": [
+                    {"t": "rect", "x": 14, "y": 32, "w": 28, "h": 32, "lbl": "Tour du loup"},
+                    {"t": "rect", "x": 48, "y": 24, "w": 18, "h": 44, "lbl": "Marais (3 feux)"},
+                    {"t": "rect", "x": 72, "y": 30, "w": 20, "h": 32, "lbl": "Seigneur 1"}
+                ],
+                "pins": [
+                    pin(1, "npc", 28, 48, "Serment 7 + geste", "Watchdogs of Farron (geste Legion Etiquette)", "Monte la longue échelle centrale (30 herbes → Wolf Ring).", WIK_DS3_C, "Plateforme haute du marais", True, DS3_SRC, "ds3_t_cov_far"),
+                    pin(2, "item", 57, 46, "Cendres & Invocations", "Dreamchaser's Ashes (geste Sirris !) + Heysel (en NG+)", "Conflit PNJ : sécurise Sirris AVANT toute offrande à Rosaria !", WIK_DS3_G, "Secteur central du marais", True, DS3_SRC, "ds3_z4_alert_1"),
+                    pin(3, "danger", 82, 46, "1er Seigneur des Cendres", "Abyss Watchers (vérifie Yoel AVANT !)", "Invoque Gotthard / Londor pour les gestes.", WIK_DS3_T, "Grande porte en haut des escaliers", True, DS3_SRC, "ds3_z4_alert_1")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_05": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : nef/puits et balcon du serment).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Cathedral+of+the+Deep",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Nef, Puits & Boss",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 32, "w": 26, "h": 28, "lbl": "Puits chapelle"},
+                    {"t": "rect", "x": 50, "y": 26, "w": 34, "h": 36, "lbl": "Nef & Diacres"}
+                ],
+                "pins": [
+                    pin(1, "npc", 29, 46, "Chevalier dans le puits", "Siegward (geste Rejoice après retour de son armure)", "Achète son armure au marchand malicieux.", WIK_DS3_G, "Puits juste dehors de la chapelle", True, DS3_SRC, "ds3_z5_alert_1"),
+                    pin(2, "danger", 67, 44, "Boss prêtres", "Deacons of the Deep (âme sorcellerie + poupée d'accès)", "Frappe l'ennemi à lueur rouge.", WIK_DS3_T, "Autel central de la nef", True, DS3_SRC, "ds3_z5_alert_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Hauteur serment",
+                "shapes": [
+                    {"t": "rect", "x": 22, "y": 28, "w": 56, "h": 36, "lbl": "Chambre de serment (NE RIEN OFFRIR !)"}
+                ],
+                "pins": [
+                    pin(1, "danger", 50, 46, "SERMENT 5 (alerte conflit !)", "Rosaria's Fingers — prends l'insigne SANS offrir de langue !", "Une offrande casse définitivement la quête alliée (anneau Silvercat) jusqu'au cycle suivant.", WIK_DS3_C, "Chambre haute accessible par les chevrons", True, DS3_SRC, "ds3_t_cov_ros")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_06": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : catacombes et lac optionnel).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Catacombs+of+Carthus",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Catacombes",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 30, "h": 32, "lbl": "Couloirs farm"},
+                    {"t": "rect", "x": 52, "y": 30, "w": 32, "h": 32, "lbl": "Pont & Boss"}
+                ],
+                "pins": [
+                    pin(1, "item", 31, 46, "Spot vertèbres (hors ligne)", "Squelettes rouges (30 vertèbres → Warmth)", "Très rapide aussi à deux en ligne avec mot de passe.", WIK_DS3_C, "Escalier près du feu", True, DS3_SRC, "ds3_z6_todo_1"),
+                    pin(2, "danger", 68, 46, "Boss des bracelets", "Wolnir (âme pyromancie) + pont cassable", "Brise le pont pour descendre au lac optionnel.", WIK_DS3_T, "Bout du pont de bois", True, DS3_SRC, "ds3_z6_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Lac incandescent (optionnel)",
+                "shapes": [
+                    {"t": "rect", "x": 20, "y": 28, "w": 60, "h": 36, "lbl": "Ruines souterraines"}
+                ],
+                "pins": [
+                    pin(1, "danger", 50, 46, "Boss optionnel & tomes", "Old Demon King (âme pyromancie très forte en PvE !)", "Recul à bas PV avant l'explosion finale.", WIK_DS3_T, "Arène en bord de lac", True, DS3_SRC, "ds3_t_b_odk")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_07": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : vallée gelée et cour/tour secrète/farm Preuves).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Irithyll+of+the+Boreal+Valley",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Vallée gelée & Pont",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 32, "w": 24, "h": 28, "lbl": "Pont entrée"},
+                    {"t": "rect", "x": 42, "y": 32, "w": 20, "h": 28, "lbl": "Église"},
+                    {"t": "rect", "x": 68, "y": 32, "w": 22, "h": 28, "lbl": "Cathédrale"}
+                ],
+                "pins": [
+                    pin(1, "npc", 24, 46, "Marque alliée (anneau !)", "Sirris (Silvercat Ring — aide-la sur le pont)", "Indispensable pour la collection des 107 anneaux.", WIK_DS3_R, "Pont gelé à l'entrée", True, DS3_SRC, "ds3_z7_todo_1"),
+                    pin(2, "npc", 52, 46, "Voyageur (geste)", "Anri (geste Quiet Resolve)", "À l'intérieur de l'église du feu.", WIK_DS3_G, "Petite église du milieu", True, DS3_SRC, "ds3_z7_todo_1"),
+                    pin(3, "danger", 79, 46, "Boss épées", "Pontiff Sulyvahn (invocations de gestes devant !)", "Parades efficaces en phase 1.", WIK_DS3_T, "Grande cathédrale haute", True, DS3_SRC, "ds3_t_b_pontiff")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Cour, Serments & Farm n°1",
+                "shapes": [
+                    {"t": "rect", "x": 14, "y": 28, "w": 24, "h": 34, "lbl": "Mur illusoire"},
+                    {"t": "rect", "x": 42, "y": 28, "w": 22, "h": 34, "lbl": "Pont invisible"},
+                    {"t": "rect", "x": 68, "y": 28, "w": 22, "h": 34, "lbl": "Escalier farm"}
+                ],
+                "pins": [
+                    pin(1, "npc", 26, 45, "Serment 8", "Aldrich Faithful (10 résidus → Great Deep Soul)", "Derrière le mur illusoire + longue échelle.", WIK_DS3_C, "Salle inondée cachée", True, DS3_SRC, "ds3_t_cov_ald"),
+                    pin(2, "npc", 53, 45, "Serment 4 (geste requis)", "Blade of the Darkmoon (geste Darkmoon Loyalty)", "Marche droit vers la tour sur le pont invisible !", WIK_DS3_C, "Tour isolée en face du mécanisme", True, DS3_SRC, "ds3_t_cov_dm"),
+                    pin(3, "danger", 79, 45, "FARM N°1 + 3e Seigneur", "2 chevaliers d'argent (30 preuves) + Aldrich", "Le farm hors ligne le plus long du platine — maximise la Découverte d'objets.", WIK_DS3_C, "Grand escalier monumental", True, DS3_SRC, "ds3_z7_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_08": {
+        "schematic_note": "Schéma non contractuel du donjon et de la capitale profanée.",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Profaned+Capital",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Donjon & Capitale",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 28, "w": 26, "h": 34, "lbl": "Tapis / Cellule"},
+                    {"t": "rect", "x": 44, "y": 28, "w": 20, "h": 34, "lbl": "Feu geste"},
+                    {"t": "rect", "x": 68, "y": 28, "w": 22, "h": 34, "lbl": "Seigneur 2"}
+                ],
+                "pins": [
+                    pin(1, "npc", 25, 45, "Pyromancienne + Tapis secret", "Karla (tomes sombres) & tapis vers zone 11", "Note bien l'emplacement du tapis pour revenir après la zone 9 !", WIK_DS3_T, "Cellules du fond du donjon", True, DS3_SRC, "ds3_z8_todo_1"),
+                    pin(2, "item", 54, 45, "Geste & Braise", "Stretch Out + Profaned Coal", "Sur le cadavre près du feu de la capitale.", WIK_DS3_G, "Tour centrale", True, DS3_SRC, "ds3_z8_todo_1"),
+                    pin(3, "danger", 79, 45, "2e Seigneur", "Yhorm (arme spéciale près du trône)", "Charge L2 puis frappe R2.", WIK_DS3_T, "Grande salle du trône", True, DS3_SRC, "ds3_t_lord_yhorm")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_09": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : château/jardin et archives/4e Seigneur).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Lothric+Castle",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Château & Jardin",
+                "shapes": [
+                    {"t": "rect", "x": 14, "y": 30, "w": 30, "h": 32, "lbl": "Jardin roi"},
+                    {"t": "rect", "x": 52, "y": 30, "w": 32, "h": 32, "lbl": "Pont & Autel"}
+                ],
+                "pins": [
+                    pin(1, "danger", 29, 46, "Roi caché & geste dragon", "Oceiros (âme sort + geste Path of the Dragon + mur illusoire zone 10)", "Garde un bouclier 100 % physique.", WIK_DS3_G, "Jardin latéral gauche", True, DS3_SRC, "ds3_t_b_oceiros"),
+                    pin(2, "item", 68, 46, "Autel solaire (geste)", "Dragonslayer Armour + Praise the Sun + offrandes", "Offre les 30 médailles solaires ici.", WIK_DS3_C, "Salle juste après le pont du boss", True, DS3_SRC, "ds3_z9_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Grandes Archives",
+                "shapes": [
+                    {"t": "rect", "x": 18, "y": 28, "w": 30, "h": 34, "lbl": "Parchemins / Toit"},
+                    {"t": "rect", "x": 54, "y": 28, "w": 28, "h": 34, "lbl": "Seigneur 4"}
+                ],
+                "pins": [
+                    pin(1, "item", 33, 45, "Dernier parchemin + anneaux", "Crystal Scroll + anneaux NG/NG+/NG++", "Pense aussi au toit au-dessus de la nef.", WIK_DS3_R, "Étages des bibliothèques", True, DS3_SRC, "ds3_z9_todo_1"),
+                    pin(2, "danger", 68, 45, "4e Seigneur", "Twin Princes (vise le dos en phase 2)", "Ouvre ensuite la zone finale.", WIK_DS3_T, "Salle royale haute", True, DS3_SRC, "ds3_t_lord_lothric")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_10": {
+        "schematic_note": "Schéma non contractuel de la zone secrète 1 (indispensable pour fin B et anneau clé).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Untended+Graves",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Sépultures & Hub sombre",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 30, "h": 32, "lbl": "Arène sombre"},
+                    {"t": "rect", "x": 52, "y": 30, "w": 32, "h": 32, "lbl": "Sanctuaire sombre"}
+                ],
+                "pins": [
+                    pin(1, "danger", 31, 46, "Boss optionnel (anneau !)", "Champion Gundyr (âme → Prisoner's Chain)", "Très sensible à la parade.", WIK_DS3_T, "Arène sombre miroir de zone 1", True, DS3_SRC, "ds3_z10_pickup_1"),
+                    pin(2, "item", 68, 46, "Objet Fin B & anneaux", "Eyes of a Fire Keeper (derrière mur illusoire) + Hornet Ring", "Remets les yeux à la gardienne pour la fin B.", WIK_DS3_T, "Version sombre du hub central", True, DS3_SRC, "ds3_z10_pickup_1")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_11": {
+        "schematic_note": "Schéma non contractuel de la zone secrète 2 (2 boss, cendres titanite & anneau NG++).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Archdragon+Peak",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Montagne secrète",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 30, "w": 22, "h": 32, "lbl": "Wyverne"},
+                    {"t": "rect", "x": 40, "y": 30, "w": 22, "h": 32, "lbl": "Cendres"},
+                    {"t": "rect", "x": 68, "y": 30, "w": 22, "h": 32, "lbl": "Cloche / Boss 2"}
+                ],
+                "pins": [
+                    pin(1, "danger", 23, 46, "Boss 1 (plongeant)", "Ancient Wyvern (parcours la corniche à gauche)", "Fais une attaque plongeante depuis en haut.", WIK_DS3_T, "Cour d'entrée du sommet", True, DS3_SRC, "ds3_t_b_wyvern"),
+                    pin(2, "item", 51, 46, "Cendres matériaux infinis", "Dragon Chaser's Ashes", "Débloque l'achat de titanites chez la marchande du hub.", FEX_DS3, "Terrasse latérale des hauteurs", True, DS3_SRC, "ds3_z11_todo_1"),
+                    pin(3, "danger", 79, 46, "Boss 2 + anneau NG++", "Nameless King (âme miracle) + Gold Serpent Ring +2", "Beaucoup plus abordable en NG.", WIK_DS3_R, "Arène nuageuse après la grande cloche", True, DS3_SRC, "ds3_z11_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds3_zone_12": {
+        "schematic_note": "Schéma non contractuel de la zone finale (ne lance PAS le NG+ automatiquement).",
+        "reference_map_url": "https://darksouls3.wiki.fextralife.com/Kiln+of+the+First+Flame",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Arène finale (3 fins)",
+                "shapes": [
+                    {"t": "rect", "x": 20, "y": 28, "w": 60, "h": 36, "lbl": "Arène Finale (Sauvegarde avant !)"}
+                ],
+                "pins": [
+                    pin(1, "fire", 50, 46, "Choix des 3 fins", "A = standard | B = marque invoquée (yeux) | C = 8 marques sombres", "Pense à faire une copie de sauvegarde USB/Cloud avant !", WIK_DS3_T, "Colline du feu final", True, DS3_SRC, "ds3_z12_todo_1")
+                ]
+            }
+        ]
+    }
+}
+
 def make_placeholder_map(zone, game_id):
     base_url = {
         "ds1": "https://darksouls.wiki.fextralife.com/Game+Progress+Route",
@@ -572,6 +903,8 @@ def load_game(gid):
             maps[z["id"]] = DS1_MAPS[z["id"]]
         elif gid == "ds2" and z["id"] in DS2_MAPS:
             maps[z["id"]] = DS2_MAPS[z["id"]]
+        elif gid == "ds3" and z["id"] in DS3_MAPS:
+            maps[z["id"]] = DS3_MAPS[z["id"]]
         else:
             maps[z["id"]] = make_placeholder_map(z, gid)
         missing_images.append({
@@ -609,7 +942,7 @@ def load_game(gid):
     }
 
 bundle = {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "generated_from": "data/ds{1,2,3}/*.json",
     "games": {
         "ds1": load_game("ds1"),

@@ -1,4 +1,4 @@
-const CACHE_NAME = "ds-guide-web-v2";
+const CACHE_NAME = "ds-guide-web-v3";
 const ASSETS = [
   "./",
   "./index.html",
