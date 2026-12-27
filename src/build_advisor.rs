@@ -53,17 +53,20 @@ pub fn compute_build_advice(
         .expect("Au moins un guide de build requis dans builds.json");
 
     // Sélection de la meilleure classe de départ selon les préférences cochées
+    // (bonus pour le style principal de la classe afin d'éviter qu'une classe polyvalente
+    // ne masque systématiquement le spécialiste quand un seul style est coché).
     let best_class: &ClassStats = builds
         .classes
         .iter()
         .max_by_key(|c| {
-            let match_score = c
-                .best_for_styles
-                .iter()
-                .filter(|s| preferred_styles.contains(s))
-                .count();
-            // Priorité au score de correspondance, puis niveau de départ plus bas (liberté)
-            match_score * 100 + (20usize.saturating_sub(c.level as usize))
+            let mut score = 0usize;
+            for s in preferred_styles {
+                if let Some(pos) = c.best_for_styles.iter().position(|x| x == s) {
+                    score += if pos == 0 { 120 } else { 90 };
+                }
+            }
+            // Bonus léger si le niveau de départ est bas (liberté d'évolution)
+            score + (20usize.saturating_sub(c.level as usize))
         })
         .expect("Au moins une classe requise");
 

@@ -282,6 +282,7 @@ pub struct GameData {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
+#[serde(default)]
 pub struct BuildInput {
     pub level: u16,
     pub vit: u16,
@@ -320,6 +321,7 @@ impl Default for BuildInput {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(default)]
 pub struct UserState {
     pub schema_version: u32,
     pub console: String, // "PS5" | "PS4"
