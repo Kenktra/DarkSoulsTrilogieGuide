@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("ds_web_color_scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+      const scale = localStorage.getItem("ds_web_font_scale");
+      if (scale) document.documentElement.style.setProperty("--font-scale", scale);
+      if (localStorage.getItem("ds_web_reduce_motion") === "1") {
+        document.documentElement.dataset.motion = "reduced";
+      }
+    } catch (_) {}
+  </script>
+  <title>Dark Souls Trilogie Guide — Platine, Cartes & Anti-spoil</title>
+  <meta name="description" content="Guide pratique hors ligne et anti-spoil pour le platine de Dark Souls 1, 2 et 3 (PS4/PS5).">
+  <link rel="icon" href="./icons/icon-256.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-row">
+      <label class="sr-only" for="game-select">Choisir le jeu</label>
+      <select id="game-select" class="btn btn-select" aria-label="Choisir le jeu">
+        <option value="ds1">DS1 Remastered</option>
+        <option value="ds2">DS2 SotFS</option>
+        <option value="ds3">DS3 Fire Fades</option>
+      </select>
+
+      <div class="topbar-actions">
+        <button id="btn-search-open" type="button" class="btn btn-icon" aria-label="Rechercher">
+          <span aria-hidden="true">⌕</span><span class="btn-label-sm">Chercher</span>
+        </button>
+        <button id="btn-undo" type="button" class="btn btn-icon" aria-label="Annuler la dernière action" disabled>
+          <span aria-hidden="true">↶</span><span class="btn-label-sm">Annuler</span>
+        </button>
+        <button id="btn-hide-all" type="button" class="btn btn-danger-outline" aria-label="Tout masquer (raccourci M)">
+          <span aria-hidden="true">◎</span><span>Tout masquer</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="progress-strip" aria-live="polite">
+      <span id="progress-label">0 / 40 trophées (0 %)</span>
+      <span id="estimate-label">Est. 70–120 h</span>
+    </div>
+    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="progress-label">
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+    <p id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></p>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <section id="view-guide" class="view" aria-labelledby="guide-heading" hidden></section>
+    <section id="view-map" class="view" aria-labelledby="map-heading" hidden></section>
+    <section id="view-trophies" class="view" aria-labelledby="trophies-heading" hidden></section>
+    <section id="view-build" class="view" aria-labelledby="build-heading" hidden></section>
+    <section id="view-more" class="view" aria-labelledby="more-heading" hidden></section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button type="button" class="nav-btn" data-tab="guide" aria-current="page">
+      <span aria-hidden="true">☰</span><span>Guide</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="map">
+      <span aria-hidden="true">⌖</span><span>Carte</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="trophies">
+      <span aria-hidden="true">★</span><span>Trophées</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="build">
+      <span aria-hidden="true">◆</span><span>Build</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="more">
+      <span aria-hidden="true">⋯</span><span>Plus</span>
+    </button>
+  </nav>
+
+  <!-- Dialog natif : détail d'un pin sur la carte -->
+  <dialog id="dlg-pin" closedby="any" aria-labelledby="dlg-pin-title">
+    <h1 id="dlg-pin-title" class="dlg-title">Détail du point</h1>
+    <div id="dlg-pin-body" class="dlg-body"></div>
+    <form method="dialog" class="dlg-actions">
+      <button value="close" class="btn btn-primary" autofocus>Fermer</button>
+    </form>
+  </dialog>
+
+  <!-- Dialog natif : recherche globale -->
+  <dialog id="dlg-search" closedby="any" aria-labelledby="dlg-search-title">
+    <h1 id="dlg-search-title" class="dlg-title">Recherche (zéro spoil)</h1>
+    <div class="dlg-body">
+      <label for="search-input" class="sr-only">Rechercher dans le jeu actif</label>
+      <input id="search-input" type="search" class="input" placeholder="Tape un mot-clé (ex: ratable, serment, forge, cloche...)" autofocus>
+      <div id="search-results" class="stack-sm"></div>
+    </div>
+    <form method="dialog" class="dlg-actions">
+      <button value="close" class="btn">Fermer</button>
+    </form>
+  </dialog>
+
+  <!-- Dialog natif : avertissement anti-spoil avant ouverture d'un lien externe -->
+  <dialog id="dlg-source" closedby="any" aria-labelledby="dlg-source-title">
+    <h1 id="dlg-source-title" class="dlg-title text-danger">Avertissement anti-spoil</h1>
+    <div class="dlg-body">
+      <p>Cette page externe peut contenir des spoils (noms de boss, zones, objets ou événements futurs). Nécessite une connexion Internet.</p>
+      <p id="dlg-source-meta" class="muted break-all"></p>
+    </div>
+    <form method="dialog" class="dlg-actions">
+      <button value="cancel" class="btn" autofocus>Annuler</button>
+      <button value="open" class="btn btn-danger">Ouvrir quand même</button>
+    </form>
+  </dialog>
+
+  <!-- Dialog natif : image en plein écran -->
+  <dialog id="dlg-lightbox" closedby="any" aria-labelledby="dlg-lightbox-title">
+    <h1 id="dlg-lightbox-title" class="dlg-title">Image locale</h1>
+    <div class="dlg-body lightbox-body">
+      <img id="dlg-lightbox-img" alt="" class="lightbox-img">
+    </div>
+    <form method="dialog" class="dlg-actions">
+      <button value="close" class="btn btn-primary" autofocus>Fermer</button>
+    </form>
+  </dialog>
+
+  <!-- Dialog natif : confirmation avant écrasement à l'import -->
+  <dialog id="dlg-import" closedby="none" aria-labelledby="dlg-import-title">
+    <h1 id="dlg-import-title" class="dlg-title">Confirmer l'importation ?</h1>
+    <div class="dlg-body">
+      <p>Importer cette sauvegarde va remplacer ta progression actuelle (une copie de secours interne sera gardée avant remplacement).</p>
+      <p id="dlg-import-summary" class="callout"></p>
+    </div>
+    <form method="dialog" class="dlg-actions">
+      <button value="cancel" class="btn" autofocus>Annuler</button>
+      <button value="confirm" class="btn btn-primary">Remplacer ma progression</button>
+    </form>
+  </dialog>
+
+  <!-- Input fichier caché pour l'ajout de captures d'écran locales (IndexedDB) -->
+  <input id="hidden-image-picker" type="file" accept="image/*" hidden>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

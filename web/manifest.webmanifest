@@ -1,0 +1,18 @@
+{
+  "name": "Dark Souls Trilogie Guide — Platine & Anti-spoil",
+  "short_name": "DS Guide",
+  "lang": "fr",
+  "description": "Guide pratique hors ligne et anti-spoil pour le platine de Dark Souls 1, 2 et 3 (PS4/PS5).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "icons": [
+    {
+      "src": "./icons/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
