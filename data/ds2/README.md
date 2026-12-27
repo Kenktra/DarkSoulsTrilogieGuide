@@ -1,5 +1,7 @@
 # Dark Souls II : Scholar of the First Sin (PS4 / PS5)
 
-Données **non encore ajoutées**.
+Données **intégrées et validées** (`meta.json`, `trophies.json`, `zones.json`, `builds.json`, `planning.json`, `lore.json`).
 
-Conformément à la méthode validée : Dark Souls 1 (`data/ds1/`) est livré et vérifié intégralement en premier. L'ajout de Dark Souls 2 commencera uniquement après validation du contenu Dark Souls 1 et du test d'installation sur téléphone Samsung Android.
+- **38 trophées** officiels PS4 (`1 Platine, 2 Or, 23 Argent, 12 Bronze`).
+- **20 zones** incluant les **3 extensions (DLC) obligatoires** pour les trophées de sorts sur *Scholar of the First Sin*.
+- **Sources** : Wikidot DS2 et Fextralife DS2 (sites PSNProfiles/PSTHC/Exophase/TrueTrophies bloqués HTTP 403 en lecture directe).

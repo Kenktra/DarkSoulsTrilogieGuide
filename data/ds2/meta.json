@@ -1,0 +1,43 @@
+{
+  "id": "ds2",
+  "title": "Dark Souls II: Scholar of the First Sin",
+  "edition": "Dark Souls Trilogy (PS4 / PS5) — 3 DLC intégrés et OBLIGATOIRES pour les trophées de sorts",
+  "platforms": ["PS4", "PS5"],
+  "total_trophies": 38,
+  "platinum_count": 1,
+  "gold_count": 2,
+  "silver_count": 23,
+  "bronze_count": 12,
+  "online_required": false,
+  "dlc_required_for_platinum": true,
+  "min_playthroughs": "2 parties complètes + accès au château en vrai NG++ (les Ascètes de feu ne fonctionnent pas pour le marchand NG++)",
+  "french_names_note": "Nombre (38) et rareté exacte (1 Platine, 2 Or, 23 Argent, 12 Bronze) vérifiés directement sur Wikidot et Fextralife. Les sites PSNProfiles, PSTHC, Exophase et TrueTrophies ayant bloqué l'accès direct automatisé (HTTP 403), les intitulés français officiels PSN non confirmés mot pour mot sont signalés « non vérifié » : le nom officiel anglais est affiché à côté après révélation.",
+  "sources": [
+    {
+      "label": "Wikidot DS2 — Trophies",
+      "url": "https://darksouls2.wikidot.com/trophies",
+      "status": "verifie",
+      "note": "Liste complète des 38 trophées."
+    },
+    {
+      "label": "Fextralife DS2 — Trophy & Achievement Guide",
+      "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide",
+      "status": "verifie",
+      "note": "Confirme 1 Platine, 2 Or, 23 Argent, 12 Bronze et sorts DLC obligatoires sur Scholar of the First Sin (PS4)."
+    },
+    {
+      "label": "TrueTrophies DS2 SotFS (PS4)",
+      "url": "https://www.truetrophies.com/game/Dark-Souls-II-Scholar-of-the-First-Sin/trophies",
+      "status": "non_verifie",
+      "note": "Résumé concordant 1/2/23/12 ; accès direct bloqué (HTTP 403)."
+    }
+  ],
+  "non_verified_points": [
+    "Intitulés français exacts PSN de plusieurs trophées (sites FR bloqués en HTTP 403 lors de la lecture automatisée).",
+    "Durée exacte en heures (varie fortement selon l'expérience et la méthode choisie : solo vs en ligne / farm).",
+    "Taux exacts d'apparition de certains ennemis et butins de serment hors ligne."
+  ],
+  "contradictions": [
+    "Différence majeure entre DS2 original (PS3) et Scholar of the First Sin (PS4/PS5 Trilogy) : dans SotFS, les sorts des 3 DLC SONT OBLIGATOIRES pour les 4 trophées de magie (106 sorts au total sur Wikidot)."
+  ]
+}

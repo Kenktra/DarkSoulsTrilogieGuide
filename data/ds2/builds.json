@@ -1,0 +1,347 @@
+{
+  "game_version": "Dark Souls II: Scholar of the First Sin (PS4 / PS5 — Dark Souls Trilogy)",
+  "classes": [
+    {
+      "name_fr": "Chevalier",
+      "name_en": "Knight",
+      "level": 13,
+      "vit": 12,
+      "att": 4,
+      "end": 6,
+      "str_stat": 11,
+      "dex": 8,
+      "res": 9,
+      "int_stat": 3,
+      "fai": 6,
+      "best_for_styles": ["shield", "melee"],
+      "why_recommended": "Plus haute Vigueur (12) et excellente Adaptabilité de départ (9) pour les frames d'esquive (Agilité), très tolérant pour découvrir DS2.",
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Guerrier",
+      "name_en": "Warrior",
+      "level": 12,
+      "vit": 7,
+      "att": 5,
+      "end": 6,
+      "str_stat": 15,
+      "dex": 11,
+      "res": 5,
+      "int_stat": 5,
+      "fai": 5,
+      "best_for_styles": ["melee", "shield"],
+      "why_recommended": "Démarre avec Force 15 et un bouclier dès le départ pour équiper rapidement les meilleures armes physiques.",
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Sorcier",
+      "name_en": "Sorcerer",
+      "level": 11,
+      "vit": 5,
+      "att": 12,
+      "end": 6,
+      "str_stat": 3,
+      "dex": 7,
+      "res": 8,
+      "int_stat": 14,
+      "fai": 4,
+      "best_for_styles": ["magic", "ranged"],
+      "why_recommended": "Démarre avec Flèche d'âme, 14 INT et 12 VOL — facilite énormément le nettoyage des groupes d'ennemis à distance.",
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Bandit",
+      "name_en": "Bandit",
+      "level": 11,
+      "vit": 9,
+      "att": 2,
+      "end": 7,
+      "str_stat": 9,
+      "dex": 14,
+      "res": 3,
+      "int_stat": 1,
+      "fai": 8,
+      "best_for_styles": ["ranged", "melee"],
+      "why_recommended": "Commence avec un arc court, des flèches et 14 DEX (pense à monter rapidement l'Adaptabilité, très basse à 3 !).",
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Clerc",
+      "name_en": "Cleric",
+      "level": 14,
+      "vit": 10,
+      "att": 10,
+      "end": 3,
+      "str_stat": 11,
+      "dex": 5,
+      "res": 4,
+      "int_stat": 4,
+      "fai": 12,
+      "best_for_styles": ["shield", "magic"],
+      "why_recommended": "Possède la Masse (excellente contre les ennemis en armure) et un miracle de soin dès le départ.",
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Explorateur",
+      "name_en": "Explorer",
+      "level": 10,
+      "vit": 7,
+      "att": 7,
+      "end": 6,
+      "str_stat": 6,
+      "dex": 6,
+      "res": 12,
+      "int_stat": 5,
+      "fai": 5,
+      "best_for_styles": ["shield", "ranged", "melee"],
+      "why_recommended": "Meilleure Adaptabilité de départ (12) + de nombreux objets utiles (gemmes, pierres de Pharros, casque découverte d'objets).",
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+      ]
+    }
+  ],
+  "gifts": [
+    {
+      "id": "ds2_healing_wares",
+      "name_fr": "Fournitures de soin",
+      "name_en": "Healing Wares",
+      "safe_summary": "10 gemmes de vie, 3 radieuses, 1 ancienne et 5 mousses poison — très confortable au tout début.",
+      "full_summary": "Apporte un excellent coussin de survie avant de débloquer les vendeurs de gemmes au hub.",
+      "recommended_for_platinum": false,
+      "caution": "Consommable mais idéal pour débuter sereinement.",
+      "sources": [
+        { "label": "Wikidot DS2 — Gifts", "url": "https://darksouls2.wikidot.com/gifts", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_ascetic",
+      "name_fr": "Ascète de feu",
+      "name_en": "Bonfire Ascetic",
+      "safe_summary": "Permet de faire passer une zone en NG+ plus tôt (utile pour obtenir un sort/anneau NG+ sans attendre la 2e partie).",
+      "full_summary": "Ne fonctionne PAS pour débloquer les sorts NG++ du chancelier du château, mais très pratique pour refaire un boss facile avec un PNJ d'invocation ou récupérer une âme NG+.",
+      "recommended_for_platinum": true,
+      "caution": "À utiliser avec prudence : rend définitivement la zone plus difficile sur ce personnage.",
+      "sources": [
+        { "label": "Wikidot DS2 — Gifts", "url": "https://darksouls2.wikidot.com/gifts", "status": "verifie" },
+        { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_life_ring",
+      "name_fr": "Anneau de vie",
+      "name_en": "Life Ring",
+      "safe_summary": "+5 % de PV maximum (se trouve aussi tôt dans la forêt).",
+      "full_summary": "Utile au tout début mais remplaçable rapidement.",
+      "recommended_for_platinum": false,
+      "caution": "Moins utile sur la durée qu'un Ascète de feu.",
+      "sources": [
+        { "label": "Wikidot DS2 — Gifts", "url": "https://darksouls2.wikidot.com/gifts", "status": "verifie" }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "id": "ds2_solo_melee_shield",
+      "style_tags": ["melee", "shield"],
+      "label": "Solo — Corps à corps & Bouclier (avec priorité Adaptabilité !)",
+      "game_version": "Dark Souls II: Scholar of the First Sin (PS4/PS5)",
+      "meta_mode": "solo",
+      "summary_safe": "Différence capitale avec DS1 : dans DS2, la statistique Adaptabilité (ADP) augmente ton Agilité (vitesse de soin Estus + invulnérabilité des roulades !).",
+      "recommended_class": "Chevalier ou Guerrier (ou Clerc pour la Masse).",
+      "recommended_gift": "Ascète de feu (gain de temps platine) ou Fournitures de soin (début plus doux).",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Début (Zones 1–6)",
+          "level_range": "Niv. 1–45",
+          "priorities": [
+            { "stat": "VIT", "target": 20, "reason": "Vigueur (PV) — compense la perte progressive de vie max quand tu es carcasse." },
+            { "stat": "ADP/RES", "target": 20, "reason": "Priorité n°1 dans DS2 ! Fait monter l'Agilité vers 96–99 pour retrouver des roulades fiables et boire l'Estus plus vite." },
+            { "stat": "END", "target": 15, "reason": "Marge pour bloquer/esquiver et enchaîner 2–3 coups." }
+          ],
+          "upgrade_priority": "Monte ton arme principale (+6 puis +10) en priorité — une arme contondante (Masse) excelle sur les nombreux ennemis en armure.",
+          "gear_safe": "Arme contondante ou rapière + bouclier à 100 % physique (disponible après le 2e boss de la forêt) + anneau limitant la perte de PV max.",
+          "gear_spoiler": "Masse / Rapière, Bouclier Drangleic, Anneau de liaison (Cathédrale bleue) — limite la carcasse à 75 % PV max !",
+          "sources": [
+            { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Milieu (Zones 7–14)",
+          "level_range": "Niv. 46–100",
+          "priorities": [
+            { "stat": "VIT", "target": 35, "reason": "Vigueur confortable pour les 4 feux primordiaux." },
+            { "stat": "END", "target": 25, "reason": "Permet de garder un bouclier levé sans être brisé." },
+            { "stat": "FOR/DEX", "target": 30, "reason": "Dégâts soutenus avant les zones de fin et les 3 DLC." }
+          ],
+          "upgrade_priority": "Une seule arme max suffit pour le trophée de forge : privilégie une arme polyvalente + un arc pour attirer les ennemis un par un !",
+          "gear_safe": "Arme principale +10 + arc amélioré + anneau de vie/stamina/poids.",
+          "gear_spoiler": "Rapière / Masse / Grande épée + Arc de fer noir/Arc du chasseur + Anneau de lame / Anneau de chloranthy / Anneau de lien.",
+          "sources": [
+            { "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "fin",
+          "stage_label": "Fin de NG & 3 DLC (obligatoires !)",
+          "level_range": "Niv. 101–150",
+          "priorities": [
+            { "stat": "VIT", "target": 45, "reason": "Les boss des 3 DLC frappent très fort." },
+            { "stat": "FOR/DEX", "target": 40, "reason": "Dégâts physiques solides (les ennemis DLC résistent fortement aux dégâts élémentaires/magiques !)." }
+          ],
+          "upgrade_priority": "Conserve une arme purement physique pour les 3 extensions : les sorts y font moins de dégâts que dans le jeu de base.",
+          "gear_safe": "Arme physique +10 + bouclier stable + armure légère/moyenne pour roulades rapides.",
+          "gear_spoiler": "Dans DS2, tu peux réinitialiser tes stats avec un Calice d'âme (Soul Vessel) auprès des vieilles dames du départ !",
+          "sources": [
+            { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "ng_plus",
+          "stage_label": "NG+ et NG++ (château)",
+          "level_range": "Niv. 151+",
+          "priorities": [
+            { "stat": "VIT", "target": 50, "reason": "Confort en NG+ et face aux nouveaux ennemis rouges." },
+            { "stat": "END", "target": 35, "reason": "Endurance élevée pour courir vers le château en NG++." }
+          ],
+          "upgrade_priority": "Améliore ton équipement AVANT de passer en NG+ (même si DS2 conserve tes matériaux).",
+          "gear_safe": "Équipement finalisé + buffs d'arme (résines ou sort).",
+          "gear_spoiler": "En NG+, DS2 ajoute de nouveaux ennemis rouges et des modifications de boss.",
+          "sources": [
+            { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+          ]
+        }
+      ],
+      "alternatives": [
+        "Build Hexer (INT + FOI) : extrêmement puissant dans le jeu de base (Orbe sombre) et facilite l'accès au marchand de maléfices.",
+        "La respécialisation existe dans DS2 (Soul Vessel), donc aucune erreur de stats n'est définitive !"
+      ],
+      "source_divergences": [
+        "Les guides débattent entre monter ADP à 20 ou 25+ (seuils d'Agilité 96 / 99 / 105) selon si tu préfères esquiver ou bloquer."
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_solo_magic_ranged",
+      "style_tags": ["magic", "ranged"],
+      "label": "Solo — Magie / Maléfices (Hexer) & Distance",
+      "game_version": "Dark Souls II: Scholar of the First Sin (PS4/PS5)",
+      "meta_mode": "solo",
+      "summary_safe": "Très confortable dans le jeu de base grâce à l'abondance de sorts (Sorcellerie ou Maléfices INT/FOI), avec une arme physique de secours recommandée pour les 3 DLC.",
+      "recommended_class": "Sorcier (ou Clerc).",
+      "recommended_gift": "Ascète de feu ou Fournitures de soin.",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Début",
+          "level_range": "Niv. 1–45",
+          "priorities": [
+            { "stat": "INT", "target": 20, "reason": "Permet d'utiliser les meilleurs sorts précoces et de débloquer certains vendeurs." },
+            { "stat": "FOI", "target": 20, "reason": "Optionnel pour sorcellerie pure, recommandé si tu joues Maléfices (20 INT / 20 FOI pour un PNJ clé !)." },
+            { "stat": "ATT", "target": 20, "reason": "Augmente emplacements, vitesse de lancer et un peu l'Agilité." }
+          ],
+          "upgrade_priority": "Améliore ton bâton (et infuse-le en Magie/Ténèbres dès que possible).",
+          "gear_safe": "Bâton de départ + arme légère de secours + anneau augmentant les emplacements ou dégâts.",
+          "gear_spoiler": "Orbe sombre (Dark Orb — énorme stock de charges !), Bâton du coucher de soleil (Felkin, gratuit à 20 INT / 20 FOI).",
+          "sources": [
+            { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Milieu & Fin",
+          "level_range": "Niv. 46–130",
+          "priorities": [
+            { "stat": "INT", "target": 30, "reason": "Cap optimal de dégâts ténèbres (30 INT / 30 FOI)." },
+            { "stat": "VIT", "target": 30, "reason": "Marge face aux boss des 3 DLC." }
+          ],
+          "upgrade_priority": "Garde toujours une arme physique +10 pour les ennemis très résistants aux sorts dans les 3 DLC.",
+          "gear_safe": "Bâton maxé + carillon + arme physique +10.",
+          "gear_spoiler": "Pour certains sorts de collection (ex. Crystal Soul Spear), l'investissement INT est élevé, mais tu n'as pas besoin de les ÉQUIPER pour le trophée !",
+          "sources": [
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        }
+      ],
+      "alternatives": [
+        "Sorcellerie pure + Rapière infusée en Magie.",
+        "Respécialisation en build physique uniquement pour les 3 DLC (très appréciée par la communauté)."
+      ],
+      "source_divergences": [
+        "Dans les 3 DLC, les ennemis ont de fortes résistances élémentaires : certains joueurs préfèrent alors une arme purement physique."
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+        { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_online_meta",
+      "style_tags": ["melee", "shield", "magic", "ranged"],
+      "label": "En ligne — Soul Memory & Serments (SotFS)",
+      "game_version": "Dark Souls II: Scholar of the First Sin (PS4/PS5)",
+      "meta_mode": "online",
+      "summary_safe": "Contrairement à DS1, le matchmaking en ligne de DS2 utilise la Mémoire d'Âmes (total cumulé d'âmes gagnées), et non le niveau seul.",
+      "recommended_class": "Chevalier ou Sorcier.",
+      "recommended_gift": "Ascète de feu.",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Coopération solaire & clocheurs",
+          "level_range": "Tous niveaux (surveille la Mémoire d'Âmes)",
+          "priorities": [
+            { "stat": "VIT", "target": 25, "reason": "Tenir face aux envahisseurs." },
+            { "stat": "END", "target": 20, "reason": "Gérer les échanges en PvP." }
+          ],
+          "upgrade_priority": "L'anneau d'agape (vendu par le PNJ pétrifié de la forteresse) bloque le gain d'âmes pour rester dans la tranche active si tu veux coopérer.",
+          "gear_safe": "Équipement fiable + serment solaire équipé dès la vallée empoisonnée.",
+          "gear_spoiler": "Les 30 médailles solaires s'obtiennent plus vite en coopération si ton palier est actif ; sinon, farm hors ligne garanti.",
+          "sources": [
+            { "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" }
+          ]
+        }
+      ],
+      "alternatives": [
+        "Sans PS Plus, tout le platine est 100 % faisable hors ligne grâce au serment des champions (réapparition infinie) et au vrai NG++."
+      ],
+      "source_divergences": [
+        "En 2026, l'activité PvP en ligne sur DS2 PS4/PS5 varie : le vrai NG++ reste souvent beaucoup plus rapide et fiable que de viser le rang 3 PvP pour les 3 sorts."
+      ],
+      "sources": [
+        { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+      ]
+    }
+  ],
+  "upgrade_rules": [
+    {
+      "id": "ds2_upg_max",
+      "safe_title": "Une seule arme max suffit (+10 standard ou +5 unique)",
+      "real_title": "Supreme Weapon (beaucoup plus simple que DS1)",
+      "trophy_id": "ds2_t_supreme_weapon",
+      "path_summary": "Apporte tes éclats, grands éclats, morceaux et 1 plaque de titanite au forgeron du hub ou de la forteresse.",
+      "material_warning": "Évite de gaspiller tes titanites scintillantes et os de dragon pétrifié tant que tu n'as pas choisi ton arme finale.",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }
+      ]
+    }
+  ],
+  "general_sources": [
+    { "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" },
+    { "label": "Wikidot DS2 — Gifts", "url": "https://darksouls2.wikidot.com/gifts", "status": "verifie" }
+  ]
+}

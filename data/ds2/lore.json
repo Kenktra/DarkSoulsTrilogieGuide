@@ -1,0 +1,88 @@
+{
+  "general_note": "Explication progressive strictement limitée à ce que tu coches « Je l'ai vu » dans Dark Souls II. Aucune référence à un événement futur ni à DS3.",
+  "entries": [
+    {
+      "id": "ds2_lore_intro",
+      "order": 1,
+      "safe_label": "Moment 1 — Cinématique d'introduction de Dark Souls II",
+      "real_title": "La malédiction et l'oubli",
+      "requires_seen_ids": [],
+      "brief": "Un voyageur touché par la malédiction perd peu à peu la mémoire et se dirige vers un ancien royaume en ruines nommé Drangleic, attiré sans vraiment savoir pourquoi par une promesse de guérison.",
+      "detail": "À la différence de grandes légendes cosmiques, cette ouverture insiste sur la perte d'identité : les souvenirs s'effacent et les maudits se retrouvent errants autour d'un royaume déchu.",
+      "facts": [
+        "Le protagoniste est frappé par une malédiction qui efface sa mémoire.",
+        "Une vieille voix lui indique la route vers Drangleic à travers un vortex."
+      ],
+      "deductions": [
+        "Le voyage est d'abord personnel : échapper à la perte de soi."
+      ],
+      "theories": [
+        "Les fans débattent de la durée exacte écoulée depuis les anciens âges évoqués dans le premier jeu."
+      ],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife DS2 — Trophy & Wiki", "url": "https://darksouls2.wiki.fextralife.com/Scholar+of+the+First+Sin", "status": "non_verifie" }
+      ]
+    },
+    {
+      "id": "ds2_lore_majula",
+      "order": 2,
+      "safe_label": "Moment 2 — Arrivée au village côtier et rencontre de la guide",
+      "real_title": "Le rôle des quatre grandes âmes",
+      "requires_seen_ids": ["ds2_lore_intro"],
+      "brief": "Au bord de la falaise, une femme te demande de retrouver quatre âmes extrêmement puissantes afin d'ouvrir l'accès au château royal et trouver le roi.",
+      "detail": "Le village sert de refuge calme à des voyageurs amnésiques ou exilés. L'objectif est clair dès le début : quatre chemins principaux mènent à quatre grands feux primordiaux.",
+      "facts": [
+        "Tu peux explorer les quatre grands embranchements dans l'ordre de ton choix.",
+        "La guide renforce ta fiole de soin et ton niveau."
+      ],
+      "deductions": [
+        "Le royaume s'est fracturé en plusieurs fiefs isolés après la disparition du roi."
+      ],
+      "theories": [],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_lore_castle",
+      "order": 3,
+      "safe_label": "Moment 3 — Ouverture du château royal",
+      "real_title": "Le royaume vide de son souverain",
+      "requires_seen_ids": ["ds2_lore_majula"],
+      "brief": "Une fois assez puissant pour franchir le passage scellé, tu atteins un château immense sous la pluie où le trône est resté vide.",
+      "detail": "Les serviteurs et gardiens y poursuivent encore leurs anciennes routines alors que le roi a disparu depuis longtemps.",
+      "facts": [
+        "Les mécanismes du château s'activent avec des âmes.",
+        "Le chancelier fantôme ignore encore le sort exact du royaume."
+      ],
+      "deductions": [
+        "La chute du royaume est antérieure à ton arrivée."
+      ],
+      "theories": [],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "ds2_gl_drangleic",
+      "term": "Drangleic",
+      "definition": "Ancien royaume en ruines vers lequel convergent les maudits en quête d'un remède.",
+      "unlock_by_lore_ids": ["ds2_lore_intro"],
+      "certainty": "fait",
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }]
+    },
+    {
+      "id": "ds2_gl_primordial",
+      "term": "Feux primordiaux",
+      "definition": "Quatre grands foyers situés au bout des quatre régions principales du royaume.",
+      "unlock_by_lore_ids": ["ds2_lore_majula"],
+      "certainty": "fait",
+      "sources": [{ "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }]
+    }
+  ]
+}

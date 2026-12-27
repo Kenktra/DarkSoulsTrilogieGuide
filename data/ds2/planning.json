@@ -1,0 +1,269 @@
+{
+  "base_estimate_hours_min": 80.0,
+  "base_estimate_hours_max": 130.0,
+  "estimate_explanation": "Estimation transparente (non garantie) pour Scholar of the First Sin (PS4/PS5) : inclut les 3 extensions (DLC) obligatoires pour les trophées de sorts, les 2 farms de serments (ou coopération/PvP en ligne) et le trajet jusqu'au château en vrai NG++. Le calcul ajuste la plage selon le % de trophées restants, le mode PS Plus / aide en ligne et les heures déjà saisies.",
+  "estimate_sources": [
+    {
+      "label": "Fextralife DS2 — Trophy & Achievement Guide",
+      "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide",
+      "status": "verifie",
+      "note": "Confirme 2,5 cycles et DLC obligatoires sur PS4 SotFS."
+    }
+  ],
+  "roadmap_steps": [
+    {
+      "id": "ds2_rm_ng",
+      "title": "Partie 1 (NG) — Exploration complète, 3 DLC, quêtes PNJ, serments et farm",
+      "cycle": 1,
+      "detail_safe": "Termine le jeu de base + les 3 extensions (sorts obligatoires), les 2 quêtes PNJ à 3 invocations survivantes, les 20 gestes, les 9 serments, le rang 3 pèlerins sombres, 30 médailles solaires et le rang 2 clocheurs. DS2 NE force PAS le NG+ après la fin !",
+      "estimated_hours_solo": 75.0,
+      "estimated_hours_coop": 60.0,
+      "notes_ps_plus": "Avec PS Plus : coopération solaire plus rapide pour les 30 médailles et duels clocheurs possibles.",
+      "notes_backup": "Copie de sauvegarde recommandée avant de parler à un PNJ de fin de quête et avant de lancer le NG+.",
+      "sources": [
+        { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_rm_ng1",
+      "title": "Partie 2 (NG+) — 4 âmes NG+ de boss primordiaux (si non faites via Ascète)",
+      "cycle": 2,
+      "detail_safe": "Vaincs à nouveau les 4 grands boss primordiaux pour récupérer leurs 4 âmes spéciales NG+ et acheter les 4 sorts exclusifs auprès du vendeur pétrifié.",
+      "estimated_hours_solo": 20.0,
+      "estimated_hours_coop": 16.0,
+      "notes_ps_plus": "Coopération utile pour accélérer les boss modifiés en NG+.",
+      "notes_backup": "Conserve tes âmes de boss jusqu'à l'échange.",
+      "sources": [
+        { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_rm_ng2",
+      "title": "Partie 3 (vrai NG++ partiel) — Marchand fantôme du château & Platine",
+      "cycle": 3,
+      "detail_safe": "Atteins le château royal (4 grands boss OU 3 millions de Mémoire d'Âmes accumulées dans ce cycle !) et achète les 3 derniers sorts (2 miracles + 1 pyromancie). Les Ascètes de feu NE fonctionnent PAS ici.",
+      "estimated_hours_solo": 10.0,
+      "estimated_hours_coop": 8.0,
+      "notes_ps_plus": "Coopération pratique si tu veux accélérer l'ouverture de la porte de l'hiver.",
+      "notes_backup": "Aucune sauvegarde ne remplace le vrai NG++.",
+      "sources": [
+        { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+      ]
+    }
+  ],
+  "boss_souls": [
+    {
+      "id": "ds2_bs_paledrake",
+      "safe_label": "Âme NG+ du boss primordial 4 (×1 pour sort)",
+      "real_name": "Old Paledrake Soul (Freja en NG+)",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 2, "reward_safe": "Sorcellerie obligatoire", "reward_spoiler": "Crystal Soul Spear (Straid)", "base_weapon_required": "Échange direct auprès de Straid", "trophy_id": "ds2_t_sorceries", "note": "Obtenable en NG+ ou avec un Ascète de feu." }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+        { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_old_witch",
+      "safe_label": "Âme NG+ du boss primordial 1 (×1 pour sort)",
+      "real_name": "Old Witch Soul (Lost Sinner en NG+)",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 2, "reward_safe": "Pyromancie obligatoire", "reward_spoiler": "Flame Weapon (Straid)", "base_weapon_required": "Échange direct auprès de Straid", "trophy_id": "ds2_t_pyros", "note": "Obtenable en NG+ ou avec un Ascète de feu." }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Pyromancies", "url": "https://darksouls2.wikidot.com/pyromancies", "status": "verifie" },
+        { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_old_king",
+      "safe_label": "Âme NG+ du boss primordial 2 (×1 pour sort)",
+      "real_name": "Old King Soul (Old Iron King en NG+)",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 2, "reward_safe": "Miracle obligatoire", "reward_spoiler": "Blinding Bolt (Straid)", "base_weapon_required": "Échange direct auprès de Straid", "trophy_id": "ds2_t_miracles", "note": "Obtenable en NG+ ou avec un Ascète de feu." }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Miracles", "url": "https://darksouls2.wikidot.com/miracles", "status": "verifie" },
+        { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_old_dead",
+      "safe_label": "Âme NG+ du boss primordial 3 (×1 pour sort)",
+      "real_name": "Old Dead One Soul (The Rotten en NG+)",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 2, "reward_safe": "Maléfice obligatoire", "reward_spoiler": "Numbness (Straid)", "base_weapon_required": "Échange direct auprès de Straid", "trophy_id": "ds2_t_hexes", "note": "Obtenable en NG+ ou avec un Ascète de feu." }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" },
+        { "label": "Wikidot DS2 — New Game Plus", "url": "https://darksouls2.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_nadalia",
+      "safe_label": "Âme complète de fragments DLC 2 (×1 pour pyromancie)",
+      "real_name": "Soul of Nadalia, Bride of Ash",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Pyromancie DLC obligatoire", "reward_spoiler": "Outcry (Straid)", "base_weapon_required": "Réunir les 12 fragments d'âme dans le DLC 2", "trophy_id": "ds2_t_pyros", "note": "11 coins dans le DLC + 1 après le boss majeur du DLC 2 !" }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Pyromancies", "url": "https://darksouls2.wikidot.com/pyromancies", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_darklurker",
+      "safe_label": "Âme du boss caché du serment abyssal (×1 pour maléfice)",
+      "real_name": "Darklurker Soul",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Maléfice obligatoire", "reward_spoiler": "Lifedrain Patch (Straid)", "base_weapon_required": "Terminer les 3 donjons abyssaux", "trophy_id": "ds2_t_hexes", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_velstadt",
+      "safe_label": "Âme du gardien royal de la crypte (×1 pour miracle)",
+      "real_name": "Soul of Velstadt",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Miracle obligatoire", "reward_spoiler": "Sacred Oath (Straid)", "base_weapon_required": "Échange direct auprès de Straid", "trophy_id": "ds2_t_miracles", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Miracles", "url": "https://darksouls2.wikidot.com/miracles", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bs_others",
+      "safe_label": "Autres âmes de boss pour sorts (NE PAS CONSOMMER)",
+      "real_name": "Ruin Sentinel, Scorpioness Najka, Royal Rat Authority/Vanguard, Giant Lord",
+      "copies_needed": 5,
+      "uses": [
+        { "cycle": 1, "reward_safe": "5 sorts chez le PNJ pétrifié (2 sorc., 2 pyro., 1 maléf.)", "reward_spoiler": "Heavy Homing Soul Arrow, Soul Shower, Acid Surge, Toxic Mist, Repel", "base_weapon_required": "Échanges directs chez Straid", "trophy_id": "ds2_t_sorceries", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+        { "label": "Wikidot DS2 — Pyromancies", "url": "https://darksouls2.wikidot.com/pyromancies", "status": "verifie" },
+        { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+      ]
+    }
+  ],
+  "ng_plus_kept": [
+    "Équipement, stats, sorts, âmes, matériaux et niveaux de fiole d'Estus",
+    "Rangs des serments déjà atteints",
+    "Objets échangés et gestes déjà appris (non perdus)"
+  ],
+  "ng_plus_lost": [
+    "Clés de progression et branches parfumées",
+    "Accès aux zones et feux de camp (tous réinitialisés)",
+    "Poser les quêtes PNJ et ouvrir le château à nouveau",
+    "Intensités des Ascètes de feu déjà brûlés s'ajoutent (+1) en NG+ !"
+  ],
+  "pre_ng_plus_checklist": [
+    {
+      "id": "ds2_png_1",
+      "section": "todo",
+      "safe_title": "Obtenir TOUS les sorts des 3 DLC en NG (beaucoup plus facile !)",
+      "real_title": "DLC Shulva, Brume Tower, Eleum Loyce terminés",
+      "hint": "Les 3 extensions sont bien plus dures en NG+.",
+      "instruction": "Vérifie d'avoir ramassé tous les sorts des 3 DLC (2 sorcelleries, 2 miracles, 3 pyromancies, 4 maléfices) avant de lancer le NG+.",
+      "full_explanation": "DS2 ne lance pas le NG+ automatiquement : profite-en pour tout boucler au hub.",
+      "missable": true,
+      "persists_ng_plus": true,
+      "cycles": [1],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_png_2",
+      "section": "todo",
+      "safe_title": "Terminer le serment des pèlerins sombres + les 30 médailles + les 30 victoires clocheurs",
+      "real_title": "Farms hors ligne plus simples en NG",
+      "hint": "Plus les ennemis ont de PV, plus le farm est long.",
+      "instruction": "Fais tous les farms de serments en NG tant que les ennemis sont faciles (avec le serment des champions pour réapparition infinie).",
+      "full_explanation": "Utilise des objets augmentant la découverte (casque + anneau serpent doré + pièces rouillées).",
+      "missable": false,
+      "persists_ng_plus": true,
+      "cycles": [1],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_png_3",
+      "section": "todo",
+      "safe_title": "Échanger les âmes de boss de NG contre leurs sorts et vérifier les 20 gestes",
+      "real_title": "Straid & Gestes",
+      "hint": "N'emporte aucune quête inachevée en NG+.",
+      "instruction": "Vérifie les trophées des 2 quêtes à 3 invocations, la quête du sorcier royal et le trophée des 20 gestes avant de lancer le voyage 2 au feu du hub.",
+      "full_explanation": "Économise ainsi du temps en NG+ et NG++.",
+      "missable": true,
+      "persists_ng_plus": true,
+      "cycles": [1],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" }
+      ]
+    }
+  ],
+  "save_backup_methods": [
+    {
+      "id": "ds2_bak_ps5_usb",
+      "console": "PS5 (jeu PS4)",
+      "method": "Clé USB (sans PS Plus)",
+      "requires_ps_plus": false,
+      "steps": [
+        "Branche une clé USB (FAT32 ou exFAT) sur la PS5.",
+        "Paramètres > Données sauvegardées > Données sauvegardées (PS4) > Stockage de la console > Copier sur lecteur USB.",
+        "Coche Dark Souls II: Scholar of the First Sin."
+      ],
+      "limits": "Fonctionne car le pack Trilogy contient la version PS4 du jeu.",
+      "sources": [
+        { "label": "PlayStation Support — Sauvegardes PS4/PS5", "url": "https://www.playstation.com/fr-fr/support/hardware/ps5-manage-storage-space/", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds2_bak_cloud",
+      "console": "PS4 / PS5",
+      "method": "Cloud PlayStation Plus",
+      "requires_ps_plus": true,
+      "steps": [
+        "Désactive la synchronisation automatique pour Dark Souls II.",
+        "Téléverse manuellement avant les étapes sensibles (quêtes PNJ, fin de NG).",
+        "Ferme complètement le jeu avant toute restauration."
+      ],
+      "limits": "Nécessite PlayStation Plus actif.",
+      "sources": [
+        { "label": "PlayStation Support — Cloud PS Plus", "url": "https://www.playstation.com/fr-fr/support/subscriptions/ps-plus-cloud-storage/", "status": "verifie" }
+      ]
+    }
+  ],
+  "backup_reminders": [
+    {
+      "id": "ds2_rem_bak_1",
+      "section": "alert",
+      "safe_title": "Copie de sauvegarde recommandée avant de parler à un PNJ de fin de quête",
+      "real_title": "Sécuriser Lucatiel, Benhart et Navlaan",
+      "hint": "Évite de devoir refaire une quête sur tout un cycle.",
+      "instruction": "Sauvegarde avant d'entamer la quête du sorcier royal et avant de parler à la chevaleresse au manoir tardif.",
+      "full_explanation": "Permet de restaurer immédiatement en cas de dialogue validé par erreur.",
+      "missable": true,
+      "persists_ng_plus": false,
+      "cycles": [1],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "zones": [
+    {
+      "id": "ds2_zone_01",
+      "order": 1,
+      "safe_label": "Zone 1 (Départ)",
+      "real_name": "L'Orée (Things Betwixt)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z1_todo_1",
+          "section": "todo",
+          "safe_title": "Créer ton personnage et découvrir les bases de l'esquive",
+          "real_title": "Trophée Self Recollection",
+          "hint": "Impossible à rater dans la maison du départ.",
+          "instruction": "Épuise le dialogue des vieilles dames, choisis ta classe et sors vers le hub. Tu pourras revenir plus tard réinitialiser tes stats ici avec un Calice d'âme !",
+          "full_explanation": "Garde la branche odorante éventuelle pour libérer des PNJ et passages clés.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_self_recol",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }]
+        },
+        {
+          "id": "ds2_z1_build_1",
+          "section": "build",
+          "safe_title": "Rappel clé DS2 : monte l'Adaptabilité (ADP) très tôt",
+          "real_title": "Agilité liée à ADP",
+          "hint": "Contrairement à DS1, les frames d'invulnérabilité des roulades dépendent d'une stat !",
+          "instruction": "Vise rapidement ~20 en Adaptabilité (ou 96–99 d'Agilité) : tes roulades deviendront fiables et tu boiras l'Estus nettement plus vite.",
+          "full_explanation": "La Volonté (ATT) augmente aussi légèrement l'Agilité.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Classes", "url": "https://darksouls2.wikidot.com/classes", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_02",
+      "order": 2,
+      "safe_label": "Zone 2 (Point central)",
+      "real_name": "Majula",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z2_alert_1",
+          "section": "alert",
+          "safe_title": "Quitte immédiatement le serment de la pierre sur la falaise après le trophée !",
+          "real_title": "Company of Champions (augmente la difficulté et bloque la coop)",
+          "hint": "Très facile de se piéger en le laissant actif.",
+          "instruction": "Prie à la tablette en pierre pour le trophée, puis va voir le chat marchand pour quitter ce serment. Il te servira plus tard uniquement pour farmer hors ligne (réapparition infinie) !",
+          "full_explanation": "En parallèle, rejoins le serment pacifique auprès du PNJ assis à l'obélisque (et apprends son geste).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_cov_champ",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" }]
+        },
+        {
+          "id": "ds2_z2_pickup_1",
+          "section": "pickup",
+          "safe_title": "Prendre le fragment d'Estus dans le puits (frappe la pierre)",
+          "real_title": "Fragment d'Estus (puits de Majula) + serment + geste",
+          "hint": "Une pierre est posée sur le rebord du puits.",
+          "instruction": "Frappe la pierre posée sur le rebord du puits : elle tombe et fait remonter un fragment d'Estus gratuit ! Ramasse aussi l'accès à la cabane du forgeron après avoir acheté la clé en zone 3.",
+          "full_explanation": "Pense à parler à la gardienne du feu pour monter de niveau.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }]
+        },
+        {
+          "id": "ds2_z2_npc_1",
+          "section": "npc",
+          "safe_title": "Parler au guerrier de l'obélisque et au chat marchand",
+          "real_title": "Saulden (serment + geste) & Sweet Shalquoir",
+          "hint": "Garde aussi un œil sur le marchand d'armures (débloque la boutique).",
+          "instruction": "Obtiens le serment des humbles et le geste « Welcome ». N'attaque aucun PNJ du village.",
+          "full_explanation": "De nombreux PNJ reviendront peupler ce village pour le trophée Rassemblement d'exilés.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_exiles",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_03",
+      "order": 3,
+      "safe_label": "Zone 3",
+      "real_name": "Forêt des géants défunts",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z3_todo_1",
+          "section": "todo",
+          "safe_title": "Acheter la clé du forgeron, battre le 1er boss et récupérer le bouclier 100 %",
+          "real_title": "Melentia (clé Lenigrast), Last Giant, Bouclier Drangleic",
+          "hint": "La vieille marchande près du 2e feu vend aussi un anneau +20 % âmes si tu dépenses 10 000 âmes chez elle !",
+          "instruction": "Achète la clé de la forge du hub (1 000 âmes) à la marchande, bats le premier boss (et ouvre la salle secrète avec le cartographe Cale pour le trophée de la carte !), puis récupère le bouclier 100 % physique juste après le 2e boss.",
+          "full_explanation": "Dépense aussi chez la marchande pour qu'elle déménage au hub (et offre son anneau argenté).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_last_giant",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }]
+        },
+        {
+          "id": "ds2_z3_npc_1",
+          "section": "npc",
+          "safe_title": "Épuiser les dialogues du cartographe caché dans la grotte",
+          "real_title": "Cale le cartographe (trophée Carte curieuse)",
+          "hint": "Il te remet la clé du manoir du hub.",
+          "instruction": "Après le tunnel des rochers, parle au personnage jusqu'à recevoir la clé de la maison du hub.",
+          "full_explanation": "Reviens-le voir en fin de partie quand les 8 flammes de la carte seront allumées.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_map",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_04",
+      "order": 4,
+      "safe_label": "Zone 4",
+      "real_name": "Tour des flammes de Heide & Cathédrale bleue",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z4_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer l'anneau limitant la perte de PV en carcasse !",
+          "real_title": "Anneau de lien (Ring of Binding)",
+          "hint": "Coffre devant l'arène de la cathédrale.",
+          "instruction": "Indispensable pour débuter : empêche tes PV max de descendre sous 75 % quand tu meurs plusieurs fois !",
+          "full_explanation": "Épuise aussi les dialogues du PNJ après le boss principal : elle vend les miracles et débloque le passage vers la zone 7.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }]
+        },
+        {
+          "id": "ds2_z4_npc_1",
+          "section": "npc",
+          "safe_title": "Revenir à la cathédrale avec une marque de fidélité (serment + geste)",
+          "real_title": "Blue Sentinel Targray (serment Protecteurs + geste Duel Bow)",
+          "hint": "Tu trouveras la marque gratuite dans la zone 7.",
+          "instruction": "Rejoins le serment et apprends le geste obligatoire.",
+          "full_explanation": "Achète aussi les miracles du PNJ clerc après le premier boss (elle ira au hub ensuite).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_cov_blue",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_05",
+      "order": 5,
+      "safe_label": "Zone 5",
+      "real_name": "Quai de la désolation (No-Man's Wharf)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z5_alert_1",
+          "section": "alert",
+          "safe_title": "INVOQUE le PNJ au masque contre le boss ici (quête 1/3) !",
+          "real_title": "Lucatiel de Mirrah (doit survivre au combat !)",
+          "hint": "Parle-lui près du feu, ouvre le raccourci vers le bateau, puis invoque-la.",
+          "instruction": "Fais en sorte qu'elle survive jusqu'à la mort du boss du bateau (cela compte 1/3 pour son trophée très ratable).",
+          "full_explanation": "Parle aussi au vendeur de sorcellerie au bout du ponton (8 INT requis) pour qu'il vienne au hub et te vende ses sorts.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_lucatiel",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" },
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_06",
+      "order": 6,
+      "safe_label": "Zone 6",
+      "real_name": "La Forteresse oubliée, Beffroi de la Lune & Éminence de la Pécheresse",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z6_todo_1",
+          "section": "todo",
+          "safe_title": "Allumer le brasero du forgeron, dépétrifier le vendeur de sorts, serment clocheurs + Feu primordial 1",
+          "real_title": "McDuff (Dull Ember + trophée), Straid (échanges + geste Mock), Bell Keepers, Lost Sinner (Lucatiel 2/3)",
+          "hint": "Garde une branche odorante pour le vendeur pétrifié tout en haut.",
+          "instruction": "1) Forgeron : allume la torche, apporte la braise terne (trouvée dans cette zone sur SotFS), dépense ~14 000 âmes et parle-lui. 2) Vendeur pétrifié : échange d'âmes de boss contre sorts + geste. 3) Beffroi : serment clocheurs. 4) Boss du fond : invoque la chevaleresse au masque (doit survivre !).",
+          "full_explanation": "En NG+, le boss primordial 1 lâche aussi une âme supplémentaire pour une pyromancie obligatoire.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "ds2_t_sinner",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_07",
+      "order": 7,
+      "safe_label": "Zone 7",
+      "real_name": "Bosquet du chasseur (Huntsman's Copse)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z7_npc_1",
+          "section": "npc",
+          "safe_title": "Vendeur de maléfices (20 INT / 20 FOI pour don), geste du prisonnier + serment du sang",
+          "real_title": "Felkin (maléfices), Creighton (geste Fist Pump), Brotherhood of Blood",
+          "hint": "Pense à récupérer le Token of Fidelity gratuit sous le pont.",
+          "instruction": "Parle au vendeur assis dès le début de la zone (revient plus tard à 20/20 pour son équipement gratuit). Apprends le geste du personnage près du 2e feu. Rejoins le serment du sang après le boss optionnel du chariot (avec le Token of Spite du puits).",
+          "full_explanation": "Ramasse aussi la sorcellerie cachée dans la hutte (Soul Spear).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_cov_blood",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" },
+            { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_08",
+      "order": 8,
+      "safe_label": "Zone 8",
+      "real_name": "Vallée des récoltes & Aiguille de terre",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z8_todo_1",
+          "section": "todo",
+          "safe_title": "Serment solaire + geste, rencontre de l'échelliste + brûle le moulin !",
+          "real_title": "Heirs of the Sun (+ Praise the Sun), Gilligan, brûler le moulin devant Mytha",
+          "hint": "Emporte une torche devant la grande roue en bois !",
+          "instruction": "Rejoins le serment solaire à l'autel caché (pour le futur rang 3 = 30 médailles !), parle au fabricant d'échelles pour qu'il vienne au hub, puis brûle l'axe du moulin avant le boss pour vider le poison de l'arène.",
+          "full_explanation": "Récupère aussi le miracle Lightning Spear et la sorcellerie Great Heavy Soul Arrow.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_cov_sun",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_09",
+      "order": 9,
+      "safe_label": "Zone 9",
+      "real_name": "Forteresse de fer & Beffroi du Soleil",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z9_todo_1",
+          "section": "todo",
+          "safe_title": "Spot hors ligne du serment clocheurs (30 kills), 2 pyromancies + Feu primordial 2",
+          "real_title": "Mad Warrior (Belfry Sol → Hidden Weapon), Chaos Storm, Immolation, Old Iron King",
+          "hint": "Reviens ici avec la clé lourde pour le DLC 2 !",
+          "instruction": "Le marchand du début vend des sorts utiles et accepte plus tard l'œuf de dragon (serment 7). Le beffroi annexe permet de farmer le guerrier rouge hors ligne jusqu'au rang 2 des clocheurs pour la sorcellerie Hidden Weapon.",
+          "full_explanation": "Pense à invoquer la chevaleresse au masque contre le boss optionnel de la lave si tu as besoin d'une invocation supplémentaire.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "ds2_t_iron_keep",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot DS2 — Pyromancies", "url": "https://darksouls2.wikidot.com/pyromancies", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_10",
+      "order": 10,
+      "safe_label": "Zone 10 (Fond du puits)",
+      "real_name": "Tombe des Saints, Le Ravin & Ravin Noir",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z10_todo_1",
+          "section": "todo",
+          "safe_title": "Serment des rongeurs, sorts cachés, rencontre 1/3 serment abyssal + Feu primordial 3",
+          "real_title": "Rat King, Grandahl (1/3), clé des géants, Lucatiel 3/3, The Rotten",
+          "hint": "Descends depuis l'échelle du hub (achète la plus chère pour le trophée de l'échelliste !).",
+          "instruction": "Récupère la clé lourde (accès DLC 1), l'âme de géant (tue les 2 géants du fond de la grotte !), parle au vieil homme du serment abyssal (1/3) et invoque la chevaleresse contre le boss primordial 3.",
+          "full_explanation": "Allume une torche dans les échafaudages sombres pour t'orienter facilement et récupère les sorts cachés (Dark Fog, Scraps of Life, Great Magic Weapon).",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "ds2_t_gulch",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Covenants", "url": "https://darksouls2.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_11",
+      "order": 11,
+      "safe_label": "Zone 11",
+      "real_name": "Bois ombragés & Portes de Pharros",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z11_todo_1",
+          "section": "todo",
+          "safe_title": "Pyromancienne (tenue), tête du guerrier (geste+trophée), homme-scorpion (geste), abyssal 2/3",
+          "real_title": "Rosabeth, Vengarl, Manscorpion Tark (anneau des murmures), Grandahl 2/3",
+          "hint": "Achète l'Anneau des murmures au chat du hub avant de parler à l'homme-scorpion !",
+          "instruction": "Dépétrifie la pyromancienne et offre-lui une pièce d'armure. Longe la gauche dans le brouillard pour la tête du guerrier (trophée + geste). Parle à l'homme-scorpion après son boss (geste Warmup). Rencontre le vieil homme abyssal (2/3).",
+          "full_explanation": "C'est aussi ici que se trouve la sorcellerie Repair sur SotFS et le maléfice Twisted Barricade.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_vengarl",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" },
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_12",
+      "order": 12,
+      "safe_label": "Zone 12",
+      "real_name": "Crique de Brightstone Tseldora",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z12_todo_1",
+          "section": "todo",
+          "safe_title": "Invocation PNJ à épée bleue (1/3) + Feu primordial 4",
+          "real_title": "Benhart de Jugo (congrégation) + Freja (torche repousse petites araignées)",
+          "hint": "Tu peux refaire ce boss très facile avec des Ascètes pour valider 3/3 d'un coup !",
+          "instruction": "Invoque le guerrier à épée bleue contre le petit boss de la chapelle. Porte une torche dans le combat contre l'araignée géante pour être tranquille avec les petites. Pense aussi au forgeron oiseau libérable avec une branche.",
+          "full_explanation": "En NG+, ce boss lâche l'âme nécessaire à Crystal Soul Spear.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "ds2_t_brightstone",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_13",
+      "order": 13,
+      "safe_label": "Zone 13 (Château — cible NG++)",
+      "real_name": "Château de Drangleic",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z13_alert_1",
+          "section": "alert",
+          "safe_title": "C'est ici que tu achètes les 3 derniers sorts en vrai NG++ !",
+          "real_title": "Chancelier Wellager (geste en NG + 3 sorts de serment en vrai NG++)",
+          "hint": "Les Ascètes de feu NE fonctionnent PAS pour lui.",
+          "instruction": "En NG : apprends son geste obligatoire. En vrai NG++ : reviens lui acheter Bountiful Sunlight, Wrath of the Gods et Great Chaos Fireball. Rencontre aussi le vieil homme abyssal (3/3) sous la pièce aux portes !",
+          "full_explanation": "Invoque le guerrier à épée bleue contre le boss du toit (2/3).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 3],
+          "related_trophy_id": "ds2_t_lgk",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" },
+            { "label": "Wikidot DS2 — Miracles", "url": "https://darksouls2.wikidot.com/miracles", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_14",
+      "order": 14,
+      "safe_label": "Zone 14",
+      "real_name": "Sanctuaire d'Amana & Crypte des morts-vivants",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z14_alert_1",
+          "section": "alert",
+          "safe_title": "ÉTEINS ta torche devant le gardien de la crypte !",
+          "real_title": "Agdayne (geste + sorts) + Velstadt + Anneau du Roi + Vendrick",
+          "hint": "Ne fais pas de lumière quand il te le demande.",
+          "instruction": "Approche le gardien sans torche pour apprendre le geste obligatoire et acheter ses sorts. Récupère l'Anneau du Roi après le chevalier gardien. N'affronte le roi errant qu'une fois les 4–5 âmes de géants collectées !",
+          "full_explanation": "Apporte aussi un arc avec des flèches empoisonnées pour traverser facilement la zone inondée précédente.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_kings_ring",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" },
+            { "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_15",
+      "order": 15,
+      "safe_label": "Zone 15 (Quête PNJ critique)",
+      "real_name": "Forteresse d'Aldia (Aldia's Keep)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z15_alert_1",
+          "section": "alert",
+          "safe_title": "DOUBLE ALERTE : ne libère PAS le sorcier enfermé & vérifie les 3 invocations avant de parler !",
+          "real_title": "Lucatiel (point final) + Navlaan (NE PAS tirer le levier !)",
+          "hint": "Lis les messages au sol : « Ne tire pas ! ».",
+          "instruction": "1) Ne parle à la chevaleresse au feu qu'APRÈS qu'elle a survécu à 3 boss (sinon trophée raté jusqu'en NG+). 2) Ne tire JAMAIS le levier du sorcier enfermé : parle-lui en CARCASSE pour recevoir ses quêtes d'assassinat et obtenir les 2 sorts uniques (sans tuer les PNJ, montre simplement les preuves !).",
+          "full_explanation": "Il donne 1 sorcellerie (Unleash Magic) et 1 pyromancie (Forbidden Sun) indispensables !",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_lucatiel",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot DS2 — Pyromancies", "url": "https://darksouls2.wikidot.com/pyromancies", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_16",
+      "order": 16,
+      "safe_label": "Zone 16",
+      "real_name": "Aire & Sanctuaire du Dragon + Mémoires",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z16_todo_1",
+          "section": "todo",
+          "safe_title": "Objet de mémoire, œuf draconique, capitaine + trophée du roi errant",
+          "real_title": "Ashen Mist Heart, Petrified Egg, Captain Drummond, Benhart 3/3, Vendrick",
+          "hint": "Récupère la sorcellerie Crystal Magic Weapon et la dernière âme de géant.",
+          "instruction": "Parle au dragon géant pour le cœur de mémoire (pas besoin de le combattre !), récupère l'œuf pétrifié pour le serment 7, explore les mémoires des géants (parle au capitaine après le boss pour son trophée + geste !), puis termine le roi errant.",
+          "full_explanation": "Tu peux invoquer le guerrier à épée bleue dans la mémoire du seigneur géant pour valider 3/3.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_ancient_dragon",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Wikidot DS2 — Gestures", "url": "https://darksouls2.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_17",
+      "order": 17,
+      "safe_label": "Zone 17 (DLC 1 — OBLIGATOIRE SotFS !)",
+      "real_name": "Shulva, cité-sanctuaire (Crown of the Sunken King)",
+      "optional": false,
+      "is_dlc": true,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z17_pickup_1",
+          "section": "pickup",
+          "safe_title": "4 sorts DLC OBLIGATOIRES à ramasser ici",
+          "real_title": "Focus Souls, Denial, Dark Greatsword, Promised Walk of Peace",
+          "hint": "Accessible depuis l'autel après le feu primordial du gouffre (clé dans le ravin noir).",
+          "instruction": "Récupère la sorcellerie (Focus Souls), le miracle (Denial) et les 2 maléfices (Dark Greatsword et Promised Walk of Peace) : tous obligatoires sur Scholar of the First Sin (PS4/PS5) !",
+          "full_explanation": "Pense à utiliser une arme physique +10 : les ennemis DLC résistent fortement à la magie.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_sorceries",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot DS2 — Miracles", "url": "https://darksouls2.wikidot.com/miracles", "status": "verifie" },
+            { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_18",
+      "order": 18,
+      "safe_label": "Zone 18 (DLC 2 — OBLIGATOIRE SotFS !)",
+      "real_name": "Tour de Brume (Crown of the Old Iron King)",
+      "optional": false,
+      "is_dlc": true,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z18_pickup_1",
+          "section": "pickup",
+          "safe_title": "4 sorts DLC OBLIGATOIRES + 12 fragments d'âme à réunir !",
+          "real_title": "Dance of Fire, Fire Snake, Outcry (12 fragments Nadalia), Recollection",
+          "hint": "Accessible depuis l'autel après le feu primordial de la forteresse de lave (clé dans la fosse de la forêt).",
+          "instruction": "Récupère les 2 pyromancies au sol, le maléfice Recollection, et utilise les coins de fonderie (plus le dernier fragment après le grand boss chevalier) pour réunir l'âme complète et l'échanger contre la pyromancie Outcry !",
+          "full_explanation": "Garde au moins 1 coin pour l'idole derrière le boss principal du DLC.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_pyros",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Pyromancies", "url": "https://darksouls2.wikidot.com/pyromancies", "status": "verifie" },
+            { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_19",
+      "order": 19,
+      "safe_label": "Zone 19 (DLC 3 — OBLIGATOIRE SotFS !)",
+      "real_name": "Eleum Loyce gelée (Crown of the Ivory King)",
+      "optional": false,
+      "is_dlc": true,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Trophy Guide", "url": "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z19_pickup_1",
+          "section": "pickup",
+          "safe_title": "3 sorts DLC OBLIGATOIRES à ramasser ici",
+          "real_title": "Soul Flash, Splintering Lightning Spear, Dark Dance",
+          "hint": "Accessible via l'autel sur la route du château (fleur glacée trouvée au château).",
+          "instruction": "Explore la cité (après avoir arrêté le vent glacial pour débloquer tous les coffres !) et récupère la sorcellerie (Soul Flash), le miracle (Splintering Lightning Spear) et le maléfice (Dark Dance).",
+          "full_explanation": "Après ces 3 DLC, il ne reste que la fin de NG puis NG+ / vrai NG++ !",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_hexes",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS2 — Sorceries", "url": "https://darksouls2.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot DS2 — Miracles", "url": "https://darksouls2.wikidot.com/miracles", "status": "verifie" },
+            { "label": "Wikidot DS2 — Hexes", "url": "https://darksouls2.wikidot.com/hexes", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds2_zone_20",
+      "order": 20,
+      "safe_label": "Zone 20 (Fin — NE lance pas le NG+ automatiquement)",
+      "real_name": "Trône du Désir (Throne of Want)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS2 — Game Progress Route", "url": "https://darksouls2.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds2_z20_todo_1",
+          "section": "todo",
+          "safe_title": "Vaincre le dernier boss puis revenir au hub quand tu veux lancer le NG+",
+          "real_title": "Trophée The Heir (tu peux finir DLC & farms après les crédits !)",
+          "hint": "Le NG+ se déclenche manuellement au feu central du village.",
+          "instruction": "Termine le combat final pour le trophée Or, puis vérifie la checklist pré-NG+ avant de lancer manuellement le voyage 2 au feu du hub.",
+          "full_explanation": "Garde aussi un œil sur les 4 âmes NG+ et le futur passage en vrai NG++.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds2_t_heir",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS2 — Trophies", "url": "https://darksouls2.wikidot.com/trophies", "status": "verifie" }]
+        }
+      ]
+    }
+  ]
+}
