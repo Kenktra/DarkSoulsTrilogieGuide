@@ -1,0 +1,349 @@
+{
+  "zones": [
+    {
+      "id": "ds3_zone_01",
+      "order": 1,
+      "safe_label": "Zone 1 (Départ)",
+      "real_name": "Cimetière des cendres & Sanctuaire de Lige-Feu",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z1_todo_1",
+          "section": "todo",
+          "safe_title": "Vaincre le boss tutoriel et récupérer les premiers gestes au hub",
+          "real_title": "Iudex Gundyr + gestes de base (Hawkwood, Andre, nid sur le toit)",
+          "hint": "Parle deux fois au forgeron et échange un os du retour au nid sur le toit.",
+          "instruction": "Bats le boss pour ouvrir le hub. Parle au forgeron (geste Hurrah), au guerrier assis (geste Collapse), repose-toi au feu (geste Rest), et saute depuis l'arbre sur le toit (ou clé de la tour) pour un fragment d'Estus et un geste au nid.",
+          "full_explanation": "Note : en NG+, reviens chercher les anneaux +1/+2 disséminés dès le début.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "ds3_t_b_gundyr",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_02",
+      "order": 2,
+      "safe_label": "Zone 2",
+      "real_name": "Grand Mur de Lothric",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z2_todo_1",
+          "section": "todo",
+          "safe_title": "Libérer le voleur prisonnier, prendre le serment + battre le boss de la porte",
+          "real_title": "Greirat (geste Curl Up), Serment Voie bleue, Vordt",
+          "hint": "La clé de la cellule est au niveau inférieur.",
+          "instruction": "Libère le prisonnier (donne-lui l'os plus tard pour son geste !), parle à la prêtresse en face de l'arène pour le serment 2, bats le boss et garde son âme pour un anneau !",
+          "full_explanation": "Reviens aussi voir le PNJ mystérieux au hub une fois la clé de la chambre obtenue (geste Applause).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_b_vordt",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_03",
+      "order": 3,
+      "safe_label": "Zone 3 (Quêtes critiques !)",
+      "real_name": "Camp des morts-vivants (Undead Settlement)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z3_alert_1",
+          "section": "alert",
+          "safe_title": "2 actions très ratables : le pèlerin du pont & la cage du serment secret !",
+          "real_title": "Yoel de Londor (5 niveaux gratuits avant les marais) + Mound-makers (avant Greatwood)",
+          "hint": "Explore bien la corniche du pont brisé et la maison avec un ennemi neutre portant une cage.",
+          "instruction": "1) Recrute le pèlerin au bout du pont (prends ses 5 niveaux gratuits + son geste au hub AVANT le 1er seigneur !). 2) Monte dans la cage de l'ennemi neutre AVANT de battre le boss géant pour rejoindre le serment 6 !",
+          "full_explanation": "Sauve aussi le pyromancien (geste Welcome), la prêtresse (geste Prayer), l'os de la femme du voleur (geste Curl Up), l'insigne solaire et bats le boss pour le fourneau de transposition des âmes.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_cov_mm",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_04",
+      "order": 4,
+      "safe_label": "Zone 4",
+      "real_name": "Route des sacrifices & Bastion de Farron",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z4_alert_1",
+          "section": "alert",
+          "safe_title": "Remets au moins 1 parchemin au sorcier & vérifie les gestes d'invocation avant le 1er seigneur !",
+          "real_title": "Orbeck + Serment Blue Sentinels + Watchdogs of Farron + Gestes (Sirris / Heysel / Gotthard / Londor) + Abyss Watchers",
+          "hint": "C'est ici que se situe le principal conflit PNJ pour le trophée des 33 gestes.",
+          "instruction": "Récupère l'insigne des sentinelles, les cendres pour obtenir le geste de l'alliée au hub (AVANT toute offrande à la cathédrale !), la braise et les parchemins du sorcier, le serment du grand loup (+ son geste), et bats le 1er Seigneur après avoir vérifié tes 5 niveaux gratuits du pèlerin !",
+          "full_explanation": "Garde aussi le geste d'invocation de l'ennemi rouge du marais pour le NG+ si tu veux protéger la quête de l'alliée en NG.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_lord_watchers",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" },
+            { "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_05",
+      "order": 5,
+      "safe_label": "Zone 5",
+      "real_name": "Cathédrale des profondeurs",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z5_alert_1",
+          "section": "alert",
+          "safe_title": "Découvre le serment de la cathédrale MAIS n'offre RIEN tant que la quête alliée n'est pas finie !",
+          "real_title": "Rosaria's Fingers + Patches (gestes Prostration/Squat) + Siegward (geste Rejoice) + Diacres",
+          "hint": "Regarde aussi dans le puits à côté de la chapelle pour le chevalier en armure ronde !",
+          "instruction": "Récupère l'insigne du serment sans faire d'offrande (pour ne pas casser la quête de l'anneau Silvercat). Suis le piège du pont pour les 2 gestes du marchand malicieux et rends son armure au chevalier du puits.",
+          "full_explanation": "Garde l'âme du boss des prêtres pour une sorcellerie.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_b_deacons",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" },
+            { "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_06",
+      "order": 6,
+      "safe_label": "Zone 6",
+      "real_name": "Catacombes de Carthus & Lac incandescent",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z6_todo_1",
+          "section": "todo",
+          "safe_title": "Geste d'envahisseur, spot vertèbres, boss des bracelets + lac optionnel",
+          "real_title": "Tsorig (geste My Thanks), squelettes rouges (vertèbres), Wolnir, Old Demon King",
+          "hint": "Sois en forme Hôte des braises pour l'envahisseur des catacombes.",
+          "instruction": "Récupère le tome pyromancie caché, la braise et les objets du lac souterrain en cassant le pont devant le boss. Parle au voyageur à la sortie.",
+          "full_explanation": "Les âmes des 2 boss servent aux pyromancies (transposition).",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_b_wolnir",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_07",
+      "order": 7,
+      "safe_label": "Zone 7",
+      "real_name": "Irithyll de la Vallée boréale & Anor Londo",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z7_todo_1",
+          "section": "todo",
+          "safe_title": "Quête alliée (anneau), pont invisible (serment Lune noire), serment sous le mur illusoire + spot farm n°1 !",
+          "real_title": "Sirris (Silvercat Ring), Anri (Quiet Resolve), Pontiff, Aldrich Faithful, Blade of the Darkmoon, Aldrich + farm Preuves",
+          "hint": "Touche la marque de l'alliée sur le pont à l'entrée pour obtenir l'anneau indispensable !",
+          "instruction": "Sauve le chevalier voyageur (geste Quiet Resolve), trouve le serment caché derrière le mur illusoire après le pontife, marche sur le pont invisible devant la tour pour rejoindre le serment de la Lune noire, puis farme les 2 chevaliers en haut de l'escalier pour les 30 preuves (si hors ligne).",
+          "full_explanation": "Garde la rapière du sage en main gauche, le casque mimique et les pièces rouillées pour accélérer ce farm.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_lord_aldrich",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_08",
+      "order": 8,
+      "safe_label": "Zone 8",
+      "real_name": "Donjon d'Irithyll & Capitale profanée",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z8_todo_1",
+          "section": "todo",
+          "safe_title": "Libérer la pyromancienne sombre, geste près du feu, braise + 2e Seigneur",
+          "real_title": "Karla (tomes sombres), geste Stretch Out, Profaned Coal, Yhorm",
+          "hint": "Pense à noter le tapis devant la statue pour revenir après la zone 9 !",
+          "instruction": "Ramasse les clés du donjon pour libérer la pyromancienne (confie-lui les tomes sombres !), ramasse le geste sur le cadavre près du feu de la capitale, et bats le géant avec l'arme posée près du trône.",
+          "full_explanation": "Libère aussi le chevalier oignon si tu as poursuivi sa quête.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "ds3_t_lord_yhorm",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_09",
+      "order": 9,
+      "safe_label": "Zone 9",
+      "real_name": "Château de Lothric, Jardin du Roi consumé & Grandes Archives",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z9_todo_1",
+          "section": "todo",
+          "safe_title": "Autel solaire (geste), geste du dragon, parchemin final + 4e Seigneur",
+          "real_title": "Dancer, Dragonslayer Armour, Altar of Sunlight (Praise the Sun), Oceiros (Path of the Dragon), Grand Archives, Twin Princes",
+          "hint": "Pense à vérifier l'autel juste après le gardien du pont !",
+          "instruction": "Prie à l'autel solaire (geste + offrandes 30 médailles), bats le roi caché dans le jardin pour le geste du dragon (et le mur illusoire vers la zone 10), récupère les derniers parchemins/anneaux des Archives et bats le 4e Seigneur.",
+          "full_explanation": "N'oublie pas l'anneau sur le toit au-dessus de la salle finale et le dernier parchemin du sorcier.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "ds3_t_lord_lothric",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Wikidot DS3 — Gestures", "url": "https://darksouls3.wikidot.com/gestures", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_10",
+      "order": 10,
+      "safe_label": "Zone 10 (Zone secrète 1 — sombre)",
+      "real_name": "Sépultures oubliées (Untended Graves)",
+      "optional": true,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z10_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer les yeux cachés (fin B), le fragment d'épée + l'âme de l'anneau",
+          "real_title": "Champion Gundyr (Prisoner's Chain), Eyes of a Fire Keeper, Hornet Ring",
+          "hint": "Frappe le mur illusoire dans le hub sombre.",
+          "instruction": "Bats le champion (garde son âme pour l'anneau !), puis entre dans la version sombre du sanctuaire pour récupérer les yeux nécessaires à la fin B et les objets/anneaux uniques.",
+          "full_explanation": "Un anneau +2/+3 apparaît aussi ici lors des cycles suivants.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "ds3_t_untended",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_11",
+      "order": 11,
+      "safe_label": "Zone 11 (Zone secrète 2 — montagne)",
+      "real_name": "Pic du dragon ancien (Archdragon Peak)",
+      "optional": true,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z11_todo_1",
+          "section": "todo",
+          "safe_title": "2 boss optionnels, cendres de matériaux infinis + miracle & dernier anneau NG++",
+          "real_title": "Ancient Wyvern, Nameless King (Lightning Storm), Dragon Chaser's Ashes, Covetous Gold Serpent Ring +2 (NG++)",
+          "hint": "Utilise le geste du dragon sur le tapis dans la zone 8.",
+          "instruction": "Fais l'attaque plongeante sur le 1er boss, sonne la cloche pour le 2e boss (garde son âme pour un miracle obligatoire !), ramasse les cendres d'achat infini de titanite et reviens ici en NG++ pour les anneaux +2.",
+          "full_explanation": "Les 2 DLC (non listés ici) ne donnent aucun trophée et ne comptent pour aucune collection DS3.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 3],
+          "related_trophy_id": "ds3_t_b_nk",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+        }
+      ]
+    },
+    {
+      "id": "ds3_zone_12",
+      "order": 12,
+      "safe_label": "Zone 12 (Fin — NE lance pas le NG+ automatiquement)",
+      "real_name": "Fourneau de la Première Flamme",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [{ "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }],
+      "items": [
+        {
+          "id": "ds3_z12_todo_1",
+          "section": "todo",
+          "safe_title": "Déclencher l'une des 3 fins (pense à la copie de sauvegarde avant !)",
+          "real_title": "Fin A / B / C — puis choix manuel du NG+ au hub",
+          "hint": "Tu pourras revenir au hub finir tes achats et farms après les crédits.",
+          "instruction": "Vérifie la fin que tu prépares pour ce cycle (A = standard, B = yeux remis + invocation sans attaquer, C = 8 marques sombres de la quête complète).",
+          "full_explanation": "Complète la checklist pré-NG+ avant de choisir « Commencer le voyage suivant » au feu du hub.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "ds3_t_end_1",
+          "verified": true,
+          "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+        }
+      ]
+    }
+  ]
+}

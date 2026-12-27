@@ -1,0 +1,145 @@
+{
+  "base_estimate_hours_min": 70.0,
+  "base_estimate_hours_max": 120.0,
+  "estimate_explanation": "Estimation transparente (non garantie) pour Dark Souls III (PS4/PS5) : dépend fortement du temps passé à farmer les objets de serment hors ligne (en particulier les 30 preuves de la Lune noire et les 30 vertèbres). Avec PS Plus + aide en ligne, le gain de temps sur les médailles et vertèbres est considérable. Les 3 cycles restent requis pour les 107 anneaux (+1, +2, +3) et les 3 fins.",
+  "estimate_sources": [
+    {
+      "label": "Wikidot DS3 — Trophies & Covenants",
+      "url": "https://darksouls3.wikidot.com/trophies",
+      "status": "verifie"
+    }
+  ],
+  "roadmap_steps": [
+    {
+      "id": "ds3_rm_ng",
+      "title": "Partie 1 (NG) — Exploration complète, 15 infusions, sorts, quêtes, 70 anneaux + Fin A ou C",
+      "cycle": 1,
+      "detail_safe": "Récupère les 8 serments, les 15 infusions, l'Estus et le feu max, les sorts (sauf fin de quête éventuelle), la majorité des 33 gestes et les 70 anneaux de base. Fais la quête complète de l'alliée du hub AVANT toute offrande au serment de la cathédrale ! DS3 ne lance pas le NG+ automatiquement.",
+      "estimated_hours_solo": 55.0,
+      "estimated_hours_coop": 42.0,
+      "notes_ps_plus": "Avec PS Plus + aide en ligne : farme rapidement les 30 médailles solaires et 30 vertèbres en duels amicaux.",
+      "notes_backup": "Copie de sauvegarde utile avant de choisir une fin ou d'offrir une langue pâle.",
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_rm_ng1",
+      "title": "Partie 2 (NG+) — 21 anneaux +1, geste manquant (conflit PNJ) + Fin B",
+      "cycle": 2,
+      "detail_safe": "Fais la quête conflictuelle laissée de côté en NG (ex. offrande au serment de la cathédrale → invocation du marais pour son geste), ramasse les anneaux +1 et fais la 2e fin.",
+      "estimated_hours_solo": 22.0,
+      "estimated_hours_coop": 16.0,
+      "notes_ps_plus": "Coopération pratique pour foncer vers les boss clés.",
+      "notes_backup": "Copie de sauvegarde recommandée avant le dernier choix.",
+      "sources": [{ "label": "Fextralife DS3 — Rings", "url": "https://darksouls3.wiki.fextralife.com/Rings", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_rm_ng2",
+      "title": "Partie 3 (NG++) — 16 anneaux +2, Life Ring +3, dernière fin & Platine",
+      "cycle": 3,
+      "detail_safe": "Termine jusqu'à la montagne secrète pour le dernier anneau +2 et les dernières zones pour le Life Ring +3 (les anneaux NG/NG+ restants sont toujours ramassables ici !), puis déclenche la 3e fin.",
+      "estimated_hours_solo": 20.0,
+      "estimated_hours_coop": 14.0,
+      "notes_ps_plus": "Coopération possible sur les boss difficiles de NG++.",
+      "notes_backup": "Aucune sauvegarde ne remplace légitimement l'accès NG++ pour les anneaux +2/+3.",
+      "sources": [{ "label": "Fextralife DS3 — Rings", "url": "https://darksouls3.wiki.fextralife.com/Rings", "status": "verifie" }]
+    }
+  ],
+  "boss_souls": [
+    {
+      "id": "ds3_bs_multi",
+      "safe_label": "Âmes de boss donnant un anneau ou sort obligatoire (NE PAS CONSOMMER)",
+      "real_name": "Vordt, Stray Demon, Crystal Sage, Deacons, Wolnir, Old Demon King, Oceiros, Champion Gundyr, Nameless King, Twin Princes",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Anneaux (Vordt, Stray Demon, Champion Gundyr)", "reward_spoiler": "Pontiff's Left Eye, Havel's Ring, Prisoner's Chain", "base_weapon_required": "Transposition chez Ludleth au hub", "trophy_id": "ds3_t_rings", "note": "Garde aussi 1 copie pour les sorts !" },
+        { "cycle": 1, "reward_safe": "Sorts (Crystal Sage, Deacons, Wolnir, Old Demon King, Oceiros, Nameless King)", "reward_spoiler": "Crystal Hail, Deep Soul, Black Serpent, Chaos Bed Vestiges, White Dragon Breath, Lightning Storm", "base_weapon_required": "Transposition chez Ludleth au hub", "trophy_id": "ds3_t_sorceries", "note": "Si tu transposes une arme par erreur, reprends l'âme en NG+." }
+      ],
+      "sources": [
+        { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" },
+        { "label": "Fextralife DS3 — Rings", "url": "https://darksouls3.wiki.fextralife.com/Rings", "status": "verifie" }
+      ]
+    }
+  ],
+  "ng_plus_kept": [
+    "Équipement, anneaux, sorts, gestes, niveau Estus (+10 et 15 fioles), stats et âmes",
+    "Rangs et objets de serments déjà donnés"
+  ],
+  "ng_plus_lost": [
+    "Braises d'infusion et cendres marchandes",
+    "Clés de progression et accès aux feux de camp",
+    "Toutes les quêtes PNJ (réinitialisées)"
+  ],
+  "pre_ng_plus_checklist": [
+    {
+      "id": "ds3_png_1",
+      "section": "todo",
+      "safe_title": "Terminer le trophée des 15 infusions avant de perdre les braises",
+      "real_title": "Master of Infusion",
+      "hint": "Les 4 braises disparaissent en NG+.",
+      "instruction": "Réalise les 15 infusions tant que le forgeron a encore toutes tes braises.",
+      "full_explanation": "Gagne un temps précieux sur NG+ et NG++.",
+      "missable": false,
+      "persists_ng_plus": true,
+      "cycles": [1],
+      "verified": true,
+      "sources": [{ "label": "Fextralife DS3 — Infusion", "url": "https://darksouls3.wiki.fextralife.com/Infusion", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_png_2",
+      "section": "todo",
+      "safe_title": "Acheter tous les sorts des vendeurs et vérifier les objets de serment",
+      "real_title": "Parchemins, tomes et serments",
+      "hint": "Les PNJ vendeurs retournent tous à leur emplacement initial en NG+.",
+      "instruction": "Récupère toutes les plaques de titanite du cycle et complète tes achats avant de lancer le voyage 2 au feu du hub.",
+      "full_explanation": "Pense à faire tes achats avec les cendres du pic du dragon tant qu'elles sont chez la marchande.",
+      "missable": true,
+      "persists_ng_plus": true,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+    }
+  ],
+  "save_backup_methods": [
+    {
+      "id": "ds3_bak_usb",
+      "console": "PS5 / PS4 (jeu PS4)",
+      "method": "Clé USB (sans PS Plus)",
+      "requires_ps_plus": false,
+      "steps": [
+        "Branche une clé USB (FAT32 ou exFAT).",
+        "Sur PS5 : Paramètres > Données sauvegardées > Données sauvegardées (PS4) > Copier sur lecteur USB.",
+        "Coche Dark Souls III: The Fire Fades Edition."
+      ],
+      "limits": "Fonctionne car le pack Trilogy contient la version PS4 du jeu. Quitte toujours le jeu avant copie.",
+      "sources": [{ "label": "PlayStation Support — Sauvegardes PS4/PS5", "url": "https://www.playstation.com/fr-fr/support/hardware/ps5-manage-storage-space/", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_bak_cloud",
+      "console": "PS4 / PS5",
+      "method": "Cloud PlayStation Plus",
+      "requires_ps_plus": true,
+      "steps": [
+        "Désactive la synchronisation automatique pour Dark Souls III.",
+        "Téléverse avant une fin ou une quête sensible."
+      ],
+      "limits": "Nécessite PS Plus actif.",
+      "sources": [{ "label": "PlayStation Support — Cloud PS Plus", "url": "https://www.playstation.com/fr-fr/support/subscriptions/ps-plus-cloud-storage/", "status": "verifie" }]
+    }
+  ],
+  "backup_reminders": [
+    {
+      "id": "ds3_rem_bak_1",
+      "section": "alert",
+      "safe_title": "Copie de sauvegarde recommandée avant le choix de fin",
+      "real_title": "Sécuriser les 3 fins (sans remplacer le NG++ pour les anneaux)",
+      "hint": "Évite de refaire une fin par erreur.",
+      "instruction": "Sauvegarde juste avant de déclencher la cinématique finale.",
+      "full_explanation": "Tu devras quand même atteindre le NG++ pour les anneaux +2/+3.",
+      "missable": true,
+      "persists_ng_plus": false,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+    }
+  ]
+}

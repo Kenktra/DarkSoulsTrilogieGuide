@@ -1,0 +1,44 @@
+{
+  "id": "ds3",
+  "title": "Dark Souls III: The Fire Fades Edition",
+  "edition": "Dark Souls Trilogy (PS4 / PS5) — 2 DLC intégrés (non requis pour le platine)",
+  "platforms": ["PS4", "PS5"],
+  "total_trophies": 43,
+  "platinum_count": 1,
+  "gold_count": 3,
+  "silver_count": 13,
+  "bronze_count": 26,
+  "online_required": false,
+  "dlc_required_for_platinum": false,
+  "min_playthroughs": "3 cycles (NG, NG+, NG++ pour les anneaux +2/+3 et les 3 fins ; les copies de sauvegarde ne remplacent pas les anneaux de NG++)",
+  "french_names_note": "Nombre (43) et rareté exacte (1 Platine, 3 Or, 13 Argent, 26 Bronze) vérifiés directement sur Wikidot DS3 (page Trophies). Les sites PSNProfiles, PSTHC, Exophase et TrueTrophies ayant bloqué l'accès direct automatisé (HTTP 403), les intitulés français officiels PSN non confirmés mot pour mot sont signalés « non vérifié » : le nom officiel anglais est affiché à côté après révélation.",
+  "sources": [
+    {
+      "label": "Wikidot DS3 — Trophies",
+      "url": "https://darksouls3.wikidot.com/trophies",
+      "status": "verifie",
+      "note": "Liste complète des 43 trophées PS avec rareté exacte."
+    },
+    {
+      "label": "Fextralife DS3 — Trophy & Achievement Guide",
+      "url": "https://darksouls3.wiki.fextralife.com/Trophy+&+Achievement+Guide",
+      "status": "verifie",
+      "note": "Recoupement des collections d'anneaux, sorts et gestes."
+    },
+    {
+      "label": "Wikidot DS3 — Covenants",
+      "url": "https://darksouls3.wikidot.com/covenants",
+      "status": "verifie",
+      "note": "Récompenses exactes des rangs 1 et 2."
+    }
+  ],
+  "non_verified_points": [
+    "Intitulés français exacts PSN de plusieurs trophées (sites FR bloqués en HTTP 403 lors de la lecture automatisée).",
+    "Durée exacte en heures (très variable selon le temps de farm des objets de serment hors ligne).",
+    "Taux exacts d'obtention des preuves/vertèbres/herbes hors ligne (non recoupés sur 2 sources dans ce lot)."
+  ],
+  "contradictions": [
+    "Dans Dark Souls III, contrairement à DS2 SotFS, les extensions DLC (anneaux, sorts, boss) ne comptent PAS pour les trophées.",
+    "Le trophée des anneaux (+1, +2, Life Ring +3) peut parfois ne pas se déclencher immédiatement : déposer puis ramasser l'anneau de départ (ou quelques anneaux) corrige généralement le blocage selon Fextralife."
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "game_version": "Dark Souls III: The Fire Fades Edition (PS4 / PS5 — Dark Souls Trilogy)",
+  "classes": [
+    {
+      "name_fr": "Chevalier",
+      "name_en": "Knight",
+      "level": 9,
+      "vit": 12,
+      "att": 10,
+      "end": 11,
+      "str_stat": 13,
+      "dex": 12,
+      "res": 15,
+      "int_stat": 9,
+      "fai": 9,
+      "best_for_styles": ["shield", "melee"],
+      "why_recommended": "Meilleure classe de départ polyvalente : épée longue, bouclier à 100 % de blocage physique et armure robuste dès la première minute.",
+      "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+    },
+    {
+      "name_fr": "Mercenaire",
+      "name_en": "Mercenary",
+      "level": 8,
+      "vit": 11,
+      "att": 12,
+      "end": 11,
+      "str_stat": 10,
+      "dex": 16,
+      "res": 10,
+      "int_stat": 10,
+      "fai": 8,
+      "best_for_styles": ["melee", "ranged"],
+      "why_recommended": "Démarre avec les Lames doubles (Sellsword Twinblades), considérées comme l'une des armes PvE les plus rapides et puissantes sur un build Dextérité.",
+      "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+    },
+    {
+      "name_fr": "Pyromancien",
+      "name_en": "Pyromancer",
+      "level": 8,
+      "vit": 11,
+      "att": 12,
+      "end": 10,
+      "str_stat": 12,
+      "dex": 9,
+      "res": 8,
+      "int_stat": 14,
+      "fai": 14,
+      "best_for_styles": ["magic", "melee"],
+      "why_recommended": "Équilibre parfait 14 INT / 14 FOI pour lancer les meilleures pyromancies et utiliser facilement la plupart des sorts du jeu.",
+      "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+    },
+    {
+      "name_fr": "Sorcier",
+      "name_en": "Sorcerer",
+      "level": 6,
+      "vit": 9,
+      "att": 16,
+      "end": 9,
+      "str_stat": 7,
+      "dex": 12,
+      "res": 7,
+      "int_stat": 16,
+      "fai": 7,
+      "best_for_styles": ["magic", "ranged"],
+      "why_recommended": "Meilleur départ pour un mage pur à distance (16 INT, 16 VOL), mais fragile au tout début.",
+      "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+    },
+    {
+      "name_fr": "Guerrier",
+      "name_en": "Warrior",
+      "level": 7,
+      "vit": 14,
+      "att": 6,
+      "end": 12,
+      "str_stat": 16,
+      "dex": 9,
+      "res": 11,
+      "int_stat": 8,
+      "fai": 9,
+      "best_for_styles": ["melee", "shield"],
+      "why_recommended": "Optimisé Force pure (16 FOR, 14 VIG, 12 END) pour porter des armes lourdes qui brisent la posture.",
+      "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+    }
+  ],
+  "gifts": [
+    {
+      "id": "ds3_life_ring",
+      "name_fr": "Anneau de vie",
+      "name_en": "Life Ring",
+      "safe_summary": "Bonus immédiat de PV max — idéal pour débuter sereinement.",
+      "full_summary": "Recommandé par Fextralife pour la survie dès le premier boss (compte aussi comme 1er anneau vers les 107).",
+      "recommended_for_platinum": true,
+      "caution": "Tu pourras aussi l'acheter plus tard si tu choisis un autre cadeau.",
+      "sources": [{ "label": "Fextralife DS3 — Burial Gifts", "url": "https://darksouls3.wiki.fextralife.com/Burial+Gifts", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_fire_gem",
+      "name_fr": "Gemme de feu",
+      "name_en": "Fire Gem",
+      "safe_summary": "Permet d'infuser ton arme de départ en Feu très tôt (beaucoup d'ennemis initiaux craignent le feu).",
+      "full_summary": "Très fort en tout début de partie puis remplaçable par une infusion Lourde/Acérée/Raffinée (compte aussi pour le trophée des 15 infusions !).",
+      "recommended_for_platinum": false,
+      "caution": "Retire la progression par les stats sur l'arme infusée.",
+      "sources": [{ "label": "Fextralife DS3 — Burial Gifts", "url": "https://darksouls3.wiki.fextralife.com/Burial+Gifts", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_sov_soul",
+      "name_fr": "Âme sans souverain",
+      "name_en": "Sovereignless Soul",
+      "safe_summary": "Donne immédiatement des âmes supplémentaires pour acheter/monter plus vite.",
+      "full_summary": "Pratique pour obtenir quelques niveaux dès l'arrivée au hub.",
+      "recommended_for_platinum": false,
+      "caution": "Avantage temporaire.",
+      "sources": [{ "label": "Fextralife DS3 — Burial Gifts", "url": "https://darksouls3.wiki.fextralife.com/Burial+Gifts", "status": "verifie" }]
+    }
+  ],
+  "guides": [
+    {
+      "id": "ds3_solo_melee_shield",
+      "style_tags": ["melee", "shield"],
+      "label": "Solo — Corps à corps & Bouclier (Qualité / Dextérité / Force)",
+      "game_version": "Dark Souls III: The Fire Fades Edition (PS4/PS5)",
+      "meta_mode": "solo",
+      "summary_safe": "Gameplay beaucoup plus rapide et nerveux que DS1/DS2 : la roulade coûte peu d'endurance et la charge d'équipement doit rester sous 70 % !",
+      "recommended_class": "Chevalier (polyvalent + bouclier 100 %) ou Mercenaire (DPS pur).",
+      "recommended_gift": "Anneau de vie (survie) ou Gemme de feu (dégâts initiaux).",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Début (Zones 1–5)",
+          "level_range": "Niv. 1–40",
+          "priorities": [
+            { "stat": "VIT", "target": 27, "reason": "Vigueur 27 = 1 000 PV (excellent palier de survie dès la première moitié)." },
+            { "stat": "END", "target": 20, "reason": "Endurance confortable pour esquiver et contre-attaquer." },
+            { "stat": "FOR/DEX", "target": 20, "reason": "Prépare les dégâts une fois ton arme infusée en Lourde/Acérée/Raffinée." }
+          ],
+          "upgrade_priority": "Infuse ton arme en Brute ou Feu pour les premières zones si tes stats offensives sont encore basses, puis passe en Lourde/Acérée/Raffinée vers mid-game.",
+          "gear_safe": "Épée droite / Lames doubles + bouclier 100 % physique + armure moyenne (< 70 % de charge).",
+          "gear_spoiler": "Épée longue / Épée droite de Lothric / Lames doubles de mercenaire + Bouclier de chevalier.",
+          "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Milieu & Fin NG",
+          "level_range": "Niv. 41–95",
+          "priorities": [
+            { "stat": "VIT", "target": 35, "reason": "Survie face aux derniers seigneurs et boss optionnels." },
+            { "stat": "END", "target": 30, "reason": "Enchaînements fluides et esquives." },
+            { "stat": "FOR/DEX", "target": 40, "reason": "Palier optimal classique sur un build Qualité (40/40) ou spécialisé." }
+          ],
+          "upgrade_priority": "Passe ton arme principale à +10. Garde une arme secondaire légère ou un arc pour le farm des serments.",
+          "gear_safe": "Arme principale +10 + anneau d'endurance/vie/poids.",
+          "gear_spoiler": "Chaîne du prisonnier (âme du boss de la zone secrète 1) + Anneau de grâce + Anneau de chloranthy.",
+          "sources": [{ "label": "Fextralife DS3 — Trophy Guide", "url": "https://darksouls3.wiki.fextralife.com/Trophy+&+Achievement+Guide", "status": "verifie" }]
+        },
+        {
+          "stage": "ng_plus",
+          "stage_label": "NG+ et NG++ (anneaux +2/+3)",
+          "level_range": "Niv. 96–130+",
+          "priorities": [
+            { "stat": "VIT", "target": 40, "reason": "Marge confortable pour courir jusqu'aux anneaux +2/+3 en NG++." },
+            { "stat": "FOR/DEX", "target": 40, "reason": "Tu peux maintenant investir en Chance (Luck) UNIQUEMENT pendant tes sessions de farm d'objets de serment (avec respécialisation à Rosaria sans offrir de langue si possible, ou via glitch/fin de quête) !" }
+          ],
+          "upgrade_priority": "Pense à faire la majorité de tes farms de serment en NG ou NG+ avec un équipement maximisant la Découverte d'objets.",
+          "gear_safe": "Équipement finalisé + set de farm (anneau serpent doré, casque mimique, épée de sage en main gauche, pièces rouillées).",
+          "gear_spoiler": "Rapière de sage de cristal (Crystal Sage's Rapier) en main gauche = +50 Découverte d'objets passive !",
+          "sources": [{ "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" }]
+        }
+      ],
+      "alternatives": [
+        "La respécialisation existe à la cathédrale (jusqu'à 5 fois par cycle, mais attention au conflit de quête alliée si tu offres une langue pâle avant la fin de la quête de Sirris !).",
+        "Build Lames doubles (DEX pur + buffs foudre/feu) : redoutable pour boucler NG+ et NG++ très vite."
+      ],
+      "source_divergences": [
+        "La communauté recommande soit un build Qualité (40 FOR / 40 DEX) pour tester toutes les armes, soit un build DEX pur (Lames doubles) pour une vitesse maximale sur les boss."
+      ],
+      "sources": [
+        { "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife DS3 — Trophy Guide", "url": "https://darksouls3.wiki.fextralife.com/Trophy+&+Achievement+Guide", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds3_solo_magic_ranged",
+      "style_tags": ["magic", "ranged"],
+      "label": "Solo — Pyromancie / Sorcellerie & Distance",
+      "game_version": "Dark Souls III: The Fire Fades Edition (PS4/PS5)",
+      "meta_mode": "solo",
+      "summary_safe": "Dans DS3, les sorts consomment des PC (jauge bleue) gérés avec des fioles d'Estus cendré. La pyromancie (INT/FOI équilibrés) reste très polyvalente face à presque tous les boss.",
+      "recommended_class": "Pyromancien (polyvalent) ou Sorcier (magie pure).",
+      "recommended_gift": "Anneau de vie.",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Début",
+          "level_range": "Niv. 1–40",
+          "priorities": [
+            { "stat": "VIT", "target": 20, "reason": "Évite de mourir en deux coups." },
+            { "stat": "ATT", "target": 18, "reason": "Plus de PC et 3 emplacements de sorts." },
+            { "stat": "INT", "target": 25, "reason": "Premiers dégâts solides (pense aussi à FOI si pyromancien)." }
+          ],
+          "upgrade_priority": "Sauve les 2 maîtres de sorts et améliore ta flamme/bâton avant d'investir dans une arme lourde.",
+          "gear_safe": "Outil de sort + arme infusée Feu/Ténèbres/Cristal de secours + anneaux amplifiant les sorts.",
+          "gear_spoiler": "Vestiges du lit du Chaos (Chaos Bed Vestiges — âme du Vieux Roi démoniaque) excelle en PvE !",
+          "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Milieu & NG+",
+          "level_range": "Niv. 41–120",
+          "priorities": [
+            { "stat": "INT", "target": 40, "reason": "Cap classique (40 INT / 40 FOI pour Pyromancie ; 60 INT pour Sorcellerie pure)." },
+            { "stat": "VIT", "target": 30, "reason": "Survie contre les boss rapides de fin de jeu." }
+          ],
+          "upgrade_priority": "Équipe des anneaux augmentant les dégâts magiques/pyro et réduisant le temps d'incantation.",
+          "gear_safe": "Bâton/Flamme maxés + arme infusée Chaos/Ténèbres/Cristal + 3–4 fioles cendrées.",
+          "gear_spoiler": "L'Anneau du sage (Sage Ring) accélère nettement les incantations.",
+          "sources": [{ "label": "Fextralife DS3 — Infusion", "url": "https://darksouls3.wiki.fextralife.com/Infusion", "status": "verifie" }]
+        }
+      ],
+      "alternatives": [
+        "Build Sorcellerie pure (60 INT) pour les boss lents, ou Pyromancie (40/40) plus équilibrée partout."
+      ],
+      "source_divergences": [
+        "Les sorcelleries demandent davantage d'investissement initial que les armes physiques en début de jeu."
+      ],
+      "sources": [{ "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_online_meta",
+      "style_tags": ["melee", "shield", "magic", "ranged"],
+      "label": "En ligne — Entraide serments & méta SL 120–125",
+      "game_version": "Dark Souls III: The Fire Fades Edition (PS4/PS5)",
+      "meta_mode": "online",
+      "summary_safe": "Si tu as PS Plus + un ami, les 30 médailles solaires et 30 vertèbres se gagnent TRÈS vite en duels amicaux avec mot de passe — énorme gain de temps par rapport au farm hors ligne !",
+      "recommended_class": "Chevalier.",
+      "recommended_gift": "Anneau de vie.",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Boost légitime entre amis (avec PS Plus)",
+          "level_range": "Tous niveaux (avec mot de passe)",
+          "priorities": [
+            { "stat": "VIT", "target": 35, "reason": "Confort en coopération et duels." },
+            { "stat": "END", "target": 30, "reason": "Mobilité et pression." }
+          ],
+          "upgrade_priority": "Astuce importante : seul le farm des 30 preuves de la Lune noire reste surtout hors ligne (car les invocations automatiques ne se déclenchent pas par mot de passe).",
+          "gear_safe": "Équipement polyvalent + Stéatite rouge (pour les duels amicaux de vertèbres et médailles).",
+          "gear_spoiler": "Les 30 preuves de la Lune noire se farment sur les 2 chevaliers d'argent en haut de l'escalier de la cité retrouvée.",
+          "sources": [{ "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" }]
+        }
+      ],
+      "alternatives": [
+        "Sans PS Plus, tous les objets de serment restent 100 % farmables hors ligne (plus long, surtout la Lune noire et les vertèbres)."
+      ],
+      "source_divergences": [
+        "En ligne, les joueurs PvP visent souvent SL 120–125 ; pour le platine, tu n'as aucune limite de niveau."
+      ],
+      "sources": [{ "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" }]
+    }
+  ],
+  "upgrade_rules": [
+    {
+      "id": "ds3_upg_infusions",
+      "safe_title": "15 infusions à réaliser (Master of Infusion)",
+      "real_title": "Lourde, Acérée, Raffinée, Brute, Cristal, Simple, Feu, Chaos, Foudre, Bénie, Profonde, Ténèbres, Sang, Poison, Carcasse",
+      "trophy_id": "ds3_t_infusion",
+      "path_summary": "Apporte les 4 braises au forgeron et utilise simplement une arme bon marché pour tester les 15 gemmes à la suite.",
+      "material_warning": "Fais-le avant de lancer le NG+ car les braises doivent être ramassées à nouveau.",
+      "verified": true,
+      "sources": [{ "label": "Fextralife DS3 — Infusion", "url": "https://darksouls3.wiki.fextralife.com/Infusion", "status": "verifie" }]
+    }
+  ],
+  "general_sources": [
+    { "label": "Wikidot DS3 — Classes", "url": "https://darksouls3.wikidot.com/classes", "status": "verifie" },
+    { "label": "Wikidot DS3 — Covenants", "url": "https://darksouls3.wikidot.com/covenants", "status": "verifie" }
+  ]
+}

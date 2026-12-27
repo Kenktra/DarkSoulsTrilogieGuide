@@ -1,0 +1,91 @@
+{
+  "general_note": "Explication progressive strictement limitée à ce que tu coches « Je l'ai vu » dans Dark Souls III. Rien sur la suite ni sur des fins non vues.",
+  "entries": [
+    {
+      "id": "ds3_lore_intro",
+      "order": 1,
+      "safe_label": "Moment 1 — Cinématique d'introduction de Dark Souls III",
+      "real_title": "Les Cendres éveillées et les anciens Seigneurs",
+      "requires_seen_ids": [],
+      "brief": "Une cloche sonne lorsque la flamme menace de s'éteindre : d'anciens seigneurs qui avaient déjà entretenu le Feu se relèvent mais refusent de revenir sur leurs trônes. En dernier recours, un être dit « de cendre » s'éveille pour les ramener.",
+      "detail": "Le monde semble usé par de longs cycles répétés. Les trois figures évoquées dans l'ouverture incarnent la lassitude face au devoir d'alimenter éternellement la flamme.",
+      "facts": [
+        "La cloche réveille d'anciens Seigneurs des Cendres pour qu'ils rejoignent leurs trônes.",
+        "Plusieurs d'entre eux abandonnent leur devoir.",
+        "Tu incarnes un être de cendre rappelé pour les retrouver."
+      ],
+      "deductions": [
+        "Le cycle de la flamme paraît de plus en plus fragile."
+      ],
+      "theories": [
+        "Le lien exact entre la fatigue des seigneurs et le déclin du monde fait l'objet de multiples lectures communautaires."
+      ],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife DS3 — Game Progress Route", "url": "https://darksouls3.wiki.fextralife.com/Game+Progress+Route", "status": "non_verifie" }
+      ]
+    },
+    {
+      "id": "ds3_lore_shrine",
+      "order": 2,
+      "safe_label": "Moment 2 — Arrivée au sanctuaire et découverte des 5 trônes",
+      "real_title": "La mission des trônes",
+      "requires_seen_ids": ["ds3_lore_intro"],
+      "brief": "Dans un sanctuaire sombre se trouvent cinq trônes : un seul seigneur est encore assis, tandis que la gardienne du feu te charge de ramener les cendres des quatre autres.",
+      "detail": "L'objectif de la campagne principale est immédiatement visible dans la salle centrale. Chaque retour de seigneur ramène une flamme symbolique au sanctuaire.",
+      "facts": [
+        "Un seul seigneur occupe encore son trône au début de la partie.",
+        "Les quatre autres trônes portent des noms gravés et sont vides."
+      ],
+      "deductions": [
+        "Ramener leurs cendres est le préalable pour atteindre la flamme finale."
+      ],
+      "theories": [],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "ds3_lore_ending",
+      "order": 3,
+      "safe_label": "Moment 3 — L'une des trois fins atteinte",
+      "real_title": "Trois issues possibles au cycle",
+      "requires_seen_ids": ["ds3_lore_shrine"],
+      "brief": "Contrairement aux choix binaires habituels, trois conclusions distinctes coexistent : raviver la flamme usée, laisser l'obscurité s'installer doucement, ou détourner le pouvoir du feu.",
+      "detail": "Chaque fin reste volontairement ouverte et ambiguë : le jeu n'impose aucune morale unique sur l'issue préférable.",
+      "facts": [
+        "Trois fins débloquent chacune un trophée d'Or.",
+        "Les deux fins secrètes demandent des objets/quêtes précis découverts en cours de route."
+      ],
+      "deductions": [
+        "Le thème central est l'épuisement d'un monde maintenu trop longtemps par la force."
+      ],
+      "theories": [
+        "De nombreuses théories comparent la fin de la flamme douce à la fin d'un cycle naturel."
+      ],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "ds3_gl_ember",
+      "term": "Hôte des braises",
+      "definition": "État renforcé obtenu après un boss ou en utilisant une Braise (plus de PV max et invocation possible).",
+      "unlock_by_lore_ids": ["ds3_lore_intro"],
+      "certainty": "fait",
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+    },
+    {
+      "id": "ds3_gl_lords",
+      "term": "Seigneurs des Cendres",
+      "definition": "Figures puissantes ayant déjà alimenté le Feu par le passé et rappelées pour rejoindre leurs trônes.",
+      "unlock_by_lore_ids": ["ds3_lore_shrine"],
+      "certainty": "fait",
+      "sources": [{ "label": "Wikidot DS3 — Trophies", "url": "https://darksouls3.wikidot.com/trophies", "status": "verifie" }]
+    }
+  ]
+}
