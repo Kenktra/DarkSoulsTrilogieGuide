@@ -1,0 +1,170 @@
+name: CI & Builds (Windows portable + Android APK)
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  tests-et-validation:
+    name: Tests Rust & validation JSON (C3)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Vérifier la validité syntaxique de tous les JSON
+        run: |
+          python3 -c "
+          import glob, json, sys
+          for path in sorted(glob.glob('data/**/*.json', recursive=True)):
+              with open(path, encoding='utf-8') as f:
+                  json.load(f)
+              print('OK JSON:', path)
+          "
+
+      - name: Installer les dépendances système Linux pour Slint
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev libssl-dev libfontconfig1-dev pkg-config
+
+      - name: Installer Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ${{ runner.os }}-cargo-test-${{ hashFiles('**/Cargo.toml') }}
+
+      - name: Exécuter la suite de tests unitaires Rust
+        run: cargo test --locked -- --nocapture
+
+  build-windows-portable:
+    name: Build Windows 11 portable (.exe)
+    needs: tests-et-validation
+    runs-on: windows-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Cache Cargo Windows
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: windows-cargo-${{ hashFiles('**/Cargo.toml') }}
+
+      - name: Compiler l'exécutable portable Release
+        run: cargo build --release --bin dark-souls-trilogie-guide
+
+      - name: Préparer l'artefact portable
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist-win | Out-Null
+          Copy-Item target/release/dark-souls-trilogie-guide.exe dist-win/DarkSoulsTrilogieGuide-Windows11-portable.exe
+          $sz = (Get-Item dist-win/DarkSoulsTrilogieGuide-Windows11-portable.exe).Length
+          Write-Output "Windows EXE size (bytes): $sz"
+
+      - name: Publier l'artefact Windows portable
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-11-portable-exe
+          path: dist-win/DarkSoulsTrilogieGuide-Windows11-portable.exe
+
+  build-android-apk:
+    name: Build Android APK (arm64-v8a / Samsung)
+    needs: tests-et-validation
+    runs-on: ubuntu-latest
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Installer Android SDK & Build Tools
+        run: |
+          yes | ${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null || true
+          ${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager --install "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018"
+          echo "ANDROID_NDK_ROOT=${ANDROID_HOME}/ndk/27.2.12479018" >> $GITHUB_ENV
+
+      - name: Installer Rust (cible aarch64-linux-android)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+
+      - name: Cache cargo-apk2
+        id: cache-cargo-apk2
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/cargo-apk2
+          key: cargo-apk2-v1.4.2
+
+      - name: Installer cargo-apk2
+        if: steps.cache-cargo-apk2.outputs.cache-hit != 'true'
+        run: cargo install --locked cargo-apk2@1.4.2
+
+      - name: Configurer signature APK si les secrets GitHub existent
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            echo "HAS_RELEASE_KEY=true" >> $GITHUB_ENV
+          else
+            echo "HAS_RELEASE_KEY=false" >> $GITHUB_ENV
+          fi
+
+      - name: Compiler l'APK Release arm64-v8a
+        run: cargo apk2 build --target aarch64-linux-android --lib --release
+
+      - name: Signer et aligner l'APK (release si secrets présents, sinon non signé de test)
+        env:
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          mkdir -p dist-android
+          APK_IN=$(ls target/release/apk/*.apk | head -n 1)
+          if [ "$HAS_RELEASE_KEY" = "true" ]; then
+            "${ANDROID_HOME}/build-tools/35.0.0/zipalign" -f -v 4 "$APK_IN" dist-android/aligned.apk >/dev/null
+            "${ANDROID_HOME}/build-tools/35.0.0/apksigner" sign \
+              --ks "$RUNNER_TEMP/release.jks" \
+              --ks-pass "pass:${KS_PASS}" \
+              --ks-key-alias "${KEY_ALIAS}" \
+              --key-pass "pass:${KEY_PASS}" \
+              --out dist-android/DarkSoulsTrilogieGuide-android-arm64.apk \
+              dist-android/aligned.apk
+            "${ANDROID_HOME}/build-tools/35.0.0/apksigner" verify dist-android/DarkSoulsTrilogieGuide-android-arm64.apk
+            echo "APK SIGNÉ (release)"
+          else
+            cp "$APK_IN" dist-android/DarkSoulsTrilogieGuide-android-arm64-test.apk
+            echo "APK compilé (signature de debug/test — configure les secrets GitHub pour la signature de release finale)."
+          fi
+          rm -f "$RUNNER_TEMP/release.jks"
+          ls -lh dist-android/
+
+      - name: Publier l'artefact APK Android
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-samsung-arm64-apk
+          path: dist-android/*.apk
