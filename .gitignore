@@ -2,6 +2,9 @@
 /target/
 *.pdb
 
+# Fichiers HTML autonomes generes (publies via GitHub Releases)
+/dist/
+
 # Fichiers Android / signature (NE JAMAIS VERSIONNER DE CLÉS OU MOTS DE PASSE)
 *.jks
 *.keystore
