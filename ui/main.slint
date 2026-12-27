@@ -1,0 +1,934 @@
+import { ScrollView, LineEdit } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import {
+    GuideItemRow, TrophyRow, ZoneOption, SimpleRow, LoreRow,
+    TouchButton, CheckRow, SectionBanner, GuideCard
+} from "components.slint";
+
+export component AppWindow inherits Window {
+    title: "Dark Souls Trilogie Guide — Hors ligne & Anti-spoil";
+    min-width: 340px;
+    min-height: 580px;
+    preferred-width: 1080px;
+    preferred-height: 760px;
+    background: Theme.bg;
+
+    // État principal
+    in-out property <string> current_screen: "guide";
+    in-out property <bool> can_go_back: false;
+    in-out property <bool> can_undo: false;
+    in-out property <string> status_banner: "";
+    in-out property <string> game_label: "Dark Souls Remastered (PS4/PS5)";
+    in-out property <int> selected_cycle: 1;
+    in-out property <string> selected_zone_id: "zone_01";
+    in-out property <string> selected_zone_display: "Zone 1 (Départ)";
+    in-out property <bool> selected_zone_visited: false;
+    in-out property <bool> filter_missable: false;
+    in-out property <bool> filter_remaining: false;
+    in-out property <bool> show_zone_picker: false;
+
+    // Résumé progression
+    in-out property <string> progress_summary: "0 / 40 trophées (0 %) — Est. 70–120 h";
+    in-out property <float> progress_ratio: 0.0;
+
+    // Modèles de données exposés depuis Rust
+    in-out property <[ZoneOption]> zones: [];
+    in-out property <[GuideItemRow]> items_alert: [];
+    in-out property <[GuideItemRow]> items_todo: [];
+    in-out property <[GuideItemRow]> items_pickup: [];
+    in-out property <[GuideItemRow]> items_npc: [];
+    in-out property <[GuideItemRow]> items_tip: [];
+    in-out property <[GuideItemRow]> items_build: [];
+    in-out property <[TrophyRow]> trophies: [];
+    in-out property <bool> trophy_missable_only: false;
+
+    // Build & Méta
+    in-out property <bool> pref_melee: true;
+    in-out property <bool> pref_shield: true;
+    in-out property <bool> pref_magic: false;
+    in-out property <bool> pref_ranged: false;
+    in-out property <bool> build_online_meta: false;
+    in-out property <bool> build_gear_revealed: false;
+    in-out property <string> input_level: "10";
+    in-out property <string> input_vit: "12";
+    in-out property <string> input_att: "10";
+    in-out property <string> input_end: "12";
+    in-out property <string> input_str: "12";
+    in-out property <string> input_dex: "12";
+    in-out property <string> input_res: "10";
+    in-out property <string> input_int: "10";
+    in-out property <string> input_fai: "10";
+    in-out property <string> input_weapon: "";
+    in-out property <string> build_version: "";
+    in-out property <string> build_meta_label: "";
+    in-out property <string> build_guide_label: "";
+    in-out property <string> build_class_rec: "";
+    in-out property <string> build_gift_rec: "";
+    in-out property <string> build_next_points: "";
+    in-out property <string> build_upgrade_priority: "";
+    in-out property <string> build_gear_text: "";
+    in-out property <string> build_alternatives: "";
+    in-out property <string> build_divergences: "";
+    in-out property <[SimpleRow]> upgrade_rules: [];
+
+    // Prévisions
+    in-out property <string> forecast_note: "";
+    in-out property <string> forecast_next_trophies: "";
+    in-out property <string> forecast_prep: "";
+    in-out property <string> roadmap_text: "";
+    in-out property <string> ng_kept_text: "";
+    in-out property <string> ng_lost_text: "";
+    in-out property <[SimpleRow]> boss_souls: [];
+    in-out property <[SimpleRow]> pre_ng_checklist: [];
+    in-out property <[SimpleRow]> backup_methods: [];
+
+    // Histoire & Lore
+    in-out property <bool> lore_detail_mode: false;
+    in-out property <string> lore_recap_text: "";
+    in-out property <string> lore_glossary_text: "";
+    in-out property <[LoreRow]> lore_entries: [];
+
+    // Profil & Sauvegarde
+    in-out property <string> user_console: "PS5";
+    in-out property <bool> has_ps_plus: false;
+    in-out property <bool> has_coop_help: false;
+    in-out property <bool> auto_unmask_completed: true;
+    in-out property <string> input_hours_played: "0";
+    in-out property <string> save_path_display: "";
+    in-out property <string> reliability_report: "";
+    in-out property <string> export_import_text: "";
+    in-out property <bool> import_confirm_visible: false;
+    in-out property <string> import_preview_summary: "";
+
+    // Modale d'avertissement anti-spoil avant ouverture d'un lien source
+    in-out property <bool> source_modal_visible: false;
+    in-out property <string> source_modal_title: "";
+    in-out property <string> source_modal_url: "";
+
+    // Callbacks Rust
+    callback navigate(string);
+    callback go_back();
+    callback undo_action();
+    callback hide_all_spoilers();
+    callback select_cycle(int);
+    callback select_zone(string);
+    callback toggle_zone_visited(string);
+    callback toggle_zone_name_reveal(string);
+    callback toggle_filter_missable();
+    callback toggle_filter_remaining();
+    callback toggle_item_check(string);
+    callback cycle_item_howto(string);
+    callback toggle_source(string);
+    callback request_open_source(string, string);
+    callback confirm_open_source();
+    callback cancel_open_source();
+    callback toggle_trophy_obtained(string);
+    callback toggle_trophy_reveal(string);
+    callback cycle_trophy_howto(string);
+    callback toggle_trophy_missable_filter();
+    callback toggle_style_pref(string);
+    callback toggle_online_meta(bool);
+    callback toggle_build_gear_reveal();
+    callback apply_build_inputs(string, string, string, string, string, string, string, string, string, string);
+    callback toggle_boss_soul_reveal(string);
+    callback toggle_ng_checklist(string);
+    callback toggle_lore_seen(string);
+    callback toggle_lore_detail_mode();
+    callback set_console(string);
+    callback toggle_ps_plus();
+    callback toggle_coop_help();
+    callback toggle_auto_unmask();
+    callback apply_hours_played(string);
+    callback do_export_clipboard();
+    callback do_preview_import(string);
+    callback do_confirm_import();
+    callback do_cancel_import();
+
+    // C1 : raccourcis clavier PC (Ctrl+Z, Échap, M)
+    forward-focus: key_handler;
+    key_handler := FocusScope {
+        key-pressed(event) => {
+            if (event.text == Key.Escape) {
+                if (root.source_modal_visible) {
+                    root.cancel_open_source();
+                } else if (root.import_confirm_visible) {
+                    root.do_cancel_import();
+                } else if (root.show_zone_picker) {
+                    root.show_zone_picker = false;
+                } else {
+                    root.go_back();
+                }
+                return accept;
+            }
+            if (event.modifiers.control && (event.text == "z" || event.text == "Z")) {
+                root.undo_action();
+                return accept;
+            }
+            if (!event.modifiers.control && (event.text == "m" || event.text == "M")) {
+                root.hide_all_spoilers();
+                return accept;
+            }
+            return reject;
+        }
+    }
+
+    VerticalLayout {
+        // BARRE SUPÉRIEURE COMPACTE (une main / Retour / Annuler / Tout masquer)
+        Rectangle {
+            background: Theme.surface;
+            border-width: 1px;
+            border-color: Theme.border;
+            VerticalLayout {
+                padding-left: 10px;
+                padding-right: 10px;
+                padding-top: 8px;
+                padding-bottom: 8px;
+                spacing: 6px;
+
+                HorizontalLayout {
+                    spacing: 6px;
+                    TouchButton {
+                        label: "←";
+                        min_h: 38px;
+                        fg_color: root.can_go_back ? Theme.text : Theme.text_muted;
+                        clicked => { root.go_back(); }
+                    }
+                    VerticalLayout {
+                        horizontal-stretch: 1;
+                        alignment: center;
+                        Text {
+                            text: root.game_label;
+                            color: Theme.accent;
+                            font-size: 13px;
+                            font-weight: 800;
+                            overflow: elide;
+                        }
+                        Text {
+                            text: root.progress_summary;
+                            color: Theme.text_muted;
+                            font-size: 11px;
+                            overflow: elide;
+                        }
+                    }
+                    if root.can_undo : TouchButton {
+                        label: "Annuler";
+                        min_h: 38px;
+                        bg_color: Theme.info_bg;
+                        stroke_color: Theme.info;
+                        fg_color: Theme.info;
+                        clicked => { root.undo_action(); }
+                    }
+                    TouchButton {
+                        label: "Tout masquer";
+                        min_h: 38px;
+                        bg_color: Theme.danger_bg;
+                        stroke_color: Theme.danger;
+                        fg_color: Theme.danger;
+                        clicked => { root.hide_all_spoilers(); }
+                    }
+                }
+
+                // Barre de progression fine
+                Rectangle {
+                    height: 5px;
+                    border-radius: 3px;
+                    background: Theme.surface_alt;
+                    Rectangle {
+                        x: 0px;
+                        height: 5px;
+                        border-radius: 3px;
+                        width: parent.width * Math.clamp(root.progress_ratio, 0.0, 1.0);
+                        background: Theme.accent;
+                    }
+                }
+
+                if root.status_banner != "" : Text {
+                    text: root.status_banner;
+                    color: Theme.ok;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                }
+            }
+        }
+
+        // CONTENU PRINCIPAL DÉFILABLE
+        ScrollView {
+            vertical-stretch: 1;
+
+            VerticalLayout {
+                padding: 12px;
+                spacing: 10px;
+                alignment: start;
+
+                // ===== ÉCRAN 1 : GUIDE PAR ZONE =====
+                if root.current_screen == "guide" : VerticalLayout {
+                    spacing: 10px;
+
+                    // Sélecteur de cycle (NG / NG+ / NG++)
+                    HorizontalLayout {
+                        spacing: 6px;
+                        TouchButton {
+                            horizontal-stretch: 1;
+                            label: "NG";
+                            active: root.selected_cycle == 1;
+                            clicked => { root.select_cycle(1); }
+                        }
+                        TouchButton {
+                            horizontal-stretch: 1;
+                            label: "NG+";
+                            active: root.selected_cycle == 2;
+                            clicked => { root.select_cycle(2); }
+                        }
+                        TouchButton {
+                            horizontal-stretch: 1;
+                            label: "NG++";
+                            active: root.selected_cycle == 3;
+                            clicked => { root.select_cycle(3); }
+                        }
+                    }
+
+                    // Sélecteur de zone (masqué « Zone N » tant que non visitée)
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 8px;
+
+                            HorizontalLayout {
+                                spacing: 8px;
+                                TouchButton {
+                                    horizontal-stretch: 1;
+                                    label: root.selected_zone_display + " ▾";
+                                    active: root.show_zone_picker;
+                                    min_h: 44px;
+                                    clicked => { root.show_zone_picker = !root.show_zone_picker; }
+                                }
+                                TouchButton {
+                                    label: root.selected_zone_visited ? "Visitée ✓" : "Marquer visitée";
+                                    active: root.selected_zone_visited;
+                                    min_h: 44px;
+                                    clicked => { root.toggle_zone_visited(root.selected_zone_id); }
+                                }
+                            }
+
+                            HorizontalLayout {
+                                spacing: 6px;
+                                TouchButton {
+                                    horizontal-stretch: 1;
+                                    label: "Révéler/masquer le nom";
+                                    min_h: 36px;
+                                    clicked => { root.toggle_zone_name_reveal(root.selected_zone_id); }
+                                }
+                                TouchButton {
+                                    label: "Ratables";
+                                    min_h: 36px;
+                                    active: root.filter_missable;
+                                    clicked => { root.toggle_filter_missable(); }
+                                }
+                                TouchButton {
+                                    label: "Restant";
+                                    min_h: 36px;
+                                    active: root.filter_remaining;
+                                    clicked => { root.toggle_filter_remaining(); }
+                                }
+                            }
+
+                            if root.show_zone_picker : VerticalLayout {
+                                spacing: 4px;
+                                for z in root.zones : TouchButton {
+                                    label: (z.visited ? "✓ " : "○ ") + z.label;
+                                    active: z.id == root.selected_zone_id;
+                                    min_h: 40px;
+                                    clicked => {
+                                        root.select_zone(z.id);
+                                        root.show_zone_picker = false;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    // 1. ALERTES
+                    SectionBanner { title: "1. ALERTES — Ratables & points de non-retour"; bar_color: Theme.danger; bg_color: Theme.danger_bg; }
+                    if root.items_alert.length == 0 : Text { text: "Aucune alerte restante pour ces filtres."; color: Theme.text_muted; font-size: 13px; }
+                    for item in root.items_alert : GuideCard {
+                        item: item;
+                        toggle_check(id) => { root.toggle_item_check(id); }
+                        cycle_howto(id) => { root.cycle_item_howto(id); }
+                        toggle_source(k) => { root.toggle_source(k); }
+                        open_source(t, u) => { root.request_open_source(t, u); }
+                    }
+
+                    // 2. À FAIRE
+                    SectionBanner { title: "2. À FAIRE avant de partir"; bar_color: Theme.accent; }
+                    if root.items_todo.length == 0 : Text { text: "Rien d'autre à faire ici pour ces filtres."; color: Theme.text_muted; font-size: 13px; }
+                    for item in root.items_todo : GuideCard {
+                        item: item;
+                        toggle_check(id) => { root.toggle_item_check(id); }
+                        cycle_howto(id) => { root.cycle_item_howto(id); }
+                        toggle_source(k) => { root.toggle_source(k); }
+                        open_source(t, u) => { root.request_open_source(t, u); }
+                    }
+
+                    // 3. À RAMASSER
+                    SectionBanner { title: "3. À RAMASSER — Armes, sorts, matériaux, serments"; bar_color: Theme.info; bg_color: Theme.info_bg; }
+                    if root.items_pickup.length == 0 : Text { text: "Aucun objet listé ici pour ces filtres."; color: Theme.text_muted; font-size: 13px; }
+                    for item in root.items_pickup : GuideCard {
+                        item: item;
+                        toggle_check(id) => { root.toggle_item_check(id); }
+                        cycle_howto(id) => { root.cycle_item_howto(id); }
+                        toggle_source(k) => { root.toggle_source(k); }
+                        open_source(t, u) => { root.request_open_source(t, u); }
+                    }
+
+                    // 4. PNJ
+                    SectionBanner { title: "4. PNJ à voir & ce qu'il ne faut pas faire"; bar_color: #C78CE6; }
+                    if root.items_npc.length == 0 : Text { text: "Aucune action PNJ listée ici pour ces filtres."; color: Theme.text_muted; font-size: 13px; }
+                    for item in root.items_npc : GuideCard {
+                        item: item;
+                        toggle_check(id) => { root.toggle_item_check(id); }
+                        cycle_howto(id) => { root.cycle_item_howto(id); }
+                        toggle_source(k) => { root.toggle_source(k); }
+                        open_source(t, u) => { root.request_open_source(t, u); }
+                    }
+
+                    // 5. ASTUCES
+                    SectionBanner { title: "5. ASTUCES — Combat, farm, gain de temps"; bar_color: Theme.ok; bg_color: Theme.ok_bg; }
+                    if root.items_tip.length == 0 : Text { text: "Aucune astuce supplémentaire ici pour ces filtres."; color: Theme.text_muted; font-size: 13px; }
+                    for item in root.items_tip : GuideCard {
+                        item: item;
+                        toggle_check(id) => { root.toggle_item_check(id); }
+                        cycle_howto(id) => { root.cycle_item_howto(id); }
+                        toggle_source(k) => { root.toggle_source(k); }
+                        open_source(t, u) => { root.request_open_source(t, u); }
+                    }
+
+                    // 6. CONSEIL BUILD
+                    SectionBanner { title: "6. CONSEIL BUILD pour ce moment du jeu"; bar_color: Theme.accent; }
+                    if root.items_build.length == 0 : Text { text: "Consulte l'onglet Build pour tes recommandations personnalisées."; color: Theme.text_muted; font-size: 13px; }
+                    for item in root.items_build : GuideCard {
+                        item: item;
+                        toggle_check(id) => { root.toggle_item_check(id); }
+                        cycle_howto(id) => { root.cycle_item_howto(id); }
+                        toggle_source(k) => { root.toggle_source(k); }
+                        open_source(t, u) => { root.request_open_source(t, u); }
+                    }
+                }
+
+                // ===== ÉCRAN 2 : TROPHÉES =====
+                if root.current_screen == "trophies" : VerticalLayout {
+                    spacing: 10px;
+                    SectionBanner { title: "Progression Trophées (DS1 — 41 officiels PS4/PS5)"; }
+                    Text {
+                        text: "Coche les trophées déjà obtenus : l'appli adapte automatiquement ce qui peut être démasqué et recalcule le temps restant estimé.";
+                        color: Theme.text_muted;
+                        font-size: 12px;
+                        wrap: word-wrap;
+                    }
+                    TouchButton {
+                        label: root.trophy_missable_only ? "Filtre actif : RATABLES uniquement (toucher pour tout voir)" : "Filtrer : RATABLES uniquement";
+                        active: root.trophy_missable_only;
+                        clicked => { root.toggle_trophy_missable_filter(); }
+                    }
+
+                    for t in root.trophies : Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: t.obtained ? Theme.ok : (t.missable ? Theme.danger : Theme.border);
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            HorizontalLayout {
+                                spacing: 10px;
+                                Rectangle {
+                                    width: 34px;
+                                    height: 34px;
+                                    border-radius: 8px;
+                                    border-width: 2px;
+                                    border-color: t.obtained ? Theme.ok : Theme.accent;
+                                    background: t.obtained ? Theme.ok : Theme.surface_alt;
+                                    TouchArea { clicked => { root.toggle_trophy_obtained(t.id); } }
+                                    Text { text: t.obtained ? "✓" : ""; color: #0A0B0F; font-size: 18px; font-weight: 800; horizontal-alignment: center; vertical-alignment: center; }
+                                }
+                                VerticalLayout {
+                                    horizontal-stretch: 1;
+                                    spacing: 3px;
+                                    Text { text: t.title; color: t.obtained ? Theme.ok : Theme.text; font-size: 14px; font-weight: 600; wrap: word-wrap; }
+                                    Text { text: "[" + t.grade + "] " + t.description; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
+                                }
+                            }
+                            if t.howto_level != "Masqué" : Rectangle {
+                                border-radius: 6px;
+                                background: Theme.surface_alt;
+                                VerticalLayout { padding: 8px; Text { text: t.howto_text; color: Theme.text; font-size: 13px; wrap: word-wrap; } }
+                            }
+                            if t.source_revealed : Rectangle {
+                                border-radius: 6px;
+                                background: Theme.info_bg;
+                                VerticalLayout {
+                                    padding: 8px;
+                                    spacing: 6px;
+                                    Text { text: t.source_summary; color: Theme.text; font-size: 12px; wrap: word-wrap; }
+                                    TouchButton {
+                                        label: "Ouvrir la source (avertissement)";
+                                        fg_color: Theme.info;
+                                        stroke_color: Theme.info;
+                                        min_h: 34px;
+                                        clicked => { root.request_open_source(t.source_summary, t.source_url); }
+                                    }
+                                }
+                            }
+                            HorizontalLayout {
+                                spacing: 6px;
+                                TouchButton { label: t.revealed ? "Masquer" : "Révéler"; clicked => { root.toggle_trophy_reveal(t.id); } }
+                                TouchButton { horizontal-stretch: 1; label: "Comment faire (" + t.howto_level + ")"; active: t.howto_level != "Masqué"; clicked => { root.cycle_trophy_howto(t.id); } }
+                                TouchButton { label: t.source_revealed ? "Masq. src" : "Source"; active: t.source_revealed; clicked => { root.toggle_source("trophy:" + t.id); } }
+                            }
+                        }
+                    }
+                }
+
+                // ===== ÉCRAN 3 : BUILD & MÉTA =====
+                if root.current_screen == "build" : VerticalLayout {
+                    spacing: 10px;
+                    SectionBanner { title: "Build & Méta dynamique — " + root.build_version; }
+
+                    HorizontalLayout {
+                        spacing: 6px;
+                        TouchButton { horizontal-stretch: 1; label: "Méta SOLO (histoire)"; active: !root.build_online_meta; clicked => { root.toggle_online_meta(false); } }
+                        TouchButton { horizontal-stretch: 1; label: "Méta EN LIGNE"; active: root.build_online_meta; clicked => { root.toggle_online_meta(true); } }
+                    }
+
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 8px;
+                            Text { text: "Préférences de jeu (coche ce que tu préfères — l'appli adapte le conseil) :"; color: Theme.accent; font-size: 13px; font-weight: 700; wrap: word-wrap; }
+                            HorizontalLayout {
+                                spacing: 6px;
+                                TouchButton { horizontal-stretch: 1; label: "Corps à corps"; active: root.pref_melee; clicked => { root.toggle_style_pref("melee"); } }
+                                TouchButton { horizontal-stretch: 1; label: "Bouclier"; active: root.pref_shield; clicked => { root.toggle_style_pref("shield"); } }
+                            }
+                            HorizontalLayout {
+                                spacing: 6px;
+                                TouchButton { horizontal-stretch: 1; label: "Magie"; active: root.pref_magic; clicked => { root.toggle_style_pref("magic"); } }
+                                TouchButton { horizontal-stretch: 1; label: "Distance"; active: root.pref_ranged; clicked => { root.toggle_style_pref("ranged"); } }
+                            }
+                        }
+                    }
+
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            Text { text: "Saisis ton personnage actuel :"; color: Theme.accent; font-size: 13px; font-weight: 700; }
+                            HorizontalLayout {
+                                spacing: 6px;
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "Niv."; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_level; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "VIT"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_vit; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "VOL"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_att; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "END"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_end; } }
+                            }
+                            HorizontalLayout {
+                                spacing: 6px;
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "FOR"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_str; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "DEX"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_dex; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "INT"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_int; } }
+                                VerticalLayout { horizontal-stretch: 1; Text { text: "FOI"; color: Theme.text_muted; font-size: 11px; } LineEdit { text <=> root.input_fai; } }
+                            }
+                            Text { text: "Arme actuelle (optionnel) :"; color: Theme.text_muted; font-size: 11px; }
+                            LineEdit { text <=> root.input_weapon; placeholder-text: "Ex: arme droite standard +5"; }
+                            TouchButton {
+                                label: "Recalculer mes prochains points";
+                                active: true;
+                                clicked => {
+                                    root.apply_build_inputs(
+                                        root.input_level, root.input_vit, root.input_att, root.input_end,
+                                        root.input_str, root.input_dex, root.input_res, root.input_int, root.input_fai,
+                                        root.input_weapon
+                                    );
+                                }
+                            }
+                        }
+                    }
+
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.accent;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 12px;
+                            spacing: 8px;
+                            Text { text: root.build_meta_label; color: Theme.accent; font-size: 14px; font-weight: 800; }
+                            Text { text: root.build_guide_label; color: Theme.text; font-size: 13px; wrap: word-wrap; }
+                            Text { text: "Classe conseillée : " + root.build_class_rec; color: Theme.ok; font-size: 13px; font-weight: 600; wrap: word-wrap; }
+                            Text { text: "Cadeau conseillé : " + root.build_gift_rec; color: Theme.info; font-size: 13px; wrap: word-wrap; }
+                            Text { text: "Prochains points :\n" + root.build_next_points; color: Theme.text; font-size: 13px; wrap: word-wrap; }
+                            Text { text: "Priorité d'amélioration :\n" + root.build_upgrade_priority; color: Theme.accent; font-size: 13px; wrap: word-wrap; }
+                            Text { text: "Équipement conseillé :\n" + root.build_gear_text; color: Theme.text; font-size: 13px; wrap: word-wrap; }
+                            TouchButton {
+                                label: root.build_gear_revealed ? "Remasquer noms d'équipement" : "Révéler noms d'équipement & où les trouver";
+                                active: root.build_gear_revealed;
+                                clicked => { root.toggle_build_gear_reveal(); }
+                            }
+                            Text { text: "Alternatives :\n" + root.build_alternatives; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
+                            Text { text: "Divergences entre sources :\n" + root.build_divergences; color: Theme.danger; font-size: 12px; wrap: word-wrap; }
+                        }
+                    }
+
+                    SectionBanner { title: "Voies de forge (priorités matériaux)"; bar_color: Theme.info; bg_color: Theme.info_bg; }
+                    for r in root.upgrade_rules : Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: 8px;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 4px;
+                            Text { text: r.title; color: Theme.text; font-size: 13px; font-weight: 700; wrap: word-wrap; }
+                            Text { text: r.body; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
+                        }
+                    }
+                }
+
+                // ===== ÉCRAN 4 : PRÉVISIONS & NG+ =====
+                if root.current_screen == "planning" : VerticalLayout {
+                    spacing: 10px;
+                    SectionBanner { title: "Estimations & calcul transparent"; }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.accent;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            Text { text: root.forecast_note; color: Theme.text; font-size: 13px; wrap: word-wrap; }
+                            Text { text: "Prochains trophées :\n" + root.forecast_next_trophies; color: Theme.info; font-size: 12px; wrap: word-wrap; }
+                            Text { text: "À préparer à l'avance :\n" + root.forecast_prep; color: Theme.accent; font-size: 12px; wrap: word-wrap; }
+                        }
+                    }
+
+                    SectionBanner { title: "Feuille de route dynamique"; bar_color: Theme.info; bg_color: Theme.info_bg; }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout { padding: 10px; Text { text: root.roadmap_text; color: Theme.text; font-size: 12px; wrap: word-wrap; } }
+                    }
+
+                    SectionBanner { title: "Ressources de boss à usage unique (NE PAS CONSOMMER !)"; bar_color: Theme.danger; bg_color: Theme.danger_bg; }
+                    for bs in root.boss_souls : Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.danger;
+                        border-radius: 8px;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            Text { text: bs.title + " [" + bs.badge + "]"; color: Theme.text; font-size: 13px; font-weight: 700; wrap: word-wrap; }
+                            Text { text: bs.body; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
+                            TouchButton {
+                                label: bs.revealed ? "Masquer les noms" : "Révéler les noms exacts";
+                                active: bs.revealed;
+                                min_h: 36px;
+                                clicked => { root.toggle_boss_soul_reveal(bs.id); }
+                            }
+                        }
+                    }
+
+                    SectionBanner { title: "Liste de contrôle avant NG+"; bar_color: Theme.ok; bg_color: Theme.ok_bg; }
+                    for item in root.pre_ng_checklist : CheckRow {
+                        label: item.title + " — " + item.body;
+                        checked: item.checked;
+                        toggled => { root.toggle_ng_checklist(item.id); }
+                    }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: 8px;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            Text { text: "CONSERVÉ EN NG+ :\n" + root.ng_kept_text; color: Theme.ok; font-size: 12px; wrap: word-wrap; }
+                            Text { text: "PERDU EN NG+ :\n" + root.ng_lost_text; color: Theme.danger; font-size: 12px; wrap: word-wrap; }
+                        }
+                    }
+
+                    SectionBanner { title: "Copies de sauvegarde PS4 / PS5 (méthodes & limites)"; bar_color: Theme.info; bg_color: Theme.info_bg; }
+                    for bm in root.backup_methods : Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: 8px;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 4px;
+                            Text { text: bm.title; color: Theme.info; font-size: 13px; font-weight: 700; wrap: word-wrap; }
+                            Text { text: bm.body; color: Theme.text; font-size: 12px; wrap: word-wrap; }
+                        }
+                    }
+                }
+
+                // ===== ÉCRAN 5 : HISTOIRE & LORE =====
+                if root.current_screen == "lore" : VerticalLayout {
+                    spacing: 10px;
+                    SectionBanner { title: "Comprendre l'histoire — Garantie ZÉRO SPOIL"; }
+                    Text {
+                        text: "Coche uniquement ce que tu as réellement vu. Rien sur la suite ni sur DS2/DS3 ne s'affiche.";
+                        color: Theme.text_muted;
+                        font-size: 12px;
+                        wrap: word-wrap;
+                    }
+                    TouchButton {
+                        label: root.lore_detail_mode ? "Mode : EN DÉTAIL (toucher pour En bref)" : "Mode : EN BREF (toucher pour En détail)";
+                        active: root.lore_detail_mode;
+                        clicked => { root.toggle_lore_detail_mode(); }
+                    }
+
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.accent;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 4px;
+                            Text { text: "L'histoire jusqu'ici"; color: Theme.accent; font-size: 14px; font-weight: 800; }
+                            Text { text: root.lore_recap_text; color: Theme.text; font-size: 13px; wrap: word-wrap; }
+                        }
+                    }
+
+                    for entry in root.lore_entries : Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: entry.seen ? Theme.ok : Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            CheckRow {
+                                label: "Je l'ai vu — " + entry.safe_label;
+                                checked: entry.seen;
+                                toggled => { root.toggle_lore_seen(entry.id); }
+                            }
+                            if entry.seen && !entry.unlocked_safe : Text {
+                                text: "Explication verrouillée pour éviter un spoil : coche d'abord les moments précédents si tu ne les as pas encore vus.";
+                                color: Theme.accent;
+                                font-size: 12px;
+                                wrap: word-wrap;
+                            }
+                            if entry.seen && entry.unlocked_safe : VerticalLayout {
+                                spacing: 6px;
+                                Text {
+                                    text: root.lore_detail_mode ? entry.detail : entry.brief;
+                                    color: Theme.text;
+                                    font-size: 13px;
+                                    wrap: word-wrap;
+                                }
+                                Text { text: "FAITS (montrés/dits par le jeu) :\n" + entry.facts; color: Theme.ok; font-size: 12px; wrap: word-wrap; }
+                                if entry.deductions != "" : Text { text: "DÉDUCTIONS PROBABLES :\n" + entry.deductions; color: Theme.info; font-size: 12px; wrap: word-wrap; }
+                                if entry.theories != "" : Text { text: "THÉORIES DE FANS :\n" + entry.theories; color: #C78CE6; font-size: 12px; wrap: word-wrap; }
+                                if entry.source_revealed : TouchButton {
+                                    label: "Ouvrir source (avertissement)";
+                                    fg_color: Theme.info;
+                                    stroke_color: Theme.info;
+                                    min_h: 34px;
+                                    clicked => { root.request_open_source(entry.source_summary, entry.source_url); }
+                                }
+                                TouchButton {
+                                    label: entry.source_revealed ? "Masquer source" : "Source (masquée)";
+                                    active: entry.source_revealed;
+                                    min_h: 34px;
+                                    clicked => { root.toggle_source("lore:" + entry.id); }
+                                }
+                            }
+                        }
+                    }
+
+                    SectionBanner { title: "Lexique progressif"; bar_color: Theme.info; bg_color: Theme.info_bg; }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout { padding: 10px; Text { text: root.lore_glossary_text; color: Theme.text; font-size: 12px; wrap: word-wrap; } }
+                    }
+                }
+
+                // ===== ÉCRAN 6 : PROFIL, SAUVEGARDE & FIABILITÉ =====
+                if root.current_screen == "profile" : VerticalLayout {
+                    spacing: 10px;
+                    SectionBanner { title: "Réglages joueur & anti-spoil"; }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 8px;
+                            HorizontalLayout {
+                                spacing: 6px;
+                                TouchButton { horizontal-stretch: 1; label: "PS5"; active: root.user_console == "PS5"; clicked => { root.set_console("PS5"); } }
+                                TouchButton { horizontal-stretch: 1; label: "PS4"; active: root.user_console == "PS4"; clicked => { root.set_console("PS4"); } }
+                            }
+                            CheckRow { label: "J'ai PlayStation Plus (adapte cloud & feuille de route)"; checked: root.has_ps_plus; toggled => { root.toggle_ps_plus(); } }
+                            CheckRow { label: "Quelqu'un peut m'aider en ligne (adapte prévisions)"; checked: root.has_coop_help; toggled => { root.toggle_coop_help(); } }
+                            CheckRow { label: "Démasquer automatiquement ce qui correspond aux trophées/zones déjà validés"; checked: root.auto_unmask_completed; toggled => { root.toggle_auto_unmask(); } }
+
+                            HorizontalLayout {
+                                spacing: 6px;
+                                VerticalLayout {
+                                    horizontal-stretch: 1;
+                                    Text { text: "Heures déjà jouées :"; color: Theme.text_muted; font-size: 12px; }
+                                    LineEdit { text <=> root.input_hours_played; }
+                                }
+                                TouchButton {
+                                    label: "Enregistrer";
+                                    active: true;
+                                    clicked => { root.apply_hours_played(root.input_hours_played); }
+                                }
+                            }
+                        }
+                    }
+
+                    SectionBanner { title: "Sauvegarde locale & transfert téléphone ↔ PC"; bar_color: Theme.info; bg_color: Theme.info_bg; }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 8px;
+                            Text { text: "Fichier local (conservé lors des mises à jour) :\n" + root.save_path_display; color: Theme.text_muted; font-size: 11px; wrap: word-wrap; }
+                            HorizontalLayout {
+                                spacing: 6px;
+                                TouchButton { horizontal-stretch: 1; label: "Exporter JSON"; active: true; clicked => { root.do_export_clipboard(); } }
+                                TouchButton { horizontal-stretch: 1; label: "Vérifier import"; clicked => { root.do_preview_import(root.export_import_text); } }
+                            }
+                            Text { text: "Contenu JSON exporté / à importer :"; color: Theme.text_muted; font-size: 11px; }
+                            LineEdit { text <=> root.export_import_text; placeholder-text: "Colle ici un JSON de sauvegarde à importer"; }
+                        }
+                    }
+
+                    SectionBanner { title: "Rapport de fiabilité, jeux & licence"; bar_color: Theme.accent; }
+                    Rectangle {
+                        background: Theme.surface;
+                        border-width: 1px;
+                        border-color: Theme.border;
+                        border-radius: Theme.radius;
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 6px;
+                            Text { text: root.reliability_report; color: Theme.text_muted; font-size: 12px; wrap: word-wrap; }
+                            Text { text: "Raccourcis PC (C1) : Ctrl+Z = Annuler | Échap = Retour | M = Tout masquer."; color: Theme.info; font-size: 11px; wrap: word-wrap; }
+                            Text { text: "DS2 & DS3 : volontairement en attente de validation de DS1 et du test Android."; color: Theme.accent; font-size: 11px; wrap: word-wrap; }
+                            Text { text: "Interface réalisée avec Slint (LicenseRef-Slint-Royalty-free-2.0) — logique 100 % Rust — 0 télémétrie, 0 pub, 0 serveur."; color: Theme.text_muted; font-size: 11px; wrap: word-wrap; }
+                        }
+                    }
+                }
+            }
+        }
+
+        // BARRE DE NAVIGATION BASSE (ergonomique au pouce sur Samsung Android + claire sur Windows 11)
+        Rectangle {
+            background: Theme.surface;
+            border-width: 1px;
+            border-color: Theme.border;
+            HorizontalLayout {
+                padding: 6px;
+                spacing: 4px;
+                TouchButton { horizontal-stretch: 1; label: "Guide"; min_h: 44px; active: root.current_screen == "guide"; clicked => { root.navigate("guide"); } }
+                TouchButton { horizontal-stretch: 1; label: "Trophées"; min_h: 44px; active: root.current_screen == "trophies"; clicked => { root.navigate("trophies"); } }
+                TouchButton { horizontal-stretch: 1; label: "Build"; min_h: 44px; active: root.current_screen == "build"; clicked => { root.navigate("build"); } }
+                TouchButton { horizontal-stretch: 1; label: "NG+"; min_h: 44px; active: root.current_screen == "planning"; clicked => { root.navigate("planning"); } }
+                TouchButton { horizontal-stretch: 1; label: "Histoire"; min_h: 44px; active: root.current_screen == "lore"; clicked => { root.navigate("lore"); } }
+                TouchButton { horizontal-stretch: 1; label: "Profil"; min_h: 44px; active: root.current_screen == "profile"; clicked => { root.navigate("profile"); } }
+            }
+        }
+    }
+
+    // MODALE D'AVERTISSEMENT ANTI-SPOIL AVANT OUVERTURE DE SOURCE
+    if root.source_modal_visible : Rectangle {
+        background: #000000CC;
+        TouchArea {} // Bloque les clics derrière
+        Rectangle {
+            width: Math.min(parent.width - 32px, 460px);
+            height: 240px;
+            x: (parent.width - self.width) / 2;
+            y: (parent.height - self.height) / 2;
+            background: Theme.surface;
+            border-width: 2px;
+            border-color: Theme.danger;
+            border-radius: 12px;
+            VerticalLayout {
+                padding: 16px;
+                spacing: 10px;
+                alignment: center;
+                Text { text: "⚠ Avertissement anti-spoil"; color: Theme.danger; font-size: 16px; font-weight: 800; }
+                Text {
+                    text: "Cette page web externe peut contenir des spoils (noms de boss, zones, objets ou événements futurs). Nécessite Internet.";
+                    color: Theme.text;
+                    font-size: 13px;
+                    wrap: word-wrap;
+                }
+                Text { text: root.source_modal_url; color: Theme.info; font-size: 11px; wrap: word-wrap; }
+                HorizontalLayout {
+                    spacing: 8px;
+                    TouchButton { horizontal-stretch: 1; label: "Annuler"; clicked => { root.cancel_open_source(); } }
+                    TouchButton { horizontal-stretch: 1; label: "Ouvrir quand même"; bg_color: Theme.danger_bg; stroke_color: Theme.danger; fg_color: Theme.danger; clicked => { root.confirm_open_source(); } }
+                }
+            }
+        }
+    }
+
+    // MODALE DE CONFIRMATION OBLIGATOIRE AVANT ÉCRASER UNE PROGRESSION (IMPORT)
+    if root.import_confirm_visible : Rectangle {
+        background: #000000CC;
+        TouchArea {}
+        Rectangle {
+            width: Math.min(parent.width - 32px, 460px);
+            height: 250px;
+            x: (parent.width - self.width) / 2;
+            y: (parent.height - self.height) / 2;
+            background: Theme.surface;
+            border-width: 2px;
+            border-color: Theme.accent;
+            border-radius: 12px;
+            VerticalLayout {
+                padding: 16px;
+                spacing: 10px;
+                alignment: center;
+                Text { text: "Confirmer l'importation ?"; color: Theme.accent; font-size: 16px; font-weight: 800; }
+                Text {
+                    text: "Importer cette sauvegarde va remplacer ta progression actuelle (une copie de secours automatique sera conservée localement).\n\n" + root.import_preview_summary;
+                    color: Theme.text;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                }
+                HorizontalLayout {
+                    spacing: 8px;
+                    TouchButton { horizontal-stretch: 1; label: "Annuler"; clicked => { root.do_cancel_import(); } }
+                    TouchButton { horizontal-stretch: 1; label: "Remplacer"; bg_color: Theme.accent_dark; stroke_color: Theme.accent; fg_color: Theme.accent; clicked => { root.do_confirm_import(); } }
+                }
+            }
+        }
+    }
+}

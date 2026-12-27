@@ -1,0 +1,340 @@
+import { Theme } from "theme.slint";
+
+export struct GuideItemRow {
+    id: string,
+    section: string,
+    checked: bool,
+    missable: bool,
+    persists_ng: bool,
+    verified: bool,
+    level_label: string,
+    title: string,
+    howto_text: string,
+    source_revealed: bool,
+    source_summary: string,
+    source_url: string,
+}
+
+export struct TrophyRow {
+    id: string,
+    obtained: bool,
+    revealed: bool,
+    grade: string,
+    missable: bool,
+    title: string,
+    description: string,
+    howto_level: string,
+    howto_text: string,
+    source_revealed: bool,
+    source_summary: string,
+    source_url: string,
+}
+
+export struct ZoneOption {
+    id: string,
+    label: string,
+    visited: bool,
+}
+
+export struct SimpleRow {
+    id: string,
+    title: string,
+    body: string,
+    badge: string,
+    checked: bool,
+    revealed: bool,
+    source_url: string,
+    source_label: string,
+}
+
+export struct LoreRow {
+    id: string,
+    safe_label: string,
+    seen: bool,
+    unlocked_safe: bool,
+    brief: string,
+    detail: string,
+    facts: string,
+    deductions: string,
+    theories: string,
+    source_revealed: bool,
+    source_summary: string,
+    source_url: string,
+}
+
+export component TouchButton inherits Rectangle {
+    in property <string> label;
+    in property <color> bg_color: Theme.surface_alt;
+    in property <color> fg_color: Theme.text;
+    in property <color> stroke_color: Theme.border;
+    in property <bool> active: false;
+    in property <length> min_h: 40px;
+    callback clicked;
+
+    min-height: root.min_h;
+    min-width: 44px;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: root.active ? Theme.accent : root.stroke_color;
+    background: touch.pressed ? Theme.accent_dark : (root.active ? Theme.accent_dark : root.bg_color);
+
+    touch := TouchArea {
+        clicked => { root.clicked(); }
+    }
+
+    Text {
+        text: root.label;
+        color: root.active ? Theme.accent : root.fg_color;
+        font-size: 13px;
+        font-weight: root.active ? 700 : 500;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        overflow: elide;
+        width: parent.width - 12px;
+        x: 6px;
+    }
+}
+
+export component CheckRow inherits Rectangle {
+    in property <string> label;
+    in property <bool> checked;
+    in property <color> accent_color: Theme.ok;
+    callback toggled;
+
+    min-height: 44px;
+    border-radius: 8px;
+    background: root.checked ? Theme.ok_bg : Theme.surface_alt;
+    border-width: 1px;
+    border-color: root.checked ? Theme.ok : Theme.border;
+
+    touch := TouchArea {
+        clicked => { root.toggled(); }
+    }
+
+    HorizontalLayout {
+        padding: 10px;
+        spacing: 10px;
+        alignment: start;
+
+        Rectangle {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            border-width: 2px;
+            border-color: root.checked ? root.accent_color : Theme.text_muted;
+            background: root.checked ? root.accent_color : transparent;
+
+            Text {
+                text: root.checked ? "✓" : "";
+                color: #0A0B0F;
+                font-size: 15px;
+                font-weight: 800;
+                horizontal-alignment: center;
+                vertical-alignment: center;
+            }
+        }
+
+        Text {
+            text: root.label;
+            color: Theme.text;
+            font-size: 14px;
+            wrap: word-wrap;
+            vertical-alignment: center;
+            horizontal-stretch: 1;
+        }
+    }
+}
+
+export component SectionBanner inherits Rectangle {
+    in property <string> title;
+    in property <color> bar_color: Theme.accent;
+    in property <color> bg_color: Theme.surface;
+
+    min-height: 36px;
+    border-radius: 8px;
+    background: root.bg_color;
+    border-width: 1px;
+    border-color: root.bar_color;
+
+    HorizontalLayout {
+        padding-left: 12px;
+        padding-right: 12px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        spacing: 8px;
+
+        Rectangle {
+            width: 5px;
+            border-radius: 2px;
+            background: root.bar_color;
+        }
+
+        Text {
+            text: root.title;
+            color: root.bar_color;
+            font-size: 13px;
+            font-weight: 800;
+            vertical-alignment: center;
+        }
+    }
+}
+
+export component GuideCard inherits Rectangle {
+    in property <GuideItemRow> item;
+    callback toggle_check(string);
+    callback cycle_howto(string);
+    callback toggle_source(string);
+    callback open_source(string, string);
+
+    border-radius: Theme.radius;
+    background: root.item.section == "alert" ? Theme.danger_bg : Theme.surface;
+    border-width: 1px;
+    border-color: root.item.checked ? Theme.ok : (root.item.section == "alert" ? Theme.danger : Theme.border);
+
+    VerticalLayout {
+        padding: 10px;
+        spacing: 8px;
+
+        HorizontalLayout {
+            spacing: 10px;
+            alignment: start;
+
+            // Case à cocher tactile large
+            Rectangle {
+                width: 34px;
+                height: 34px;
+                border-radius: 8px;
+                border-width: 2px;
+                border-color: root.item.checked ? Theme.ok : Theme.accent;
+                background: root.item.checked ? Theme.ok : Theme.surface_alt;
+
+                TouchArea { clicked => { root.toggle_check(root.item.id); } }
+
+                Text {
+                    text: root.item.checked ? "✓" : "";
+                    color: #0A0B0F;
+                    font-size: 18px;
+                    font-weight: 800;
+                    horizontal-alignment: center;
+                    vertical-alignment: center;
+                }
+            }
+
+            VerticalLayout {
+                horizontal-stretch: 1;
+                spacing: 4px;
+
+                Text {
+                    text: root.item.title;
+                    color: root.item.checked ? Theme.text_muted : Theme.text;
+                    font-size: 14px;
+                    font-weight: 600;
+                    wrap: word-wrap;
+                }
+
+                HorizontalLayout {
+                    spacing: 6px;
+                    alignment: start;
+
+                    if root.item.missable : Rectangle {
+                        height: 20px;
+                        border-radius: 4px;
+                        background: Theme.danger_bg;
+                        border-width: 1px;
+                        border-color: Theme.danger;
+                        HorizontalLayout {
+                            padding-left: 6px;
+                            padding-right: 6px;
+                            Text { text: "RATABLE"; color: Theme.danger; font-size: 10px; font-weight: 700; vertical-alignment: center; }
+                        }
+                    }
+
+                    if root.item.persists_ng : Rectangle {
+                        height: 20px;
+                        border-radius: 4px;
+                        background: Theme.info_bg;
+                        border-width: 1px;
+                        border-color: Theme.info;
+                        HorizontalLayout {
+                            padding-left: 6px;
+                            padding-right: 6px;
+                            Text { text: "GARDÉ NG+"; color: Theme.info; font-size: 10px; font-weight: 700; vertical-alignment: center; }
+                        }
+                    }
+
+                    if !root.item.verified : Rectangle {
+                        height: 20px;
+                        border-radius: 4px;
+                        background: Theme.accent_dark;
+                        border-width: 1px;
+                        border-color: Theme.accent;
+                        HorizontalLayout {
+                            padding-left: 6px;
+                            padding-right: 6px;
+                            Text { text: "NON VÉRIFIÉ"; color: Theme.accent; font-size: 10px; font-weight: 700; vertical-alignment: center; }
+                        }
+                    }
+                }
+            }
+        }
+
+        // Zone « Comment faire » (niveaux 0 à 3)
+        if root.item.level_label != "Masqué" : Rectangle {
+            border-radius: 6px;
+            background: Theme.surface_alt;
+            border-width: 1px;
+            border-color: Theme.border;
+            VerticalLayout {
+                padding: 8px;
+                Text {
+                    text: root.item.howto_text;
+                    color: Theme.text;
+                    font-size: 13px;
+                    wrap: word-wrap;
+                }
+            }
+        }
+
+        // Zone « Source » (masquée par défaut)
+        if root.item.source_revealed : Rectangle {
+            border-radius: 6px;
+            background: Theme.info_bg;
+            border-width: 1px;
+            border-color: Theme.info;
+            VerticalLayout {
+                padding: 8px;
+                spacing: 6px;
+                Text {
+                    text: root.item.source_summary;
+                    color: Theme.text;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                }
+                TouchButton {
+                    label: "Ouvrir le lien (avertissement anti-spoil)";
+                    bg_color: Theme.surface;
+                    stroke_color: Theme.info;
+                    fg_color: Theme.info;
+                    min_h: 36px;
+                    clicked => { root.open_source(root.item.source_summary, root.item.source_url); }
+                }
+            }
+        }
+
+        // Actions tactiles : Comment faire / Source
+        HorizontalLayout {
+            spacing: 8px;
+            TouchButton {
+                horizontal-stretch: 1;
+                label: "Comment faire (" + root.item.level_label + ")";
+                active: root.item.level_label != "Masqué";
+                clicked => { root.cycle_howto(root.item.id); }
+            }
+            TouchButton {
+                label: root.item.source_revealed ? "Masquer source" : "Source";
+                active: root.item.source_revealed;
+                clicked => { root.toggle_source("item:" + root.item.id); }
+            }
+        }
+    }
+}
