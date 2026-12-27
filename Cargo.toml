@@ -1,0 +1,48 @@
+[package]
+name = "dark-souls-trilogie-guide"
+version = "0.1.0"
+edition = "2024"
+description = "Guide pratique hors ligne et anti-spoil pour le platine de la trilogie Dark Souls (PS4/PS5)"
+license = "LicenseRef-Slint-Royalty-free-2.0"
+
+[lib]
+name = "dark_souls_trilogie_guide"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "dark-souls-trilogie-guide"
+path = "src/main.rs"
+
+[dependencies]
+slint = "1.19.1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+directories = "6.0.0"
+open = "5.4.5"
+
+[target.'cfg(target_os = "android")'.dependencies]
+slint = { version = "1.19.1", features = ["backend-android-activity-06", "renderer-femtovg"] }
+
+[build-dependencies]
+slint-build = "1.19.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[package.metadata.android]
+package = "com.kenktra.darksoulstrilogieguide"
+label = "DS Guide Platine"
+version_code = 1
+version_name = "0.1.0"
+build_targets = ["aarch64-linux-android"]
+fullscreen = true
+
+[package.metadata.android.sdk]
+min_sdk_version = 24
+target_sdk_version = 35

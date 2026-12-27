@@ -1,0 +1,25 @@
+# Compilation Rust
+/target/
+*.pdb
+
+# Fichiers Android / signature (NE JAMAIS VERSIONNER DE CLÉS OU MOTS DE PASSE)
+*.jks
+*.keystore
+*.p12
+*.key
+signing.properties
+key.properties
+local.properties
+.env
+.env.*
+
+# Sauvegardes locales utilisateur / exports de test
+*.backup.json
+progression_export*.json
+
+# OS / Éditeur
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
