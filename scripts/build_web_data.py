@@ -241,6 +241,285 @@ DS1_MAPS = {
     }
 }
 
+FEX_DS2 = "https://darksouls2.wiki.fextralife.com/Game+Progress+Route"
+FEX_DS2_TG = "https://darksouls2.wiki.fextralife.com/Trophy+%26+Achievement+Guide"
+WIK_DS2_T = "https://darksouls2.wikidot.com/trophies"
+WIK_DS2_C = "https://darksouls2.wikidot.com/covenants"
+WIK_DS2_G = "https://darksouls2.wikidot.com/gestures"
+WIK_DS2_SO = "https://darksouls2.wikidot.com/sorceries"
+WIK_DS2_MI = "https://darksouls2.wikidot.com/miracles"
+WIK_DS2_PY = "https://darksouls2.wikidot.com/pyromancies"
+WIK_DS2_HE = "https://darksouls2.wikidot.com/hexes"
+
+DS2_SRC = [
+    {"label": "Wikidot DS2 — Trophies", "url": WIK_DS2_T, "status": "verifie"},
+    {"label": "Fextralife DS2 — Trophy & Achievement Guide", "url": FEX_DS2_TG, "status": "verifie"},
+]
+
+DS2_MAPS = {
+    "ds2_zone_02": {
+        "schematic_note": "Schéma non contractuel de la zone hub (2 niveaux : surface/falaise et puits/manoir). Positions logiques vérifiées sur Wikidot DS2 & Fextralife DS2.",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Majula",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Surface & Falaise",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 42, "w": 22, "h": 24, "lbl": "Feu & Guide"},
+                    {"t": "rect", "x": 40, "y": 36, "w": 24, "h": 28, "lbl": "Obélisque"},
+                    {"t": "rect", "x": 70, "y": 24, "w": 20, "h": 24, "lbl": "Falaise pierre"},
+                    {"t": "rect", "x": 40, "y": 68, "w": 26, "h": 18, "lbl": "Forgeron / Chat"}
+                ],
+                "pins": [
+                    pin(1, "fire", 23, 54, "Feu central", "Feu de Majula (montée de niveau & lancement manuel NG+)", "Base principale de tout le jeu.", WIK_DS2_T, "Feu central face à la mer", True, DS2_SRC, "ds2_z2_pickup_1"),
+                    pin(2, "npc", 52, 50, "Guerrier à l'obélisque", "Saulden (Serment 4 + geste Welcome)", "Épuise ses dialogues.", WIK_DS2_G, "Monument sur la hauteur du village", True, [{"label": "Wikidot DS2 — Gestures", "url": WIK_DS2_G, "status": "verifie"}, {"label": "Wikidot DS2 — Covenants", "url": WIK_DS2_C, "status": "verifie"}], "ds2_z2_npc_1"),
+                    pin(3, "danger", 80, 36, "Pierre de serment (DÉFI)", "Company of Champions — QUITTER après le trophée !", "Rend le jeu plus dur et coupe la coop. Utile uniquement pour farm infini hors ligne.", WIK_DS2_C, "Tablette en pierre en bord de falaise", True, DS2_SRC, "ds2_z2_alert_1"),
+                    pin(4, "npc", 53, 77, "Chat marchand & forge", "Shalquoir (quitter serment / anneau murmures) & Lenigrast", "La clé de la forge se trouve en zone 3.", WIK_DS2_C, "Cabanes du bas du village", True, DS2_SRC, "ds2_z2_npc_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Puits & Manoir",
+                "shapes": [
+                    {"t": "rect", "x": 18, "y": 30, "w": 28, "h": 34, "lbl": "Grand puits"},
+                    {"t": "rect", "x": 54, "y": 26, "w": 30, "h": 40, "lbl": "Manoir carte"}
+                ],
+                "pins": [
+                    pin(1, "item", 32, 46, "Fragment d'Estus & échelle", "Frappe la pierre au bord du puits ; achète la plus chère échelle (12 000 âmes)", "Débloque aussi le trophée de l'échelliste + son geste.", WIK_DS2_T, "Bord du grand puits central", True, DS2_SRC, "ds2_z2_pickup_1"),
+                    pin(2, "item", 69, 46, "Carte à 8 flammes", "Manoir de Cale (trophée Carte curieuse)", "La clé s'obtient en zone 3.", WIK_DS2_T, "Sous-sol du manoir", True, DS2_SRC, "ds2_t_map")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_03": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : remparts/marchande et souterrain/cartographe).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Forest+of+Fallen+Giants",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Fort & Remparts",
+                "shapes": [
+                    {"t": "rect", "x": 14, "y": 32, "w": 28, "h": 28, "lbl": "Feu tour cardinale"},
+                    {"t": "rect", "x": 48, "y": 22, "w": 36, "h": 26, "lbl": "Terrasse 2e boss"},
+                    {"t": "rect", "x": 48, "y": 54, "w": 36, "h": 24, "lbl": "Raccourci / échelle"}
+                ],
+                "pins": [
+                    pin(1, "npc", 28, 46, "Vieille marchande", "Melentia (clé du forgeron 1 000 âmes + anneau âmes)", "Dépense 10 000 âmes puis parle-lui pour l'anneau +20 % âmes.", WIK_DS2_T, "Près du feu principal du fort", True, DS2_SRC, "ds2_z3_todo_1"),
+                    pin(2, "item", 66, 35, "Bouclier 100 % physique", "Bouclier Drangleic (juste après le 2e boss)", "Très utile pendant toute la première moitié du jeu.", FEX_DS2, "Brèche après l'arène en hauteur", True, DS2_SRC, "ds2_z3_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Sous-sol & Caverne",
+                "shapes": [
+                    {"t": "rect", "x": 18, "y": 30, "w": 30, "h": 34, "lbl": "Caverne carte"},
+                    {"t": "rect", "x": 54, "y": 30, "w": 30, "h": 34, "lbl": "Ascenseur boss 1"}
+                ],
+                "pins": [
+                    pin(1, "npc", 33, 47, "Cartographe", "Cale (clé du manoir + trophée Carte curieuse)", "Épuise ses dialogues.", WIK_DS2_T, "Petite grotte près du tunnel", True, DS2_SRC, "ds2_z3_npc_1"),
+                    pin(2, "danger", 69, 47, "Premier boss", "The Last Giant (trophée Bronze)", "Reste derrière ses chevilles.", WIK_DS2_T, "Grande salle souterraine", True, DS2_SRC, "ds2_z3_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_06": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : remparts/forgeron/beffroi et cellule/feu primordial 1).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/The+Lost+Bastille",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Forteresse & Forgeron",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 24, "w": 26, "h": 28, "lbl": "Atelier forge"},
+                    {"t": "rect", "x": 44, "y": 24, "w": 22, "h": 28, "lbl": "Cellule haute"},
+                    {"t": "rect", "x": 70, "y": 24, "w": 22, "h": 50, "lbl": "Beffroi annexe"}
+                ],
+                "pins": [
+                    pin(1, "npc", 25, 38, "Forgeron (braise + torche)", "McDuff (Dull Ember + ~14 000 âmes dépensées)", "Allume le brasero de sa salle pour le faire bouger du coffre.", WIK_DS2_T, "Atelier rez-de-chaussée de la forteresse", True, DS2_SRC, "ds2_z6_todo_1"),
+                    pin(2, "npc", 55, 38, "Vendeur pétrifié (sorts)", "Straid (échanges âmes de boss + geste Mock)", "Branche odorante requise.", WIK_DS2_G, "Cellule haute de la forteresse", True, [{"label": "Wikidot DS2 — Sorceries", "url": WIK_DS2_SO, "status": "verifie"}, {"label": "Wikidot DS2 — Gestures", "url": WIK_DS2_G, "status": "verifie"}], "ds2_z6_todo_1"),
+                    pin(3, "npc", 81, 49, "Serment des clocheurs", "Bell Keepers (rang 2 = sorcellerie obligatoire)", "Mur illusoire sous le feu (Pharros Lockstone).", WIK_DS2_C, "Entrée du beffroi", True, DS2_SRC, "ds2_t_cov_bell")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Bassin & Feu primordial 1",
+                "shapes": [
+                    {"t": "rect", "x": 20, "y": 30, "w": 28, "h": 30, "lbl": "Cellules eau"},
+                    {"t": "rect", "x": 54, "y": 30, "w": 28, "h": 30, "lbl": "Arène boss 1"}
+                ],
+                "pins": [
+                    pin(1, "npc", 34, 45, "Invocation PNJ (2/3)", "Lucatiel de Mirrah (doit survivre !)", "Garde son invocation active jusqu'à la fin.", FEX_DS2_TG, "Salle sous l'ascenseur", True, DS2_SRC, "ds2_z6_todo_1"),
+                    pin(2, "fire", 68, 45, "Feu primordial 1", "Lost Sinner (âme NG+ pour pyromancie)", "En NG+ (ou Ascète), lâche une âme spéciale obligatoire.", WIK_DS2_PY, "Arène sombre au fond de la tour", True, DS2_SRC, "ds2_z6_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_09": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : forteresse de lave et beffroi de farm hors ligne).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Iron+Keep",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Pont & Forteresse",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 40, "w": 26, "h": 24, "lbl": "Pont / Marchand"},
+                    {"t": "rect", "x": 44, "y": 32, "w": 24, "h": 36, "lbl": "Cour centrale"},
+                    {"t": "rect", "x": 72, "y": 24, "w": 20, "h": 32, "lbl": "Arène lave"}
+                ],
+                "pins": [
+                    pin(1, "npc", 25, 52, "Marchand (serment 7)", "Magerold (sorts + Œuf pétrifié plus tard)", "Donne le trophée des anciens une fois l'œuf ramené.", WIK_DS2_C, "Première salle après le pont", True, DS2_SRC, "ds2_t_cov_dragon"),
+                    pin(2, "danger", 82, 40, "Feu primordial 2", "Old Iron King (attention au trou de lave)", "En NG+ : âme spéciale pour miracle obligatoire.", WIK_DS2_MI, "Plateforme au bord de la lave", True, DS2_SRC, "ds2_z9_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Beffroi annexe (farm)",
+                "shapes": [
+                    {"t": "rect", "x": 22, "y": 28, "w": 56, "h": 36, "lbl": "Toit / Spot farm clocheurs"}
+                ],
+                "pins": [
+                    pin(1, "item", 50, 46, "Spot hors ligne rang 2", "Mad Warrior (30 kills → Hidden Weapon)", "Alternative hors ligne fiable aux 30 victoires PvP.", WIK_DS2_SO, "Plateforme supérieure du second beffroi", True, [{"label": "Wikidot DS2 — Sorceries", "url": WIK_DS2_SO, "status": "verifie"}, {"label": "Wikidot DS2 — Covenants", "url": WIK_DS2_C, "status": "verifie"}], "ds2_z9_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_10": {
+        "schematic_note": "Schéma non contractuel (2 niveaux : échafaudages/tombe et gouffre noir/feu primordial 3).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Black+Gulch",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Tombe & Ravin sombre",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 28, "w": 30, "h": 34, "lbl": "Tombe (serment)"},
+                    {"t": "rect", "x": 52, "y": 28, "w": 32, "h": 34, "lbl": "Échafaudages"}
+                ],
+                "pins": [
+                    pin(1, "npc", 31, 45, "Serment des rongeurs", "Rat King (après le boss)", "Débloque le trophée Bronze.", WIK_DS2_C, "Salle après l'arène souterraine", True, DS2_SRC, "ds2_t_cov_rat"),
+                    pin(2, "item", 68, 45, "Sorts cachés", "Dark Fog, Scraps of Life, Great Magic Weapon", "Allume la torche pour repérer les braseros.", WIK_DS2_HE, "Passerelles sombres en bois", True, [{"label": "Wikidot DS2 — Hexes", "url": WIK_DS2_HE, "status": "verifie"}], "ds2_z10_todo_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Gouffre noir & Boss 3",
+                "shapes": [
+                    {"t": "rect", "x": 14, "y": 30, "w": 28, "h": 30, "lbl": "Corniche secrète"},
+                    {"t": "rect", "x": 48, "y": 30, "w": 36, "h": 30, "lbl": "Feu primordial 3"}
+                ],
+                "pins": [
+                    pin(1, "npc", 28, 45, "Rencontre 1/3 + clé DLC 1", "Grandahl (abyssal 1/3) + 2 géants (âme + clé DLC)", "Laisse-toi tomber sous le rebord pour les trouver.", WIK_DS2_C, "Corniche cachée au bord de la falaise", True, DS2_SRC, "ds2_z10_todo_1"),
+                    pin(2, "fire", 66, 45, "Feu primordial 3", "The Rotten (Lucatiel 3/3 + âme NG+ maléfice)", "Détruis les statues poison avant de courir.", WIK_DS2_HE, "Arène en fond de caverne", True, DS2_SRC, "ds2_z10_todo_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_13": {
+        "schematic_note": "Schéma non contractuel de la cible NG++ (2 niveaux : hall royal/chancelier et sous-sol abyssal/toit).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Drangleic+Castle",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Hall royal (CIBLE NG++)",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 30, "h": 34, "lbl": "Entrée 2 golems"},
+                    {"t": "rect", "x": 52, "y": 26, "w": 32, "h": 40, "lbl": "Escalier fantôme"}
+                ],
+                "pins": [
+                    pin(1, "item", 31, 47, "Porte à âmes", "Tue des ennemis devant les 2 statues pour ouvrir", "Valable à chaque cycle.", FEX_DS2, "Grande façade du château sous la pluie", True, DS2_SRC, "ds2_z13_alert_1"),
+                    pin(2, "npc", 68, 46, "MARCHAND VRAI NG++", "Wellager (geste en NG ; 3 sorts serments en vrai NG++)", "Les Ascètes de feu NE fonctionnent PAS ici !", FEX_DS2_TG, "Palier d'escalier monumental", True, DS2_SRC, "ds2_z13_alert_1")
+                ]
+            },
+            {
+                "id": "f2",
+                "label": "Sous-sol & Toit",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 30, "w": 30, "h": 34, "lbl": "Salle aux portes"},
+                    {"t": "rect", "x": 52, "y": 30, "w": 32, "h": 34, "lbl": "Toit orage"}
+                ],
+                "pins": [
+                    pin(1, "npc", 31, 47, "Abyssal 3/3 (donjons)", "Grandahl (3/3) — serment Pilgrims of Dark", "Ouvre l'accès aux 3 donjons + boss caché (maléfice).", WIK_DS2_C, "Pièce cachée sous la trappe", True, DS2_SRC, "ds2_t_cov_dark"),
+                    pin(2, "danger", 68, 47, "Boss majeur + PNJ (2/3)", "Looking Glass Knight (Benhart 2/3)", "Invoque le guerrier à épée bleue devant le brouillard.", WIK_DS2_T, "Cour circulaire sous la pluie", True, DS2_SRC, "ds2_z13_alert_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_15": {
+        "schematic_note": "Schéma non contractuel de la zone à double alerte critique PNJ.",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Aldia%27s+Keep",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Entrée & Hall du savant",
+                "shapes": [
+                    {"t": "rect", "x": 12, "y": 36, "w": 22, "h": 26, "lbl": "Feu entrée"},
+                    {"t": "rect", "x": 40, "y": 30, "w": 24, "h": 36, "lbl": "Hall / Levier"},
+                    {"t": "rect", "x": 68, "y": 36, "w": 22, "h": 26, "lbl": "Cellule sorcier"}
+                ],
+                "pins": [
+                    pin(1, "danger", 23, 49, "POINT FINAL PNJ", "Lucatiel — vérifier 3 invocations AVANT de parler !", "Sinon trophée raté jusqu'au NG+.", FEX_DS2_TG, "Cabane du premier feu", True, DS2_SRC, "ds2_z15_alert_1"),
+                    pin(2, "danger", 52, 48, "LEVIER INTERDIT !", "Ne tire PAS le levier (libère le sorcier) !", "Parle-lui en carcasse de l'autre côté pour les 2 sorts.", WIK_DS2_SO, "Couloir latéral du hall", True, DS2_SRC, "ds2_z15_alert_1"),
+                    pin(3, "npc", 79, 49, "Sorcier royal (2 sorts)", "Navlaan — montrer les preuves SANS tuer les PNJ", "Donne Unleash Magic + Forbidden Sun.", WIK_DS2_PY, "Cellule fermée du rez-de-chaussée", True, DS2_SRC, "ds2_z15_alert_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_17": {
+        "schematic_note": "Schéma non contractuel du DLC 1 OBLIGATOIRE sur Scholar of the First Sin (4 sorts requis).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Shulva,+Sanctum+City",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Cité & Sanctuaire (4 sorts)",
+                "shapes": [
+                    {"t": "rect", "x": 14, "y": 28, "w": 32, "h": 34, "lbl": "Cité-sanctuaire"},
+                    {"t": "rect", "x": 52, "y": 28, "w": 34, "h": 34, "lbl": "Temple intérieur"}
+                ],
+                "pins": [
+                    pin(1, "item", 30, 45, "Maléfice DLC 1", "Promised Walk of Peace (obligatoire SotFS)", "Accès depuis la clé du ravin noir.", WIK_DS2_HE, "Secteur extérieur de la cité", True, DS2_SRC, "ds2_z17_pickup_1"),
+                    pin(2, "item", 62, 38, "Sorcellerie DLC 1", "Focus Souls (obligatoire SotFS)", "Derrière une porte activée par mécanisme.", WIK_DS2_SO, "Intérieur du temple", True, DS2_SRC, "ds2_z17_pickup_1"),
+                    pin(3, "item", 74, 52, "Miracle + Maléfice DLC 1", "Denial + Dark Greatsword (obligatoires SotFS)", "Explore bien chaque salle piégée du temple.", WIK_DS2_MI, "Zone basse du sanctuaire", True, DS2_SRC, "ds2_z17_pickup_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_18": {
+        "schematic_note": "Schéma non contractuel du DLC 2 OBLIGATOIRE sur Scholar of the First Sin (4 sorts dont 1 âme complète à 12 fragments).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Brume+Tower",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Tour & Sous-sols (4 sorts)",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 26, "w": 30, "h": 38, "lbl": "Tour haute"},
+                    {"t": "rect", "x": 52, "y": 26, "w": 32, "h": 38, "lbl": "Fond / Grand boss"}
+                ],
+                "pins": [
+                    pin(1, "item", 31, 40, "2 pyromancies + 1 maléfice DLC 2", "Dance of Fire, Fire Snake, Recollection", "Obligatoires pour les trophées de magie SotFS.", WIK_DS2_PY, "Niveaux intermédiaires de la tour", True, DS2_SRC, "ds2_z18_pickup_1"),
+                    pin(2, "danger", 68, 45, "12e fragment d'âme (pyromancie)", "Âme complète → Outcry (garde au moins 1 coin !)", "Échange l'âme complète auprès du vendeur pétrifié.", WIK_DS2_PY, "Arène tout en bas de la tour", True, DS2_SRC, "ds2_z18_pickup_1")
+                ]
+            }
+        ]
+    },
+    "ds2_zone_19": {
+        "schematic_note": "Schéma non contractuel du DLC 3 OBLIGATOIRE sur Scholar of the First Sin (3 sorts requis).",
+        "reference_map_url": "https://darksouls2.wiki.fextralife.com/Frozen+Eleum+Loyce",
+        "floors": [
+            {
+                "id": "f1",
+                "label": "Cité gelée (3 sorts)",
+                "shapes": [
+                    {"t": "rect", "x": 16, "y": 28, "w": 30, "h": 34, "lbl": "Cité (après dégel)"},
+                    {"t": "rect", "x": 52, "y": 28, "w": 32, "h": 34, "lbl": "Chemin secondaire"}
+                ],
+                "pins": [
+                    pin(1, "item", 31, 45, "Sorcellerie + Miracle DLC 3", "Soul Flash + Splintering Lightning Spear", "Arrête d'abord le vent glacial pour ouvrir tous les coffres.", WIK_DS2_SO, "Toits et salles dégelées", True, DS2_SRC, "ds2_z19_pickup_1"),
+                    pin(2, "item", 68, 45, "Maléfice DLC 3", "Dark Dance (obligatoire SotFS)", "Zone annexe enneigée.", WIK_DS2_HE, "Secteur latéral de la cité", True, DS2_SRC, "ds2_z19_pickup_1")
+                ]
+            }
+        ]
+    }
+}
+
 def make_placeholder_map(zone, game_id):
     base_url = {
         "ds1": "https://darksouls.wiki.fextralife.com/Game+Progress+Route",
@@ -291,6 +570,8 @@ def load_game(gid):
     for z in zones:
         if gid == "ds1" and z["id"] in DS1_MAPS:
             maps[z["id"]] = DS1_MAPS[z["id"]]
+        elif gid == "ds2" and z["id"] in DS2_MAPS:
+            maps[z["id"]] = DS2_MAPS[z["id"]]
         else:
             maps[z["id"]] = make_placeholder_map(z, gid)
         missing_images.append({
@@ -328,7 +609,7 @@ def load_game(gid):
     }
 
 bundle = {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "generated_from": "data/ds{1,2,3}/*.json",
     "games": {
         "ds1": load_game("ds1"),
