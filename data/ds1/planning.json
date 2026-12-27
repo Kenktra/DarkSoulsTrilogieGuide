@@ -1,0 +1,340 @@
+{
+  "base_estimate_hours_min": 70.0,
+  "base_estimate_hours_max": 120.0,
+  "estimate_explanation": "Estimation transparente (non garantie) : la plage de référence des guides communautaires est de 70 à 120 h pour le platine de Dark Souls Remastered (2 parties complètes + accès au forgeron en NG++). Le calcul ajuste le temps restant selon : (1) le pourcentage de trophées restants (sur 40 hors platine), (2) le bonus si l'aide en ligne/PS Plus est cochée (-10 % estimé sur le farm de serments et boss), (3) le temps déjà joué saisi par l'utilisateur, et (4) un ajustement si tu utilises les copies de sauvegarde sur les voies de forge et les 2 fins (évite les doublons inutiles, mais ne remplace PAS le NG++ pour la 3e âme du boss optionnel).",
+  "estimate_sources": [
+    {
+      "label": "Guides communautaires PSNProfiles / roadmap platine",
+      "url": "https://psnprofiles.com/guide/1656-dark-souls-trophy-guide",
+      "status": "non_verifie",
+      "note": "Fourchette 70–120 h issue des résumés communautaires ; lecture directe bloquée (HTTP 403)."
+    },
+    {
+      "label": "Fextralife — Trophy and Achievement Guide",
+      "url": "https://darksouls.wiki.fextralife.com/Trophy+and+Achievement+Guide",
+      "status": "verifie",
+      "note": "Confirme les 3 cycles nécessaires."
+    }
+  ],
+  "roadmap_steps": [
+    {
+      "id": "rm_ng",
+      "title": "Partie 1 (NG) — Exploration complète, sorts, serments et boss",
+      "cycle": 1,
+      "detail_safe": "Obtiens les 9 serments, les sorcelleries/pyromancies/miracles possibles en NG, les queues de boss, les drops, et conserve TOUTES les âmes de boss. Fais la fin A.",
+      "estimated_hours_solo": 55.0,
+      "estimated_hours_coop": 45.0,
+      "notes_ps_plus": "Avec PS Plus : invoquer ou être invoqué facilite l'obtention des médailles solaires et baisse le prérequis de Foi du serment solaire (-5 par boss aidé).",
+      "notes_backup": "Copie de sauvegarde recommandée avant d'utiliser tes plaques rares de forge et juste avant le combat final.",
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" },
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "rm_ng1",
+      "title": "Partie 2 (NG+) — 2e série d'âmes de boss, miracle NG+ et fin B",
+      "cycle": 2,
+      "detail_safe": "Fais tomber le second membre du duo en dernier, offre l'âme du boss final au serment solaire (rang +1) pour le dernier miracle, forge les armes restantes et déclenche la fin B.",
+      "estimated_hours_solo": 22.0,
+      "estimated_hours_coop": 17.0,
+      "notes_ps_plus": "Avec PS Plus et aide en ligne : tu peux rush les boss obligatoires et aller plus vite.",
+      "notes_backup": "Copie de sauvegarde avant le dernier choix si tu n'as pas déjà validé la fin B.",
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" },
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "rm_ng2",
+      "title": "Partie 3 (NG++ partiel) — Dernière âme pour les armes rares et Platine",
+      "cycle": 3,
+      "detail_safe": "Rejoins la forêt pour obtenir la 3e copie de l'âme du gardien, sonne les 2 cloches, traverse la forteresse et forge la dernière arme rare chez le forgeron de la zone 10.",
+      "estimated_hours_solo": 10.0,
+      "estimated_hours_coop": 7.0,
+      "notes_ps_plus": "Avec aide en ligne : trajet rapide jusqu'au forgeron de la zone 10.",
+      "notes_backup": "Aucune sauvegarde ne permet de remplacer ce 3e exemplaire légitimement sans échange en ligne.",
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Knight's Honor", "url": "https://darksouls.wiki.fextralife.com/Knight%27s+Honor+Achievement+Guide", "status": "verifie" }
+      ]
+    }
+  ],
+  "boss_souls": [
+    {
+      "id": "bs_sif",
+      "safe_label": "Âme de boss à usage unique n°1 (×3 requis !)",
+      "real_name": "Âme de Sif le Grand Loup Gris",
+      "copies_needed": 3,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Arme rare 1 (bouclier)", "reward_spoiler": "Greatshield of Artorias", "base_weapon_required": "Bouclier standard +10", "trophy_id": "t_knights_honor", "note": "La plus longue exigence du platine." },
+        { "cycle": 2, "reward_safe": "Arme rare 2 (espadon maudit)", "reward_spoiler": "Greatsword of Artorias (Cursed)", "base_weapon_required": "Dague / Épée droite / Espadon +10 (hors épée brisée)", "trophy_id": "t_knights_honor", "note": "Vérifie bien la base utilisée !" },
+        { "cycle": 3, "reward_safe": "Arme rare 3 (espadon vrai)", "reward_spoiler": "Greatsword of Artorias (True)", "base_weapon_required": "Épée droite brisée ou Garde d'épée droite +10", "trophy_id": "t_knights_honor", "note": "Garde une épée brisée dès le NG !" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_gwyn",
+      "safe_label": "Âme du boss final (×2 requis)",
+      "real_name": "Âme de Gwyn, Seigneur des Cendres",
+      "copies_needed": 2,
+      "uses": [
+        { "cycle": 2, "reward_safe": "Miracle exclusif NG+", "reward_spoiler": "Sunlight Spear (miracle)", "base_weapon_required": "Autel solaire + rang +1 du serment", "trophy_id": "t_miracles", "note": "Ne peut être échangée qu'en NG+ ou plus." },
+        { "cycle": 2, "reward_safe": "Arme rare (espadon)", "reward_spoiler": "Great Lord Greatsword", "base_weapon_required": "Dague / Épée droite / Espadon +10", "trophy_id": "t_knights_honor", "note": "Forgée chez le forgeron géant." }
+      ],
+      "sources": [
+        { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" },
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_quelaag",
+      "safe_label": "Âme du boss de la 2e cloche (×2 requis)",
+      "real_name": "Âme de Quelaag",
+      "copies_needed": 2,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Arme courbe rare", "reward_spoiler": "Quelaag's Furysword", "base_weapon_required": "Épée courbe +10", "trophy_id": "t_knights_honor", "note": "" },
+        { "cycle": 2, "reward_safe": "Katana rare", "reward_spoiler": "Chaos Blade", "base_weapon_required": "Katana +10", "trophy_id": "t_knights_honor", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_butterfly",
+      "safe_label": "Âme du boss optionnel de la forêt (×2 requis)",
+      "real_name": "Âme du Papillon lunaire",
+      "copies_needed": 2,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Lance rare", "reward_spoiler": "Moonlight Butterfly Horn", "base_weapon_required": "Lance ou arme d'estoc +10", "trophy_id": "t_knights_honor", "note": "" },
+        { "cycle": 2, "reward_safe": "Bouclier rare", "reward_spoiler": "Crystal Ring Shield", "base_weapon_required": "Bouclier +10", "trophy_id": "t_knights_honor", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_golem",
+      "safe_label": "Âme du boss de la forteresse (×2 requis)",
+      "real_name": "Cœur du Golem de fer",
+      "copies_needed": 2,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Hache rare", "reward_spoiler": "Golem Axe", "base_weapon_required": "Hache +10", "trophy_id": "t_knights_honor", "note": "" },
+        { "cycle": 2, "reward_safe": "Poing rare", "reward_spoiler": "Dragon Bone Fist", "base_weapon_required": "Arme de poing +10", "trophy_id": "t_knights_honor", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_duo",
+      "safe_label": "Âmes du duo de la zone 10 (1 chacune, mutuellement exclusives)",
+      "real_name": "Âme d'Ornstein & Âme de Smough",
+      "copies_needed": 2,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Lance OU Marteau selon qui tombe en dernier", "reward_spoiler": "Dragonslayer Spear (Ornstein) / Smough's Hammer (Smough)", "base_weapon_required": "Lance/estoc +10 ou Marteau +10", "trophy_id": "t_knights_honor", "note": "Note bien lequel tu as obtenu en NG !" },
+        { "cycle": 2, "reward_safe": "L'autre arme du duo en NG+", "reward_spoiler": "Tuer l'autre membre du duo en dernier en NG+", "base_weapon_required": "Lance/estoc +10 ou Marteau +10", "trophy_id": "t_knights_honor", "note": "" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_gwyndolin",
+      "safe_label": "Âme du boss optionnel 1 (×2 requis)",
+      "real_name": "Âme de Gwyndolin",
+      "copies_needed": 2,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Arc rare", "reward_spoiler": "Darkmoon Bow", "base_weapon_required": "Arc +10", "trophy_id": "t_knights_honor", "note": "" },
+        { "cycle": 2, "reward_safe": "Catalyseur rare", "reward_spoiler": "Tin Darkmoon Catalyst", "base_weapon_required": "Catalyseur de base (non améliorable)", "trophy_id": "t_knights_honor", "note": "Pas besoin de +10 ici !" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bs_priscilla",
+      "safe_label": "Âme du boss optionnel 2 (×1 requis)",
+      "real_name": "Âme de Priscilla",
+      "copies_needed": 1,
+      "uses": [
+        { "cycle": 1, "reward_safe": "Faux rare", "reward_spoiler": "Lifehunt Scythe", "base_weapon_required": "Hallebarde ou Fouet +10", "trophy_id": "t_knights_honor", "note": "N'oublie pas aussi sa queue pendant le combat !" }
+      ],
+      "sources": [
+        { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+        { "label": "Fextralife — Boss Soul Weapons", "url": "https://darksouls.wiki.fextralife.com/Boss+Soul+Weapons", "status": "verifie" }
+      ]
+    }
+  ],
+  "ng_plus_kept": [
+    "Équipement, armes, armures, boucliers, sorts, stats et âmes",
+    "Niveau de la fiole d'Estus",
+    "Serment actuel et rangs des serments déjà rejoints",
+    "Niveau d'embrasement de tous les feux de camp déjà renforcés",
+    "Passe-partout et Coffre sans fond"
+  ],
+  "ng_plus_lost": [
+    "Toutes les braises (améliore tes armes avant de finir le jeu !)",
+    "Toutes les clés sauf le Passe-partout",
+    "Le Calice royal et la téléportation entre feux",
+    "Le Rite d'embrasement (mais les feux déjà embrasés gardent leurs fioles)",
+    "Deux anneaux de progression spécifiques (marche des abysses et résistance lave)",
+    "Les emplacements des PNJ/boss (tous réinitialisés)"
+  ],
+  "pre_ng_plus_checklist": [
+    {
+      "id": "png_1",
+      "section": "todo",
+      "safe_title": "Améliorer toutes tes armes +10 de base pour les armes de boss",
+      "real_title": "Préparer les bases +10 avant perte des braises",
+      "hint": "Les braises disparaissent dès le passage en NG+.",
+      "instruction": "Fais monter chez les forgerons toutes les armes de base +10 dont tu auras besoin (et forge déjà tout ce que tu peux avec tes âmes actuelles).",
+      "full_explanation": "Garde aussi une épée brisée +10 pour la future 3e âme du boss de la forêt en NG++.",
+      "missable": true,
+      "persists_ng_plus": false,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "png_2",
+      "section": "todo",
+      "safe_title": "Embraser les feux clés et renforcer la fiole d'Estus",
+      "real_title": "Embrasements conservés en NG+",
+      "hint": "Le niveau d'embrasement est conservé d'un cycle à l'autre.",
+      "instruction": "Utilise tes humanités excédentaires pour embraser les feux les plus utiles avant de tuer le dernier boss.",
+      "full_explanation": "Profite du Rite d'embrasement tant que tu l'as encore pour passer les feux stratégiques à 20 fioles.",
+      "missable": false,
+      "persists_ng_plus": true,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "png_3",
+      "section": "todo",
+      "safe_title": "Récupérer toutes les plaques de titanite garanties du cycle",
+      "real_title": "Collecter les plaques rares avant réinitialisation",
+      "hint": "Chaque cycle contient des plaques fixes rares.",
+      "instruction": "Selon Wikidot, le jeu de base garantit par cycle : 2 plaques standard, 1 blanche, 2 rouges et 1 bleue (+1 standard/blanche/bleue dans le contenu additionnel).",
+      "full_explanation": "Ces matériaux sont précieux pour les 10 trophées de forge.",
+      "missable": true,
+      "persists_ng_plus": true,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "png_4",
+      "section": "todo",
+      "safe_title": "Faire le plein de consommables et flèches",
+      "real_title": "Acheter mousses, malédictions fugaces, poudres et flèches",
+      "hint": "Les marchands sont à nouveau dispersés en NG+.",
+      "instruction": "Achète tes réserves de soin poison/toxique, objets anti-fantômes et munitions avant de partir.",
+      "full_explanation": "Tu pourras aussi tuer les boss optionnels manquants et les PNJ uniquement en toute fin de cycle si tu as déjà acheté tout leur stock.",
+      "missable": false,
+      "persists_ng_plus": true,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    }
+  ],
+  "save_backup_methods": [
+    {
+      "id": "bak_ps5_usb",
+      "console": "PS5 (jeu PS4)",
+      "method": "Clé USB (sans PS Plus)",
+      "requires_ps_plus": false,
+      "steps": [
+        "Branche une clé USB formatée en FAT32 ou exFAT sur la PS5.",
+        "Va dans Paramètres > Données sauvegardées et paramètres des jeux/applications > Données sauvegardées (PS4) > Stockage de la console.",
+        "Choisis Copier sur le lecteur USB et coche Dark Souls Remastered."
+      ],
+      "limits": "Fonctionne pour les jeux PS4 exécutés sur PS5 (comme le pack Dark Souls Trilogy). Sur PS5, les jeux natifs PS5 n'autorisent pas la copie USB individuelle — ici les 3 jeux du pack sont des versions PS4.",
+      "sources": [
+        { "label": "PlayStation Support — Sauvegardes PS4/PS5", "url": "https://www.playstation.com/fr-fr/support/hardware/ps5-manage-storage-space/", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bak_ps4_usb",
+      "console": "PS4",
+      "method": "Clé USB (sans PS Plus)",
+      "requires_ps_plus": false,
+      "steps": [
+        "Branche une clé USB formatée en FAT32 ou exFAT sur la PS4.",
+        "Va dans Paramètres > Gestion des données sauvegardées de l'application > Données sauvegardées dans le stockage système.",
+        "Sélectionne Copier sur un périphérique de stockage USB et valide Dark Souls Remastered."
+      ],
+      "limits": "Pense à quitter complètement le jeu avant de copier la sauvegarde pour éviter toute corruption.",
+      "sources": [
+        { "label": "PlayStation Support — Transfert sauvegardes", "url": "https://www.playstation.com/fr-fr/support/hardware/ps5-manage-storage-space/", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "bak_cloud",
+      "console": "PS4 / PS5",
+      "method": "Cloud PlayStation Plus",
+      "requires_ps_plus": true,
+      "steps": [
+        "Désactive d'abord la synchronisation automatique pour Dark Souls Remastered (sinon ta sauvegarde récente écrasera ta copie !).",
+        "Téléverse manuellement ta sauvegarde dans le stockage en ligne avant l'étape critique.",
+        "Après le trophée obtenu, télécharge l'ancienne sauvegarde depuis le cloud si besoin."
+      ],
+      "limits": "Nécessite un abonnement PlayStation Plus actif. Toujours fermer le jeu avant d'importer/exporter.",
+      "sources": [
+        { "label": "PlayStation Support — Cloud PS Plus", "url": "https://www.playstation.com/fr-fr/support/subscriptions/ps-plus-cloud-storage/", "status": "verifie" }
+      ]
+    }
+  ],
+  "backup_reminders": [
+    {
+      "id": "rem_bak_1",
+      "section": "alert",
+      "safe_title": "Copie de sauvegarde recommandée avant de dépenser des plaques rares",
+      "real_title": "Économiser plaques standard / bleue / blanche",
+      "hint": "Permet de débloquer plusieurs trophées de forge sans tout refarmer.",
+      "instruction": "Sauvegarde sur USB ou Cloud PS Plus, améliore l'arme jusqu'au trophée, vérifie qu'il s'est affiché, puis recharge la copie pour garder la plaque.",
+      "full_explanation": "Attention : désactive la synchro auto PS Plus avant !",
+      "missable": false,
+      "persists_ng_plus": false,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" },
+        { "label": "PlayStation Support — Cloud PS Plus", "url": "https://www.playstation.com/fr-fr/support/subscriptions/ps-plus-cloud-storage/", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "rem_bak_2",
+      "section": "alert",
+      "safe_title": "Copie de sauvegarde recommandée avant la salle du boss final",
+      "real_title": "Sécuriser les deux fins (NG / NG+)",
+      "hint": "Évite de refaire une fin par erreur.",
+      "instruction": "Crée une copie juste avant de déclencher la cinématique de fin pour pouvoir revenir si tu te trompes de choix.",
+      "full_explanation": "Note : tu devras quand même atteindre le NG+ puis le NG++ pour les ressources de boss uniques.",
+      "missable": true,
+      "persists_ng_plus": false,
+      "cycles": [1, 2],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+      ]
+    }
+  ]
+}

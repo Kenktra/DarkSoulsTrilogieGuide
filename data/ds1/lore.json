@@ -1,0 +1,184 @@
+{
+  "general_note": "Cette rubrique fonctionne à l'envers d'un wiki classique : elle ne montre QUE ce qui découle des moments que tu as réellement cochés « Je l'ai vu », peu importe ton ordre. Chaque entrée sépare strictement ce que le jeu montre/dit (Faits), ce qu'on peut raisonnablement en conclure (Déductions) et ce que la communauté discute (Théories). Aucune vidéo ni dialogue recopié.",
+  "entries": [
+    {
+      "id": "lore_intro",
+      "order": 1,
+      "safe_label": "Moment 1 — Cinématique d'introduction du jeu",
+      "real_title": "L'Âge des Anciens et la naissance du Feu",
+      "requires_seen_ids": [],
+      "brief": "Le monde était figé dans la brume et dominé par des dragons immortels. L'apparition d'un Feu primordial a créé les contrastes (lumière/ombre, vie/mort) et permis à quatre figures de découvrir des âmes puissantes pour vaincre les dragons et ouvrir l'Âge du Feu. Aujourd'hui, cette flamme faiblit et une malédiction touche certains humains.",
+      "detail": "La séquence d'ouverture pose le décor cosmologique sans raconter encore ton voyage personnel. Quatre puissances majeures ont été trouvées près du feu primordial, dont une quatrième plus discrète. Après la guerre contre les dragons, un monde bâti sur le Feu a prospéré — mais la flamme n'est pas éternelle. La marque maudite apparaît sur des êtres condamnés à devenir des morts-vivants.",
+      "facts": [
+        "Avant le Feu existaient des dragons immortels et un monde sans contrastes.",
+        "L'apparition du Feu a créé la disparité (chaleur/froid, vie/mort, lumière/ténèbres).",
+        "Quatre forces distinctes ont pris part au renversement des dragons (trois grands seigneurs et une figure discrète).",
+        "La flamme est décrite comme en train de s'éteindre, tandis qu'une marque maudite frappe certains humains."
+      ],
+      "deductions": [
+        "Si la puissance des dirigeants actuels vient du Feu, sa disparition menace directement l'ordre établi."
+      ],
+      "theories": [
+        "La nature exacte de la « figure discrète » et son lien précis avec la malédiction humaine font l'objet de nombreuses interprétations de la communauté."
+      ],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Story (cinématique d'intro)", "url": "https://darksouls.wikidot.com/story", "status": "verifie" },
+        { "label": "Fextralife — Lore", "url": "https://darksouls.wiki.fextralife.com/Lore", "status": "non_verifie", "note": "La page Fextralife mélange des théories de fans et des informations de fin de jeu : l'application n'en garde ici que ce qui est strictement visible dès l'intro." }
+      ]
+    },
+    {
+      "id": "lore_escape",
+      "order": 2,
+      "safe_label": "Moment 2 — Évasion de la zone de départ",
+      "real_title": "Départ vers la terre des anciens Seigneurs",
+      "requires_seen_ids": ["lore_intro"],
+      "brief": "Un inconnu mourant te libère de ta cellule et te confie une légende : un « élu » parmi les morts-vivants devrait sonner deux cloches pour découvrir le destin de son peuple.",
+      "detail": "Tu quittes le lieu où sont enfermés les morts-vivants pour être emmené dans le monde ancien évoqué dans l'introduction. La promesse des deux cloches sert de fil conducteur, sans préciser qui a inventé cette prophétie ni ce qui arrivera vraiment.",
+      "facts": [
+        "Tu étais enfermé avec d'autres maudits jusqu'à ce qu'un visiteur mourant ouvre ta cellule et te donne ton moyen de soin.",
+        "Il évoque une vieille prophétie parlant de deux cloches à sonner dans la terre des seigneurs.",
+        "Tu es transporté hors de la prison par une créature géante."
+      ],
+      "deductions": [
+        "L'objectif immédiat des cloches est transmis de mort-vivant en mort-vivant comme un dernier espoir."
+      ],
+      "theories": [
+        "La communauté débat souvent de savoir si le joueur est réellement unique ou simplement l'un des nombreux maudits à tenter sa chance."
+      ],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "lore_bell_1",
+      "order": 3,
+      "safe_label": "Moment 3 — Première cloche d'éveil sonnée",
+      "real_title": "Le signal en hauteur",
+      "requires_seen_ids": ["lore_escape"],
+      "brief": "Tu as accompli la première moitié de l'objectif transmis par le mourant. L'architecture sacrée confirme que le monde que tu traverses a été bâti pour un culte lié à la lumière et au Feu.",
+      "detail": "Le lieu est une église abandonnée envahie par les maudits, où quelques personnages encore lucides entretiennent la mémoire d'un ordre ancien.",
+      "facts": [
+        "La première cloche se trouve au sommet d'un édifice religieux.",
+        "Sonner cette cloche active un mécanisme ancien mais ne suffit pas seul à révéler la suite."
+      ],
+      "deductions": [
+        "Les cloches sont conçues pour attirer l'attention d'une entité ou activer une ouverture ancienne."
+      ],
+      "theories": [],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "lore_bell_2",
+      "order": 4,
+      "safe_label": "Moment 4 — Seconde cloche d'éveil sonnée (cinématique)",
+      "real_title": "L'ouverture de la forteresse",
+      "requires_seen_ids": ["lore_bell_1"],
+      "brief": "Les deux cloches ont retenti : une scène montre les portes massives d'une forteresse qui s'ouvrent enfin, marquant le début d'une épreuve destinée à filtrer les candidats.",
+      "detail": "Le contraste est frappant entre la cloche sacrée en hauteur et la cloche dissimulée dans les profondeurs chaotiques. Toutes deux appartiennent pourtant au même mécanisme déclencheur.",
+      "facts": [
+        "Une cinématique montre l'ouverture mécanique d'une grande forteresse fermée.",
+        "Un visiteur ancien finit également par se montrer dans le hub après ce double signal."
+      ],
+      "deductions": [
+        "L'épreuve de la forteresse sert probablement à tester qui mérite d'accéder à la suite."
+      ],
+      "theories": [],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "lore_anor_londo",
+      "order": 5,
+      "safe_label": "Moment 5 — Arrivée dans la grande cité (cinématique)",
+      "real_title": "La cité baignée de soleil",
+      "requires_seen_ids": ["lore_bell_2"],
+      "brief": "Après l'épreuve de la forteresse, tu découvres une cité monumentale restée intacte et lumineuse, totalement différente des ruines sombres traversées jusque-là.",
+      "detail": "Ce lieu représente le sommet architectural de l'ordre instauré à l'Âge du Feu. Tout semble y avoir été figé dans une splendeur ancienne.",
+      "facts": [
+        "Tu es transporté par des créatures ailées jusqu'à cette cité après avoir vaincu le gardien de la forteresse.",
+        "La cité baigne dans une lumière dorée constante, contrairement aux autres régions."
+      ],
+      "deductions": [
+        "Cette cité a été bâtie comme le cœur religieux et politique de l'ancien ordre."
+      ],
+      "theories": [],
+      "verified": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "lore_ending",
+      "order": 6,
+      "safe_label": "Moment 6 — Choix final (après le dernier combat)",
+      "real_title": "L'issue de l'Âge du Feu",
+      "requires_seen_ids": ["lore_anor_londo"],
+      "brief": "Une fois l'ultime épreuve accomplie, tu dois choisir entre raviver la flamme affaiblie ou laisser s'ouvrir un autre cycle.",
+      "detail": "Ton choix ne te dit pas explicitement lequel est « bon » ou « mauvais » : le jeu laisse volontairement le joueur interpréter le sens de chaque fin à partir de ce qu'il a découvert.",
+      "facts": [
+        "Deux fins existent : interagir avec le feu central ou quitter l'arène sans y toucher.",
+        "Aucune fin ne donne de morale définitive : toutes deux ouvrent un nouveau cycle."
+      ],
+      "deductions": [
+        "Le jeu oppose la préservation d'un ordre ancien déjà usé à l'acceptation d'un changement inconnu."
+      ],
+      "theories": [
+        "Les fans débattent depuis la sortie de la signification morale de chaque fin — les deux lectures sont soutenues par des indices contradictoires."
+      ],
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" },
+        { "label": "Fextralife — Lore", "url": "https://darksouls.wiki.fextralife.com/Lore", "status": "non_verifie" }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "gl_disparity",
+      "term": "Disparité",
+      "definition": "État né avec le Feu primordial : l'apparition des opposés (chaud/froid, vie/mort, lumière/ténèbres).",
+      "unlock_by_lore_ids": ["lore_intro"],
+      "certainty": "fait",
+      "sources": [
+        { "label": "Wikidot — Story", "url": "https://darksouls.wikidot.com/story", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "gl_darksign",
+      "term": "Marque sombre (Darksign)",
+      "definition": "Signe maudit porté par les humains devenus morts-vivants.",
+      "unlock_by_lore_ids": ["lore_intro"],
+      "certainty": "fait",
+      "sources": [
+        { "label": "Wikidot — Story", "url": "https://darksouls.wikidot.com/story", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "gl_bells",
+      "term": "Cloches d'éveil",
+      "definition": "Deux cloches anciennes mentionnées par la prophétie des morts-vivants ; les deux doivent sonner pour ouvrir la suite.",
+      "unlock_by_lore_ids": ["lore_escape"],
+      "certainty": "fait",
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "gl_age_of_fire",
+      "term": "Âge du Feu",
+      "definition": "Ère inaugurée après la chute des dragons immortels et aujourd'hui menacée par l'affaiblissement de la flamme.",
+      "unlock_by_lore_ids": ["lore_intro"],
+      "certainty": "fait",
+      "sources": [
+        { "label": "Wikidot — Story", "url": "https://darksouls.wikidot.com/story", "status": "verifie" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1360 @@
+{
+  "zones": [
+    {
+      "id": "zone_01",
+      "order": 1,
+      "safe_label": "Zone 1 (Départ)",
+      "real_name": "Asile des morts-vivants du Nord",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z1_alert_1",
+          "section": "alert",
+          "safe_title": "Tu pourras revenir plus tard (ne panique pas)",
+          "real_title": "Retour à l'Asile prévu en zone 8",
+          "hint": "Une porte verrouillée et un sol fragile servent plus tard dans la partie.",
+          "instruction": "Termine le tutoriel normalement. Une clé cachée dans le hub permettra de revenir explorer cette zone plus tard.",
+          "full_explanation": "Au retour, tu obtiendras un objet clé pour une zone secrète optionnelle, un bouclier rare garanti et une plaque de titanite.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_lordran",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z1_todo_1",
+          "section": "todo",
+          "safe_title": "Allumer le premier feu et récupérer ton soin principal",
+          "real_title": "Trophées Embraser + Fiole d'Estus",
+          "hint": "Avance tout droit puis parle au personnage blessé.",
+          "instruction": "Interagis avec le premier feu, puis fuis par la porte de gauche lors du premier face-à-face pour récupérer ton équipement et parler au PNJ blessé à l'étage.",
+          "full_explanation": "Il te remet la fiole d'Estus et la clé pour ouvrir la suite.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_estus",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" },
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z1_pickup_1",
+          "section": "pickup",
+          "safe_title": "Garder ton épée brisée de départ !",
+          "real_title": "Épée droite brisée / Garde d'épée droite (pour une arme rare)",
+          "hint": "Ne jette surtout pas l'arme la plus faible du jeu.",
+          "instruction": "Conserve la garde d'épée droite / épée brisée dans ton coffre : il en faut une améliorée en +10 pour une arme de boss obligatoire au platine.",
+          "full_explanation": "Elle sert à forger la version vraie de l'espadon liée à la 3e copie de l'âme du gardien de la forêt.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z1_npc_1",
+          "section": "npc",
+          "safe_title": "Parler au personnage blessé sans l'attaquer",
+          "real_title": "Oscar d'Astora",
+          "hint": "Épuise ses dialogues.",
+          "instruction": "Accepte son aide et épuise ses lignes de dialogue pour recevoir la fiole et la clé.",
+          "full_explanation": "Ne tue jamais un personnage pacifique par erreur dans ce jeu.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_estus",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z1_tip_1",
+          "section": "tip",
+          "safe_title": "Astuce combat : attaque plongeante",
+          "real_title": "Attaque plongeante contre le boss de la zone 1",
+          "hint": "Utilise le rebord en hauteur lors du second passage dans la grande salle.",
+          "instruction": "Quand tu reviens en hauteur au-dessus du boss, laisse-toi tomber en appuyant sur l'attaque légère (R1) pour retirer une grosse portion de vie.",
+          "full_explanation": "Avec le cadeau Bombes incendiaires noires, tu peux même le battre dès la première rencontre pour une arme bonus (non requise pour le platine).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Gifts", "url": "https://darksouls.wikidot.com/gifts", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z1_build_1",
+          "section": "build",
+          "safe_title": "Conseil build : prends le rythme de l'esquive",
+          "real_title": "Équipement léger / moyen dès le départ",
+          "hint": "Vise une charge d'équipement fluide.",
+          "instruction": "Garde ton équipement sous les 50 % de charge max (idéalement 25 % pour roulade rapide) et ne gaspille aucun point en Résistance.",
+          "full_explanation": "La statistique Résistance n'apporte presque aucun avantage durable comparée à la Vitalité et l'Endurance.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_02",
+      "order": 2,
+      "safe_label": "Zone 2 (Point central)",
+      "real_name": "Sanctuaire de Lige-Feu",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z2_alert_1",
+          "section": "alert",
+          "safe_title": "N'attaque aucun personnage ici !",
+          "real_title": "Zone hub avec vendeurs et chefs de serment",
+          "hint": "Plusieurs alliés importants passent par ce lieu.",
+          "instruction": "Rends-toi vers le haut (escaliers longeant la falaise) pour la suite normale. Évite le cimetière et l'ascenseur du bas au tout début.",
+          "full_explanation": "Les ennemis du cimetière et du bas sont beaucoup plus forts que ton niveau de départ.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z2_todo_1",
+          "section": "todo",
+          "safe_title": "Rejoindre le tout premier serment (Bronze)",
+          "real_title": "Serment : Voie immaculée (Way of White)",
+          "hint": "Un personnage religieux attend près d'un pilier.",
+          "instruction": "Parle au personnage clerc près des ruines et accepte de rejoindre son serment pour obtenir le trophée immédiatement.",
+          "full_explanation": "Le serment est ensuite modifiable librement aux feux de camp dans la version Remastered.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_cov_white",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z2_pickup_1",
+          "section": "pickup",
+          "safe_title": "Fouiller les coffres cachés et le cimetière (en courant)",
+          "real_title": "Humanités, Jumelles et objets des ruines",
+          "hint": "Des objets utiles traînent autour du puits et dans le petit passage derrière le clerc.",
+          "instruction": "Prends les humanités près du puits et les objets gratuits dans les coffres cachés sous l'allée en hauteur.",
+          "full_explanation": "Tu peux aussi récupérer la Clé pour revenir à la zone 1 depuis les toits une fois le raccourci vers la zone 4 ouvert.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z2_npc_1",
+          "section": "npc",
+          "safe_title": "Parler au guerrier assis près du feu et au clerc",
+          "real_title": "Guerrier déprimé & Petrus de Thorolund",
+          "hint": "Le guerrier te donne l'objectif général (les deux cloches).",
+          "instruction": "Épuise le dialogue du guerrier assis pour bien comprendre la direction des deux cloches. Achète les miracles de base au clerc si tu joues Foi.",
+          "full_explanation": "Ne tue pas le clerc ni ses compagnons lorsqu'ils apparaîtront.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_miracles",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z2_tip_1",
+          "section": "tip",
+          "safe_title": "Règle d'or platine : ne consomme jamais une âme de boss",
+          "real_title": "Conserver toutes les âmes de boss pour le trophée d'armes rares",
+          "hint": "Range-les au coffre sans fond dès que tu l'achètes.",
+          "instruction": "Consommer une âme de boss te force à faire une partie supplémentaire complète ! Stocke-les dès que possible.",
+          "full_explanation": "L'application suit l'utilisation exacte de chaque âme de boss dans l'onglet Prévisions.",
+          "missable": true,
+          "persists_ng_plus": true,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z2_build_1",
+          "section": "build",
+          "safe_title": "Premières priorités de niveaux",
+          "real_title": "Vitalité et Endurance avant tout",
+          "hint": "Dépense tes premières âmes en survie.",
+          "instruction": "Monte d'abord Vitalité et Endurance vers 15–20 (ou Volonté/Intelligence si tu joues magie) pour survivre facilement dans la zone 3.",
+          "full_explanation": "Les dégâts de début de partie viennent surtout de l'amélioration d'arme.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_03",
+      "order": 3,
+      "safe_label": "Zone 3",
+      "real_name": "Village des morts-vivants",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z3_alert_1",
+          "section": "alert",
+          "safe_title": "Un chevalier puissant est caché en bas d'un escalier (drop rare)",
+          "real_title": "Chevalier noir à l'épée (drops pour armes rares)",
+          "hint": "Ce genre d'ennemi ne réapparaît pas avant la toute fin du jeu.",
+          "instruction": "Affronte-le seulement quand tu te sens prêt (ou reviens plus tard). Ses armes et son bouclier sont aussi farmables dans la toute dernière zone du jeu.",
+          "full_explanation": "Ne stresse pas s'il ne lâche rien ici : les ennemis de fin de jeu réapparaissent à l'infini.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z3_pickup_1",
+          "section": "pickup",
+          "safe_title": "Acheter le Coffre sans fond et la Clé de la résidence",
+          "real_title": "Marchand mort-vivant (Residence Key + Bottomless Box)",
+          "hint": "Un marchand se cache derrière des caisses destructibles.",
+          "instruction": "Brise les caisses près des deux ennemis à lance, descends voir le marchand et achète la clé de la résidence (pour libérer un PNJ magie en zone 5) + le coffre.",
+          "full_explanation": "Achète aussi un arc/flèches si tu n'en as pas encore : très utile pour la queue sur le pont.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_sorceries",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z3_pickup_2",
+          "section": "pickup",
+          "safe_title": "Arme rare de queue sur le pont",
+          "real_title": "Épée draconique (Drake Sword — queue du dragon sur le pont)",
+          "hint": "Tire depuis le dessous du pont.",
+          "instruction": "Passe sous le pont et tire des flèches dans la queue qui pend jusqu'à la couper pour obtenir une arme rare requise au platine (très forte au tout début !).",
+          "full_explanation": "Attention : elle ne progresse pas bien avec tes stats en milieu de jeu, remplace-la dès que tu as une arme +5/+10.",
+          "missable": true,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z3_npc_1",
+          "section": "npc",
+          "safe_title": "Parler au chevalier tourné vers le soleil",
+          "real_title": "Solaire d'Astora",
+          "hint": "Attend à l'opposé du pont gardé.",
+          "instruction": "Épuise son dialogue pour recevoir l'objet d'invocation en coopération. Ne l'attaque surtout pas.",
+          "full_explanation": "Il peut aussi t'aider contre plusieurs boss difficiles si tu es humain.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z3_todo_1",
+          "section": "todo",
+          "safe_title": "Débloquer le raccourci vers l'échelle du feu",
+          "real_title": "Échelle sous le pont du dragon",
+          "hint": "Pense à faire tomber l'échelle depuis le pont.",
+          "instruction": "Sous le pont du dragon, frappe l'échelle pour créer un accès rapide au premier feu.",
+          "full_explanation": "Énorme gain de temps en cas de mort.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z3_tip_1",
+          "section": "tip",
+          "safe_title": "Garde les boucliers à 100 % de réduction physique",
+          "real_title": "Bouclier chauffé / Bouclier du chevalier",
+          "hint": "Pratique pour encaisser sans perdre de PV.",
+          "instruction": "Regarde bien la ligne « réduction physique » dans les stats : 100 signifie zéro dégât quand tu bloques.",
+          "full_explanation": "Relâche le bouton de garde entre deux attaques pour recharger ton endurance plus vite.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z3_build_1",
+          "section": "build",
+          "safe_title": "Prépare déjà un petit investissement en Foi ou en coopération",
+          "real_title": "Autel solaire (Serment Guerrier solaire)",
+          "hint": "Près du feu juste après le pont gardé.",
+          "instruction": "L'autel du serment solaire demande 25 en Foi, réduits de 5 à chaque fois que tu aides quelqu'un à vaincre un boss en ligne (avec PS Plus).",
+          "full_explanation": "Note ce seuil dans ton suivi de build si tu joues sans PS Plus.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_cov_sunlight",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_04",
+      "order": 4,
+      "safe_label": "Zone 4",
+      "real_name": "Paroisse des morts-vivants",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z4_alert_1",
+          "section": "alert",
+          "safe_title": "Coupe la queue pendant le combat sur le toit si tu la veux (note divergence)",
+          "real_title": "Gargouilles — queue (non requise selon Wikidot)",
+          "hint": "Des guides anciens la citent parfois pour les armes rares.",
+          "instruction": "D'après Wikidot, la hache de queue des Gargouilles n'est PAS obligatoire pour le trophée des armes rares, mais l'arme est sympa en début de jeu.",
+          "full_explanation": "Ne relance pas le jeu exprès si tu la rates.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_bell_1",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z4_todo_1",
+          "section": "todo",
+          "safe_title": "Débloquer l'ascenseur vers le hub et sonner la 1re cloche",
+          "real_title": "Ascenseur de l'église + Cloche d'éveil n°1",
+          "hint": "Actionne aussi la grille du bâtiment principal.",
+          "instruction": "Ouvre le raccourci par ascenseur menant directement à la zone 2, libère le prisonnier doré à l'étage avec la clé mystère, puis sonne la première cloche après le boss.",
+          "full_explanation": "Un PNJ clerc apparaît alors juste sous la cloche : il peut absoudre tes péchés si tu frappes un allié ou trahis un serment.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_bell_1",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z4_npc_1",
+          "section": "npc",
+          "safe_title": "Parler au forgeron et au chevalier en armure arrondie",
+          "real_title": "Forgeron Andre & Siegmeyer de Catarina",
+          "hint": "Le forgeron est juste en dessous du feu latéral.",
+          "instruction": "Descends au feu près du forgeron pour améliorer ton arme principale jusqu'à +5. Parle aussi au chevalier assis devant la grande porte fermée (zone 9).",
+          "full_explanation": "Garde bien ce forgeron en vie : il gère les voies standard, brute, divine et occulte.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_upg_std",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z4_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer la clé du sous-sol et la clé mystère",
+          "real_title": "Clé du sous-sol (pour zone 5) & Clé mystère (prisonnier étage)",
+          "hint": "Sur un cadavre près de la grande grille et derrière la grille cassable.",
+          "instruction": "Ramasse la clé ouvrant la zone 5 devant la grille de l'église, et la clé mystère pour libérer le PNJ doré (attention à sa quête plus tard !).",
+          "full_explanation": "Le PNJ sorcier dans le bâtiment a aussi une petite chance de lâcher une arme rare (aussi farmable plus tard en zone 12).",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z4_tip_1",
+          "section": "tip",
+          "safe_title": "Profite du feu près du forgeron comme base principale",
+          "real_title": "Feu de la paroisse",
+          "hint": "Relie 4 zones majeures.",
+          "instruction": "Embrase ce feu si possible : tu passeras très souvent ici pour forger et accéder aux zones suivantes.",
+          "full_explanation": "Les feux embrasés restent améliorés en NG+.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z4_build_1",
+          "section": "build",
+          "safe_title": "Monte ton arme principale en +5 dès maintenant !",
+          "real_title": "Achat d'éclats de titanite chez Andre",
+          "hint": "La priorité absolue pour tes âmes ici.",
+          "instruction": "Améliorer une arme en +5 apporte plus de dégâts que 10 niveaux de statistiques.",
+          "full_explanation": "Économise les gros matériaux tant que tu n'as pas choisi ton arme définitive.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Upgrades", "url": "https://darksouls.wikidot.com/upgrade", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_05",
+      "order": 5,
+      "safe_label": "Zone 5",
+      "real_name": "Bas du Village des morts-vivants",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z5_alert_1",
+          "section": "alert",
+          "safe_title": "Libère impérativement le vendeur de sorcellerie enfermé !",
+          "real_title": "Griggs de Vinheim (sorcelleries obligatoires)",
+          "hint": "Avec la clé achetée au marchand de la zone 3.",
+          "instruction": "Ouvre la porte fermée avant la fin de la rue et parle au PNJ : il retourne au hub et vend des sorcelleries nécessaires au platine.",
+          "full_explanation": "Tu devras tout lui acheter plus tard lorsqu'il récupérera les sorts restants de son maître.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_sorceries",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z5_todo_1",
+          "section": "todo",
+          "safe_title": "Ouvrir le raccourci vers le hub avant d'entrer dans le brouillard",
+          "real_title": "Porte-raccourci vers Sanctuaire de Lige-Feu",
+          "hint": "Pars à droite juste avant la porte du boss.",
+          "instruction": "Descends les escaliers à droite du brouillard pour ouvrir le raccourci vers la zone 2 (immense gain de temps !).",
+          "full_explanation": "Puis récupère la clé de la zone 6 sur le boss de cette rue.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z5_tip_1",
+          "section": "tip",
+          "safe_title": "Gère les petits ennemis en premier dans l'arène étroite",
+          "real_title": "Chiens du combat de Capra Demon",
+          "hint": "Monte les escaliers à gauche dès l'entrée.",
+          "instruction": "Fonce vers l'escalier à gauche pour séparer les ennemis rapides du boss avant de descendre.",
+          "full_explanation": "Une bonne stabilité (poise) aide énormément à ne pas être interrompu.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z5_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer la clé de la zone 6",
+          "real_title": "Clé des Profondeurs",
+          "hint": "Obtenue automatiquement sur le boss.",
+          "instruction": "Elle ouvre la porte juste à côté du raccourci menant vers le hub.",
+          "full_explanation": "Permet de récupérer la très importante Grande braise au début de la zone 6.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z5_npc_1",
+          "section": "npc",
+          "safe_title": "Marchande cachée dans le tunnel du raccourci",
+          "real_title": "Marchande mort-vivante",
+          "hint": "Vend des remèdes poison et des pierres anti-malédiction.",
+          "instruction": "Achète au moins 1 ou 2 pierres de purge avant d'entrer dans la zone 6 — elle te sauvera la vie !",
+          "full_explanation": "Les ennemis à gros yeux de la zone 6 peuvent infliger une malédiction qui divise ta vie max par deux.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z5_build_1",
+          "section": "build",
+          "safe_title": "Vérifie ton bouclier et ton arme +5",
+          "real_title": "Préparation aux zones empoisonnées",
+          "hint": "Prends aussi de l'endurance.",
+          "instruction": "Avoir 20 en Endurance et une arme +5 rend les deux zones suivantes bien plus rapides.",
+          "full_explanation": "Pense à stocker un bouclier léger contre le poison si tu en trouves un.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Upgrades", "url": "https://darksouls.wikidot.com/upgrade", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_06",
+      "order": 6,
+      "safe_label": "Zone 6",
+      "real_name": "Les Profondeurs",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z6_alert_1",
+          "section": "alert",
+          "safe_title": "Attention aux ennemis à malédiction et aux tonneaux !",
+          "real_title": "Basilics + Tonneau de Laurentius",
+          "hint": "Ne fais PAS d'attaque lourde sur les tonneaux dans la salle du second cuisinier !",
+          "instruction": "Fais des ROULADES pour casser les tonneaux et libérer le vendeur de pyromancie sans l'attaquer. Si tu le blesses, va voir le clerc du clocher pour l'absoudre.",
+          "full_explanation": "Il est indispensable pour le trophée des pyromancies et pour obtenir/améliorer ta flamme de pyromancie.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_pyromancies",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z6_pickup_1",
+          "section": "pickup",
+          "safe_title": "Prendre la Grande braise dès le début !",
+          "real_title": "Grande braise (armes +6 à +10 et voie Brute)",
+          "hint": "Coffre à côté de la table du premier ennemi massif.",
+          "instruction": "Récupère la braise indispensable et rapporte-la au forgeron de la zone 4 pour pouvoir passer tes armes de +5 à +10.",
+          "full_explanation": "Sans elle, impossible de forger les armes de boss plus tard !",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_upg_std",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z6_pickup_2",
+          "section": "pickup",
+          "safe_title": "Couper la queue du boss pour une arme rare !",
+          "real_title": "Grande hache du roi dragon (queue du Dragon béant)",
+          "hint": "Attend sa charge au sol et contourne par l'arrière.",
+          "instruction": "Vise absolument l'extrémité de la queue avant de tuer le boss pour obtenir cette arme rare obligatoire au platine.",
+          "full_explanation": "Tu peux aussi repérer le PNJ marchand assis juste avant la grande porte de la zone 7.",
+          "missable": true,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z6_npc_1",
+          "section": "npc",
+          "safe_title": "Sauver le pyromancien et parler au marchand près de la grande porte",
+          "real_title": "Laurentius & Domhnall de Zena",
+          "hint": "Ne dis JAMAIS « Oui » au pyromancien plus tard quand il te demandera d'où vient ton sort spécial du marais !",
+          "instruction": "Parle au marchand pour qu'il se déplace ensuite sous le pont du hub (il vend des armures de boss).",
+          "full_explanation": "Si tu dis « Oui » à Laurentius au hub, il partira mourir dans le marais.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_pyromancies",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z6_tip_1",
+          "section": "tip",
+          "safe_title": "Très bon spot pour farmer des humanités",
+          "real_title": "Rats près du feu des Profondeurs",
+          "hint": "Juste à côté du feu fermé par la clé.",
+          "instruction": "Pratique pour embraser tes feux ou monter des serments demandant des humanités.",
+          "full_explanation": "Monte ta découverte d'objets plus tard (anneau dédié) si tu veux farmer plus vite.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z6_build_1",
+          "section": "build",
+          "safe_title": "Passe ton arme principale en +6 à +10 avant le marais",
+          "real_title": "Amélioration avec grands éclats",
+          "hint": "Tu pourras aussi farmer des grands éclats en bas de la zone 7.",
+          "instruction": "Fais un aller-retour rapide au forgeron de la zone 4 pour donner la Grande braise.",
+          "full_explanation": "Si tu as une pyromancie, améliore ta flamme au moins un peu au hub avant d'entrer en zone 7.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Upgrades", "url": "https://darksouls.wikidot.com/upgrade", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_07",
+      "order": 7,
+      "safe_label": "Zone 7",
+      "real_name": "Hameau du Crépuscule (Blighttown)",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z7_alert_1",
+          "section": "alert",
+          "safe_title": "Ne tue PAS le personnage couvert de sacs derrière le mur illusoire !",
+          "real_title": "Eingyi (serment & pyromancies)",
+          "hint": "Frappe le mur sous la 2e cloche, puis réponds « Oui » au PNJ accroupi.",
+          "instruction": "Réponds « Oui » pour qu'il te laisse passer vers le chef du serment. Il vend des pyromancies obligatoires (une demande d'être infecté par un œuf ou de parler avec lui).",
+          "full_explanation": "Rejoins le serment juste derrière lui immédiatement pour le trophée.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_cov_chaos",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" },
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z7_todo_1",
+          "section": "todo",
+          "safe_title": "Sonner la 2e cloche et rejoindre le serment caché",
+          "real_title": "Cloche d'éveil n°2 + Serment Serviteur du Chaos",
+          "hint": "Garde précieusement l'âme du boss !",
+          "instruction": "Bats le boss du marais (il faut 2 copies de son âme pour le platine), sonne la cloche, puis frappe le mur illusoire au niveau inférieur.",
+          "full_explanation": "Monte le serment au rang +2 (30 humanités) quand tu pourras pour obtenir une pyromancie exclusive.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "t_bell_2",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z7_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer les 2 sorts cachés dans le marais / l'échafaudage",
+          "real_title": "Remède (sorcellerie), Puissance intérieure & Brume toxique (pyromancies)",
+          "hint": "Un sort est sur un coffre dans l'eau, un autre accroché à une bête sur une poutre.",
+          "instruction": "Fouille le côté gauche du marais et les passerelles hautes pour ne pas oublier les sorts obligatoires.",
+          "full_explanation": "Vérifie aussi l'emplacement secret derrière un double mur illusoire dans l'arbre géant — mais attends la téléportation avant d'y descendre !",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_pyromancies",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z7_npc_1",
+          "section": "npc",
+          "safe_title": "Faire apparaître la formatrice cachée dans le marais (très ratable !)",
+          "real_title": "Quelana d'Izalith (pyromancies)",
+          "hint": "Elle apparaît sur un pilier du marais une fois ta flamme de pyromancie améliorée à +10.",
+          "instruction": "Reviens acheter TOUTES ses pyromancies avant de vaincre le grand boss des ruines volcaniques (zone 14).",
+          "full_explanation": "C'est l'un des oublis les plus fréquents du platine !",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_pyromancies",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" },
+            { "label": "Fextralife — Trophy Guide", "url": "https://darksouls.wiki.fextralife.com/Trophy+and+Achievement+Guide", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z7_tip_1",
+          "section": "tip",
+          "safe_title": "Meilleur spot de début de jeu pour les grands éclats",
+          "real_title": "Sangsues du marais",
+          "hint": "Tourne à gauche en sortant du feu du bas.",
+          "instruction": "Élimine les sangsues du marais pour récupérer rapidement de grands éclats de titanite (et des éclats verts).",
+          "full_explanation": "Remonte ensuite vers le hub via la grande roue en bois à droite du feu.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z7_build_1",
+          "section": "build",
+          "safe_title": "Protège-toi contre le feu et le poison",
+          "real_title": "Armures légères / bouclier résistant poison",
+          "hint": "Réduit énormément les dégâts subis sur le boss.",
+          "instruction": "Un bouclier avec bonne résistance feu rend le boss de la 2e cloche très abordable.",
+          "full_explanation": "Conserve des mousses violettes fleuries pour le toxique.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_08",
+      "order": 8,
+      "safe_label": "Zone 8 (Retour optionnel utile)",
+      "real_name": "Retour à l'Asile des morts-vivants",
+      "optional": true,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z8_alert_1",
+          "section": "alert",
+          "safe_title": "Évite le centre de la première salle au début si tu es bas niveau",
+          "real_title": "Sol fragile menant au Démon errant",
+          "hint": "Le sol s'effondre sous tes pieds.",
+          "instruction": "Prépare-toi à un boss difficile qui résiste beaucoup au physique mais craint le saignement. Il donne une plaque de titanite garantie !",
+          "full_explanation": "Reviens après la zone 9 ou 10 si le combat est trop dur maintenant.",
+          "missable": false,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z8_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer la poupée (accès zone secrète) et le bouclier rare !",
+          "real_title": "Poupée étrange + Bouclier d'écu (Oscar)",
+          "hint": "Fouille ta cellule de départ et affronte l'ancien allié devenu hostile.",
+          "instruction": "La poupée étrange ouvre le monde caché dans la zone 10 (indispensable pour 1 trophée de boss, des sorts et des armes rares). Le bouclier d'écu est requis pour les armes rares.",
+          "full_explanation": "Échange aussi des objets au petit nid près du bord si tu veux des matériaux.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_boss_priscilla",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_09",
+      "order": 9,
+      "safe_label": "Zone 9",
+      "real_name": "Forteresse de Sen",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z9_alert_1",
+          "section": "alert",
+          "safe_title": "Libère le grand sorcier dans la cage avant de partir !",
+          "real_title": "Big Hat Logan (sorcelleries)",
+          "hint": "Oriente la boule roulante vers le mur fêlé ou ouvre la cage avec la clé de cage.",
+          "instruction": "Libère le prisonnier enfermé dans la pièce aux boulets pour qu'il rejoigne le hub (il vend les sorcelleries avancées dès que tu as 15 en Intelligence).",
+          "full_explanation": "Profite du raccourci par ascenseur-cage près du toit pour remonter facilement.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_sorceries",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z9_todo_1",
+          "section": "todo",
+          "safe_title": "Trouver le feu caché sur le toit + récupérer l'anneau de butin",
+          "real_title": "Feu du toit + Anneau du serpent doré",
+          "hint": "Laisse-toi tomber sur le rebord cassé du toit et explore la route des boulets.",
+          "instruction": "L'anneau augmentant la découverte d'objets accélère énormément le farm d'armes rares et d'objets de serment !",
+          "full_explanation": "Conserve aussi l'âme du boss du toit (×2 exemplaires requis).",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z9_pickup_1",
+          "section": "pickup",
+          "safe_title": "Ramasser le sort caché dans la pièce aux escaliers",
+          "real_title": "Hush (sorcellerie)",
+          "hint": "Sur un cadavre en tombant près d'un serpent sorcier.",
+          "instruction": "Récupère la sorcellerie cachée avant d'affronter le boss du toit.",
+          "full_explanation": "Vérifie aussi l'achat des flèches/matériaux auprès du marchand caché après le pont sauté.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_sorceries",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z9_npc_1",
+          "section": "npc",
+          "safe_title": "Parler au chevalier rond en bas de la rampe à boulets",
+          "real_title": "Siegmeyer de Catarina",
+          "hint": "Avant de dévier la boule.",
+          "instruction": "Descends lui parler pour faire avancer sa quête (qui rapporte un miracle obligatoire plus tard !).",
+          "full_explanation": "Indispensable pour ne pas bloquer sa rencontre en zone 10.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_miracles",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_10",
+      "order": 10,
+      "safe_label": "Zone 10 (Zone clé platine)",
+      "real_name": "Anor Londo",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" },
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z10_alert_1",
+          "section": "alert",
+          "safe_title": "Alterne l'ordre du duo de boss entre NG et NG+ !",
+          "real_title": "Ornstein & Smough (âmes mutuellement exclusives)",
+          "hint": "Note précieusement qui tu as achevé en dernier !",
+          "instruction": "Le dernier debout lâche son âme unique : tue l'autre en dernier en NG+ pour obtenir les deux armes rares.",
+          "full_explanation": "Garde aussi le Calice royal SANS le placer tout de suite si tu vises le serment secret de la zone 13.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "t_lordvessel",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z10_todo_1",
+          "section": "todo",
+          "safe_title": "Rejoindre les 2 serments de la zone et visiter le forgeron géant",
+          "real_title": "Garde de la Princesse + Lame de la Lune noire + Forgeron géant",
+          "hint": "L'un est juste après le duo, l'autre en bas de la tour rotative avec un anneau caché.",
+          "instruction": "Rejoins le premier serment sans attaquer. Plus tard, reviens avec l'anneau trouvé dans les souterrains pour rejoindre le second serment et monter rang +1 AVANT d'affronter son chef.",
+          "full_explanation": "C'est aussi ici que se forgent TOUTES les armes de boss (à atteindre jusqu'en NG++).",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_cov_princess",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z10_pickup_1",
+          "section": "pickup",
+          "safe_title": "Piller les coffres derrière le mur illusoire, l'arc géant et les chevaliers",
+          "real_title": "Armes de Havel (coffres), Arc tueur de dragons, Bouclier fer noir, drops chevaliers d'argent",
+          "hint": "Plusieurs armes rares du trophée se trouvent dans ce bâtiment.",
+          "instruction": "Frappe la cheminée cachée pour deux armes rares + un set d'armure lourd très utile. Récupère aussi la sorcellerie cachée sur le lustre en bas et les armes/bouclier des chevaliers.",
+          "full_explanation": "N'oublie pas l'accès au monde caché via la grande toile au fond de la chapelle (avec la poupée de la zone 8).",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z10_npc_1",
+          "section": "npc",
+          "safe_title": "Aider le chevalier rond bloqué dans la salle des chevaliers",
+          "real_title": "Siegmeyer de Catarina (suite quête miracle)",
+          "hint": "Avant de quitter la zone.",
+          "instruction": "Élimine les ennemis de la pièce voisine puis reparle-lui pour qu'il retourne au hub et te donne son miracle obligatoire.",
+          "full_explanation": "Si tu as déjà acheté ce dont tu avais besoin au forgeron géant, vérifie aussi qu'il est toujours vivant.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_miracles",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_11",
+      "order": 11,
+      "safe_label": "Zone 11 (Monde caché optionnel)",
+      "real_name": "Monde peint d'Ariamis",
+      "optional": true,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z11_alert_1",
+          "section": "alert",
+          "safe_title": "Tu ne peux pas te téléporter hors de ce monde avant la fin !",
+          "real_title": "Boss optionnel Priscilla — coupe sa queue avant de tuer",
+          "hint": "Ne saute pas du rebord sans avoir obtenu le trophée du boss et l'arme de queue.",
+          "instruction": "Coupe absolument la queue pendant le combat (alors qu'elle est visible ou en suivant ses pas dans la neige) et bats le boss pour son trophée + son âme.",
+          "full_explanation": "Tu trouveras aussi plusieurs sorts et armes rares ici (Vow of Silence, Acid Surge, Fire Surge, Rapière de Velka, Bouclier sanglant) + les ennemis corbeaux pour farmer un objet de serment !",
+          "missable": true,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_boss_priscilla",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+            { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z11_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer la braise noire, 3 sorts et 2 armes rares",
+          "real_title": "Braise noire + 2 pyromancies + 1 miracle + Rapière + Bouclier",
+          "hint": "Explore l'annexe et la partie inférieure du pont.",
+          "instruction": "Utilise la clé de l'annexe pour la braise noire (trophée arme occulte), la rapière rare et le miracle caché. Fouille le puits et le pont supérieur pour les pyromancies et le bouclier rare.",
+          "full_explanation": "Très pratique : c'est aussi le meilleur spot hors ligne pour farmer les Souvenirs de représailles (ennemis ailés) pour le serment Lame de la Lune noire.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_upg_occult",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" },
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_12",
+      "order": 12,
+      "safe_label": "Zone 12 (Forêt profonde)",
+      "real_name": "Jardin & Bassin de Noiresouche",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z12_todo_1",
+          "section": "todo",
+          "safe_title": "Rejoindre le serment gardien + récupérer l'âme obligatoire ×3 !",
+          "real_title": "Serment Chasseur sylvestre + Sif le Grand Loup Gris + Papillon lunaire",
+          "hint": "Réponds Oui au gardien de la ruine ; garde les âmes des deux boss !",
+          "instruction": "Ouvre la porte scellée (20 000 âmes chez le forgeron ou passage par l'échelle du bassin), rejoins le serment, puis bats les deux boss. Il faudra battre le gardien en NG, NG+ et NG++ !",
+          "full_explanation": "Pense aussi à libérer le personnage enfermé dans le golem doré du bassin pour acheter ses 5 sorcelleries obligatoires.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2, 3],
+          "related_trophy_id": "t_abyss",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z12_pickup_1",
+          "section": "pickup",
+          "safe_title": "Armes rares des géants de pierre + braise divine + sorts cachés",
+          "real_title": "Espadon & Bouclier de pierre + Braise divine + sorcelleries de Dusk",
+          "hint": "Deux ennemis lents de la forêt lâchent leurs équipements.",
+          "instruction": "Récupère la braise divine après le boss de la tour, les drops des géants de pierre (ou achat chez le marchand du serment) et la braise enchantée dans un coffre gardé.",
+          "full_explanation": "Pour obtenir les sorts de la captive du golem doré, recharge la zone puis touche sa marque d'invocation au bord de l'eau.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_sorceries",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_13",
+      "order": 13,
+      "safe_label": "Zone 13 (Ruines inondées)",
+      "real_name": "Ruines de la Nouvelle Londo",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z13_alert_1",
+          "section": "alert",
+          "safe_title": "NE PLACE PAS le Calice royal avant de battre le boss ici !",
+          "real_title": "Serment Spectre sombre (Darkwraith — très ratable)",
+          "hint": "C'est le point de non-retour le plus piège du platine.",
+          "instruction": "Vide l'eau, équipe l'anneau de la forêt, bats le boss des Abysses, puis parle au PNJ sombre qui apparaît pour rejoindre le serment et récupérer son arme rare.",
+          "full_explanation": "Profite du gardien sur le toit pour lui acheter le sort Résister à la malédiction (obligatoire pour le trophée sorcelleries) !",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_cov_darkwraith",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z13_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer la Très grande braise et le sort du gardien",
+          "real_title": "Très grande braise (+11 à +15) + Résister à la malédiction",
+          "hint": "Coffre dans la zone asséchée + marchand sur le toit.",
+          "instruction": "Remets la Très grande braise au forgeron principal (zone 4) pour débloquer le trophée Arme standard +15.",
+          "full_explanation": "Rappel vérifié sur Wikidot & Fextralife : la lame fantôme (Ghost Blade) n'est PAS nécessaire pour le trophée des armes rares !",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_upg_std",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+            { "label": "Fextralife — Knight's Honor", "url": "https://darksouls.wiki.fextralife.com/Knight%27s+Honor+Achievement+Guide", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_14",
+      "order": 14,
+      "safe_label": "Zone 14 (Archives & Cristal)",
+      "real_name": "Archives du Duc & Grotte de Cristal",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z14_alert_1",
+          "section": "alert",
+          "safe_title": "Libère le sorcier en prison et coupe la queue du boss !",
+          "real_title": "Quête de Big Hat Logan + queue de Seath (Moonlight Greatsword)",
+          "hint": "Détruis d'abord le cristal au fond de l'arène, puis vise le bout de la queue arrière.",
+          "instruction": "Achète TOUS les sorts du sorcier une fois libéré, recharge et retrouve-le dans l'ancienne salle de première rencontre pour son dernier sort obligatoire. Récupère aussi les 2 miracles lâchés dans la prison !",
+          "full_explanation": "La caverne comporte des chemins invisibles : observe les flocons qui tombent et les messages au sol.",
+          "missable": true,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_boss_seath",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        },
+        {
+          "id": "z14_pickup_1",
+          "section": "pickup",
+          "safe_title": "Récupérer la braise de cristal, le trident rare et la plaque bleue",
+          "real_title": "Braise de cristal + Channeler's Trident (drop) + Plaque bleue (grotte)",
+          "hint": "Des sorciers à trois yeux réapparaissent ici : parfait pour farmer leur trident.",
+          "instruction": "Équipe l'anneau de découverte d'objets pour farmer le trident rare plus vite. Utilise les chemins invisibles de la grotte pour atteindre la plaque bleue.",
+          "full_explanation": "Les 2 miracles de soin de groupe tombent à 100 % sur deux créatures bleues spécifiques au fond de la prison.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_knights_honor",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_15",
+      "order": 15,
+      "safe_label": "Zone 15 (Ruines volcaniques)",
+      "real_name": "Ruines démoniaques & Izalith perdue",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z15_alert_1",
+          "section": "alert",
+          "safe_title": "Achète toutes les pyromancies du marais AVANT le boss final d'ici !",
+          "real_title": "Disparition de Quelana après le Bed of Chaos",
+          "hint": "Vérifie aussi l'entrée du raccourci du serment du Chaos (rang +2).",
+          "instruction": "Ne tue pas le grand boss d'ici avant d'avoir tout acheté à la formatrice cachée du marais. Récupère aussi la braise du Chaos dans la lave et la dernière pyromancie du jeu de base.",
+          "full_explanation": "Équipe l'anneau résistant à la lave obtenu sur le boss précédent pour traverser sans dégât excessif.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_boss_bed",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Pyromancies", "url": "https://darksouls.wikidot.com/pyromancies", "status": "verifie" },
+            { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_16",
+      "order": 16,
+      "safe_label": "Zone 16 (Souterrains funéraires)",
+      "real_name": "Catacombes & Tombeau des Géants",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z16_alert_1",
+          "section": "alert",
+          "safe_title": "Rejoins le serment du cercueil AVANT de vaincre le seigneur !",
+          "real_title": "Serment Serviteur des tombes + 2 miracles + épée rare + envahisseur",
+          "hint": "Entre humain dans la seconde partie pour déclencher un envahisseur unique !",
+          "instruction": "1) Rejoins le serment du cercueil et offre 10 yeux pour obtenir ses 2 miracles + son épée rare. 2) Sauve la prêtresse dans le gouffre puis va immédiatement lui acheter tous ses miracles dans l'église de la zone 4 ! 3) Passe en humain pour affronter l'envahisseur lâchant 2 armes rares garanties.",
+          "full_explanation": "Un parasite lumineux trouvé au raccourci volcanique (ou la lanterne du gouffre) éclaire toute la zone sombre. Pense aussi au bouclier rare caché et à l'anneau ouvrant le serment caché de la zone 10.",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1],
+          "related_trophy_id": "t_cov_gravelord",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_17",
+      "order": 17,
+      "safe_label": "Zone 17 (Zone secrète optionnelle)",
+      "real_name": "La Grande Carcasse & Lac Cendré",
+      "optional": true,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z17_todo_1",
+          "section": "todo",
+          "safe_title": "Descendre avec la téléportation débloquée : serment + miracle + arme de queue !",
+          "real_title": "Serment Voie du dragon + Grande barrière magique + Espadon draconique",
+          "hint": "Double mur illusoire en bas à gauche du marais (zone 7).",
+          "instruction": "Descends prudemment jusqu'à la plage, récupère le miracle caché dans le tronc creux, puis tout au bout rejoins le serment et coupe la queue du dragon immobile (sans le tuer) pour l'arme rare.",
+          "full_explanation": "Puis téléporte-toi directement hors de la zone.",
+          "missable": false,
+          "persists_ng_plus": true,
+          "cycles": [1],
+          "related_trophy_id": "t_cov_dragon",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" },
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" },
+            { "label": "Wikidot — Miracles", "url": "https://darksouls.wikidot.com/miracles", "status": "verifie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone_18",
+      "order": 18,
+      "safe_label": "Zone 18 (Zone finale — point de non-retour !)",
+      "real_name": "Fourneau de la Première Flamme",
+      "optional": false,
+      "is_dlc": false,
+      "required_for_platinum": true,
+      "sources": [
+        { "label": "Fextralife — Game Progress Route", "url": "https://darksouls.wiki.fextralife.com/Game+Progress+Route", "status": "verifie" }
+      ],
+      "items": [
+        {
+          "id": "z18_alert_1",
+          "section": "alert",
+          "safe_title": "POINT DE NON-RETOUR : battre le boss déclenche automatiquement le NG+ !",
+          "real_title": "Kiln of the First Flame — fin forcée en NG+",
+          "hint": "Consulte la Checklist pré-NG+ dans l'onglet Prévisions avant d'entrer !",
+          "instruction": "Termine toutes tes forges, embrasements, achats et collections possibles, fais une copie de sauvegarde PS4/PS5, puis affronte le boss final. Farme les chevaliers qui réapparaissent ici si tu manques leurs armes rares.",
+          "full_explanation": "Garde son âme en NG et NG+ : il en faut 2 exemplaires (1 miracle en NG+ + 1 arme rare).",
+          "missable": true,
+          "persists_ng_plus": false,
+          "cycles": [1, 2],
+          "related_trophy_id": "t_end_1",
+          "verified": true,
+          "sources": [
+            { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" },
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        }
+      ]
+    }
+  ]
+}

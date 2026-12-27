@@ -1,0 +1,50 @@
+{
+  "id": "ds1",
+  "title": "Dark Souls Remastered",
+  "edition": "Dark Souls Trilogy (PS4 / PS5) — contenu additionnel intégré",
+  "platforms": ["PS4", "PS5"],
+  "total_trophies": 41,
+  "platinum_count": 1,
+  "gold_count": 2,
+  "silver_count": 20,
+  "bronze_count": 18,
+  "online_required": false,
+  "dlc_required_for_platinum": false,
+  "min_playthroughs": "2 parties complètes + début/milieu de 3e partie (NG++)",
+  "french_names_note": "Nombre (41) et rareté (1 Platine, 2 Or, 20 Argent, 18 Bronze) vérifiés sur Wikidot (page Trophies) et Fextralife. Les sites PSNProfiles, PSTHC, Exophase et TrueTrophies ayant retourné HTTP 403 lors de la lecture automatisée, les intitulés français exacts du PSN sont signalés « non vérifié » quand ils ne sont pas confirmés mot pour mot : l'intitulé officiel anglais est toujours affiché à côté après révélation.",
+  "sources": [
+    {
+      "label": "Wikidot — Trophies (PlayStation)",
+      "url": "https://darksouls.wikidot.com/trophies",
+      "status": "verifie",
+      "note": "Liste complète des 41 trophées PS avec rareté exacte."
+    },
+    {
+      "label": "Fextralife — Trophy and Achievement Guide",
+      "url": "https://darksouls.wiki.fextralife.com/Trophy+and+Achievement+Guide",
+      "status": "verifie",
+      "note": "Confirme 41 trophées, 0 trophée en ligne obligatoire, minimum 3e cycle."
+    },
+    {
+      "label": "PSTHC — Dark Souls Remastered (PS4)",
+      "url": "https://www.psthc.fr/jeu-ps4/dark-souls-remastered/guide-trophees.htm",
+      "status": "non_verifie",
+      "note": "Lecture directe bloquée (HTTP 403). Lien fourni pour vérification manuelle."
+    },
+    {
+      "label": "PSNProfiles — Dark Souls Guide",
+      "url": "https://psnprofiles.com/guide/1656-dark-souls-trophy-guide",
+      "status": "non_verifie",
+      "note": "Lecture directe bloquée (HTTP 403). Lien fourni pour vérification manuelle."
+    }
+  ],
+  "non_verified_points": [
+    "Intitulés français exacts PSN de certains trophées (PSTHC, Exophase et PSNProfiles bloqués en HTTP 403 à la vérification automatisée).",
+    "Durée exacte en heures (varie fortement selon l'expérience, les guides donnent une fourchette estimative).",
+    "Taux exacts d'obtention de certains butins aléatoires (non recoupés sur 2 sources dans ce premier lot)."
+  ],
+  "contradictions": [
+    "Le guide papier FuturePress mentionnait deux armes supplémentaires pour le trophée de collection d'armes rares ; Wikidot et Fextralife confirment tous deux qu'elles ne sont PAS requises.",
+    "Certains résumés en ligne affichent des répartitions de rareté erronées (ex. 5 Or) ou ajoutent des boss absents de la liste trophées : la liste vérifiée directement sur Wikidot/Fextralife compte bien 1 Platine, 2 Or, 20 Argent et 18 Bronze."
+  ]
+}

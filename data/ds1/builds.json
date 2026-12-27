@@ -1,0 +1,511 @@
+{
+  "game_version": "Dark Souls Remastered (PS4 / PS5 — Dark Souls Trilogy)",
+  "classes": [
+    {
+      "name_fr": "Pyromancien",
+      "name_en": "Pyromancer",
+      "level": 1,
+      "vit": 10,
+      "att": 12,
+      "end": 11,
+      "str_stat": 12,
+      "dex": 9,
+      "res": 12,
+      "int_stat": 10,
+      "fai": 8,
+      "best_for_styles": ["melee", "shield", "magic"],
+      "why_recommended": "Commence niveau 1 (maximum de liberté pour orienter tes stats sans points perdus), dispose déjà de la flamme de pyromancie et de 12 en Volonté.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Chevalier",
+      "name_en": "Knight",
+      "level": 5,
+      "vit": 14,
+      "att": 10,
+      "end": 10,
+      "str_stat": 11,
+      "dex": 11,
+      "res": 10,
+      "int_stat": 9,
+      "fai": 11,
+      "best_for_styles": ["shield", "melee"],
+      "why_recommended": "Plus haute Vitalité de départ (14), armure protectrice et 10 en Volonté pour intégrer facilement quelques sorts utilitaires ou de soin.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Bandit",
+      "name_en": "Bandit",
+      "level": 4,
+      "vit": 12,
+      "att": 8,
+      "end": 14,
+      "str_stat": 14,
+      "dex": 9,
+      "res": 11,
+      "int_stat": 8,
+      "fai": 10,
+      "best_for_styles": ["melee", "shield"],
+      "why_recommended": "Excellent départ Force/Endurance (14/14) pour porter rapidement de gros boucliers et des armes lourdes en solo.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Sorcier",
+      "name_en": "Sorcerer",
+      "level": 3,
+      "vit": 8,
+      "att": 15,
+      "end": 8,
+      "str_stat": 9,
+      "dex": 11,
+      "res": 8,
+      "int_stat": 15,
+      "fai": 8,
+      "best_for_styles": ["magic", "ranged"],
+      "why_recommended": "Commence directement avec 15 en Intelligence et 15 en Volonté — atteint immédiatement le seuil demandé pour une quête de vendeur de magie.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Chasseur",
+      "name_en": "Hunter",
+      "level": 4,
+      "vit": 11,
+      "att": 9,
+      "end": 11,
+      "str_stat": 12,
+      "dex": 14,
+      "res": 11,
+      "int_stat": 9,
+      "fai": 9,
+      "best_for_styles": ["ranged", "melee"],
+      "why_recommended": "Démarre avec un arc court, des flèches et un bon duo Dextérité/Force (14/12), pratique pour attirer les ennemis un par un et couper certaines queues.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Clerc",
+      "name_en": "Cleric",
+      "level": 2,
+      "vit": 11,
+      "att": 11,
+      "end": 9,
+      "str_stat": 12,
+      "dex": 8,
+      "res": 11,
+      "int_stat": 8,
+      "fai": 14,
+      "best_for_styles": ["shield", "magic"],
+      "why_recommended": "Démarre avec le miracle de soin et 14 en Foi, ce qui facilite la survie de début de partie et rapproche du prérequis du serment solaire.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    },
+    {
+      "name_fr": "Guerrier",
+      "name_en": "Warrior",
+      "level": 4,
+      "vit": 11,
+      "att": 8,
+      "end": 12,
+      "str_stat": 13,
+      "dex": 13,
+      "res": 11,
+      "int_stat": 9,
+      "fai": 9,
+      "best_for_styles": ["melee", "shield", "ranged"],
+      "why_recommended": "Statistiques polyvalentes Force/Dextérité (13/13) idéales pour équiper très tôt la grande majorité des armes et des boucliers.",
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Fextralife — Classes", "url": "https://darksouls.wiki.fextralife.com/Classes", "status": "verifie" }
+      ]
+    }
+  ],
+  "gifts": [
+    {
+      "id": "master_key",
+      "name_fr": "Passe-partout",
+      "name_en": "Master Key",
+      "safe_summary": "Ouvre de nombreuses portes et raccourcis dès le début. Recommandé pour un parcours platine rapide.",
+      "full_summary": "Considéré comme le cadeau le plus utile selon Wikidot pour accéder rapidement à des raccourcis et objets utiles. Se conserve même en NG+.",
+      "recommended_for_platinum": true,
+      "caution": "Pour un tout premier run découverte, évite de sauter des zones trop vite au risque de rater des objets/PNJ ou de tomber sur des ennemis trop forts.",
+      "sources": [
+        { "label": "Wikidot — Gifts", "url": "https://darksouls.wikidot.com/gifts", "status": "verifie" },
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "black_firebomb",
+      "name_fr": "Bombes incendiaires noires",
+      "name_en": "Black Firebomb",
+      "safe_summary": "10 projectiles explosifs puissants pour faciliter le tout premier combat ou vaincre un boss tôt.",
+      "full_summary": "Permet notamment de vaincre le tout premier boss dès la première rencontre pour récupérer son arme spéciale immédiatement (aussi obtenable plus tard en NG+).",
+      "recommended_for_platinum": false,
+      "caution": "Cadeau consommable : une fois utilisé, son avantage disparaît alors que le Passe-partout reste utile toute la partie.",
+      "sources": [
+        { "label": "Wikidot — Gifts", "url": "https://darksouls.wikidot.com/gifts", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "old_witch_ring",
+      "name_fr": "Vieil anneau de sorcière",
+      "name_en": "Old Witch's Ring",
+      "safe_summary": "Objet purement narratif permettant de comprendre un personnage caché.",
+      "full_summary": "Ne débloque aucun trophée ni serment supplémentaire et peut être obtenu en jeu via échange.",
+      "recommended_for_platinum": false,
+      "caution": "Utile uniquement si tu veux entendre ces dialogues supplémentaires dès le premier passage.",
+      "sources": [
+        { "label": "Wikidot — Gifts", "url": "https://darksouls.wikidot.com/gifts", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "tiny_beings_ring",
+      "name_fr": "Anneau du minuscule être",
+      "name_en": "Tiny Being's Ring",
+      "safe_summary": "Donne +5 % de PV max (contrairement à la description trompeuse du menu).",
+      "full_summary": "Le menu de création indique à tort une régénération continue des PV : selon Wikidot, l'effet réel est +5 % de PV maximum.",
+      "recommended_for_platinum": false,
+      "caution": "Faible utilité face au Passe-partout.",
+      "sources": [
+        { "label": "Wikidot — Gifts", "url": "https://darksouls.wikidot.com/gifts", "status": "verifie" }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "id": "solo_melee_shield",
+      "style_tags": ["melee", "shield"],
+      "label": "Solo — Corps à corps & Bouclier robuste",
+      "game_version": "Dark Souls Remastered (PS4/PS5)",
+      "meta_mode": "solo",
+      "summary_safe": "Approche la plus sûre pour découvrir le jeu et tenir jusqu'en NG++ : bonne Vitalité, bonne Endurance, bouclier à 100 % de blocage physique et arme polyvalente.",
+      "recommended_class": "Guerrier ou Bandit (ou Pyromancien si tu veux garder la flamme de départ).",
+      "recommended_gift": "Passe-partout (attention : explore tout même avec les raccourcis) — sinon Bombes incendiaires noires.",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Début (Zones 1–5)",
+          "level_range": "Niv. 1–25",
+          "priorities": [
+            { "stat": "VIT", "target": 20, "reason": "Marge d'erreur indispensable en découvrant les pièges et les boss." },
+            { "stat": "END", "target": 20, "reason": "Endurance = plus de blocages, d'attaques et de roulades rapides." },
+            { "stat": "FOR/DEX", "target": 16, "reason": "Atteindre simplement les prérequis d'équipement avant d'investir davantage." }
+          ],
+          "upgrade_priority": "Améliore ton arme principale en priorité (+5 puis +10) avec les éclats de titanite : le niveau d'arme compte beaucoup plus que les stats au début.",
+          "gear_safe": "Épée droite / hallebarde standard + bouclier moyen à 100 % de blocage physique + armure moyenne.",
+          "gear_spoiler": "Épée longue / Hallebarde / Claymore, Bouclier d'écu (Zone 1 retour) ou Bouclier du dragon / Chevalier noir si obtenu.",
+          "sources": [
+            { "label": "Fextralife — PvE Builds", "url": "https://darksouls.wiki.fextralife.com/PvE+Builds", "status": "non_verifie", "note": "Synthèse générale des paliers — pas de méta unique obligatoire." },
+            { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Milieu (Zones 6–10)",
+          "level_range": "Niv. 26–60",
+          "priorities": [
+            { "stat": "VIT", "target": 30, "reason": "Encaisser les combats majeurs de la zone 10." },
+            { "stat": "END", "target": 30, "reason": "Soutenir les enchaînements et garder une charge d'équipement confortable." },
+            { "stat": "FOR ou DEX", "target": 27, "reason": "Monter la stat principale de ton arme préférée (27 en Force à deux mains atteint déjà le palier 40 effectif)." }
+          ],
+          "upgrade_priority": "Passe ton arme principale en +10 (voie standard) pour ne jamais gaspiller les plaques rares sur un équipement temporaire.",
+          "gear_safe": "Arme principale +10, bouclier à haute stabilité, anneau d'endurance/poids (attention : un anneau très fort se casse si retiré).",
+          "gear_spoiler": "Claymore / Hallebarde du chevalier noir / Épée de chevalier noir, Bouclier de chevalier d'argent, Anneau de grâce et protection + Anneau de Havel.",
+          "sources": [
+            { "label": "Fextralife — PvE Builds", "url": "https://darksouls.wiki.fextralife.com/PvE+Builds", "status": "non_verifie" }
+          ]
+        },
+        {
+          "stage": "fin",
+          "stage_label": "Fin de NG (Zones 11–18)",
+          "level_range": "Niv. 61–90",
+          "priorities": [
+            { "stat": "VIT", "target": 40, "reason": "Survie confortable contre les derniers seigneurs." },
+            { "stat": "END", "target": 40, "reason": "Plafond de jauge d'endurance avant rendement décroissant." },
+            { "stat": "INT ou FOI", "target": 15, "reason": "Uniquement si tu veux débloquer la progression d'un vendeur de sorcellerie (15 INT) ou rejoindre plus vite le serment solaire (25 FOI)." }
+          ],
+          "upgrade_priority": "Monte ton arme principale jusqu'à +15 avant de lancer le NG+ (les braises sont perdues au changement de cycle).",
+          "gear_safe": "Arme principale +15, bouclier stable + armure à équilibre élevé contre les coups lourds.",
+          "gear_spoiler": "Arme principale +15, set lourd pour le boss des Abysses (ex. ensemble de Havel), anneau abyssal obligatoire.",
+          "sources": [
+            { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "ng_plus",
+          "stage_label": "NG+ et NG++ (fin du platine)",
+          "level_range": "Niv. 91–125",
+          "priorities": [
+            { "stat": "VIT", "target": 45, "reason": "Les dégâts ennemis augmentent fortement entre NG et NG+ (×1,37 à ×2,4 selon Wikidot)." },
+            { "stat": "FOR/DEX", "target": 40, "reason": "Atteindre le rendement optimal de ton arme pour écourter les combats de NG+ / NG++." }
+          ],
+          "upgrade_priority": "Ne gaspille pas tes matériaux : utilise uniquement les armes déjà préparées en +10 en NG pour forger les dernières armes de boss.",
+          "gear_safe": "Équipement déjà finalisé + éventuel buff de pyromancie (aucun prérequis de stats).",
+          "gear_spoiler": "Gant de pyromancie amélioré + Puissance intérieure (Power Within) pour accélérer les boss en NG+ et NG++.",
+          "sources": [
+            { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+          ]
+        }
+      ],
+      "alternatives": [
+        "Arme de chevalier noir (très forte en NG mais dépend d'un butin aléatoire ou du NG+).",
+        "Pyromancie en complément : ne demande aucune stat (hors emplacements de Volonté) et fonctionne avec tout build corps à corps.",
+        "Build Force pur (marteau/espadon lourd) au lieu de Dextérité."
+      ],
+      "source_divergences": [
+        "Certains guides privilégient 40 en Force/Dextérité dès le NG ; d'autres conseillent d'abord 30–40 en Vitalité/Endurance et l'amélioration d'arme. Les deux fonctionnent : le platine solo privilégie la survie."
+      ],
+      "sources": [
+        { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" },
+        { "label": "Fextralife — PvE Builds", "url": "https://darksouls.wiki.fextralife.com/PvE+Builds", "status": "non_verifie" }
+      ]
+    },
+    {
+      "id": "solo_magic_ranged",
+      "style_tags": ["magic", "ranged"],
+      "label": "Solo — Magie (Sorcellerie / Pyromancie) & Distance",
+      "game_version": "Dark Souls Remastered (PS4/PS5)",
+      "meta_mode": "solo",
+      "summary_safe": "Très efficace en solo contre la plupart des boss grâce aux dégâts à distance, tout en facilitant les prérequis de la quête de sorcellerie.",
+      "recommended_class": "Sorcier (ou Pyromancien si tu veux privilégier le feu).",
+      "recommended_gift": "Passe-partout (accès rapide aux raccourcis).",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Début (Zones 1–5)",
+          "level_range": "Niv. 1–25",
+          "priorities": [
+            { "stat": "INT", "target": 18, "reason": "Débloque déjà les premiers sorts puissants et valide le prérequis de quête (15 INT)." },
+            { "stat": "ATT", "target": 16, "reason": "Plus d'emplacements de sorts pour ne pas manquer de charges." },
+            { "stat": "VIT", "target": 16, "reason": "Compense le peu de PV de départ du Sorcier." }
+          ],
+          "upgrade_priority": "Sauve les vendeurs de sorcellerie très tôt et achète leurs sorts de base avant d'investir dans une arme magique.",
+          "gear_safe": "Catalyseur de départ + arme légère de secours + anneau amplifiant les sorts.",
+          "gear_spoiler": "Flèche d'âme lourde / Grande flèche d'âme, Anneau du dragon rugissant (Griggs).",
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Milieu (Zones 6–10)",
+          "level_range": "Niv. 26–60",
+          "priorities": [
+            { "stat": "INT", "target": 36, "reason": "Atteint le prérequis de la grande lance magique." },
+            { "stat": "VIT", "target": 25, "reason": "Évite de mourir en un coup dans les zones avancées." },
+            { "stat": "END", "target": 20, "reason": "Mobilité et esquive." }
+          ],
+          "upgrade_priority": "Garde des éclats bleus pour une arme secondaire Magique/Enchantée pour les trophées de forge.",
+          "gear_safe": "Catalyseur intermédiaire + arme magique/enchantée de secours + couvre-chef amplifiant la magie.",
+          "gear_spoiler": "Lance d'âme (Soul Spear), Couronne de Crépuscule (Dusk), Épée longue enchantée.",
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "fin",
+          "stage_label": "Fin de NG (Zones 11–18)",
+          "level_range": "Niv. 61–95",
+          "priorities": [
+            { "stat": "INT", "target": 44, "reason": "Prérequis de la version cristalline du sort majeur (50 INT seulement si tu veux lancer le sort ultime en combat)." },
+            { "stat": "VIT", "target": 35, "reason": "Marge face aux boss finaux." }
+          ],
+          "upgrade_priority": "Économise la plaque bleue jusqu'au dernier moment pour choisir ton arme principale Magique/Enchantée.",
+          "gear_safe": "Meilleur catalyseur + sorts de cristal de fin de quête + arme de mêlée secondaire (utile si ennemi résistant à la magie).",
+          "gear_spoiler": "Lance d'âme de cristal, Catalyseur de Logan / cristallisé, Épée du clair de lune (queue coupée).",
+          "sources": [
+            { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" },
+            { "label": "Wikidot — Rare Weapons", "url": "https://darksouls.wikidot.com/rare-weapons", "status": "verifie" }
+          ]
+        },
+        {
+          "stage": "ng_plus",
+          "stage_label": "NG+ et NG++",
+          "level_range": "Niv. 96–130",
+          "priorities": [
+            { "stat": "INT", "target": 50, "reason": "Exploite pleinement le meilleur sort de la quête du sorcier." },
+            { "stat": "VIT", "target": 40, "reason": "Sécurité contre les dégâts accrus en NG+ / NG++." }
+          ],
+          "upgrade_priority": "Récupère une seconde copie des sorts clés en NG+ pour doubler tes charges avant les boss.",
+          "gear_safe": "Doubles copies des sorts offensifs majeurs + pyromancie pour les boss résistants à la magie.",
+          "gear_spoiler": "2x Lance d'âme / Lance de cristal + Anneau du dragon rugissant + Couronne de Crépuscule.",
+          "sources": [
+            { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+          ]
+        }
+      ],
+      "alternatives": [
+        "Build Foi + Miracles (plus lent au début mais excellent en soutien coopératif).",
+        "Pyromancie pure + Dextérité (la Dextérité accélère aussi légèrement les incantations selon les guides communautaires — non vérifié à 2 sources ici)."
+      ],
+      "source_divergences": [
+        "Pour couper les queues des boss (trophée d'armes rares), la magie pure est parfois moins pratique qu'une arme de mêlée : garde toujours une arme physique secondaire améliorée."
+      ],
+      "sources": [
+        { "label": "Wikidot — Sorceries", "url": "https://darksouls.wikidot.com/sorceries", "status": "verifie" },
+        { "label": "Fextralife — Trophy Guide", "url": "https://darksouls.wiki.fextralife.com/Trophy+and+Achievement+Guide", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "online_pvp_meta",
+      "style_tags": ["melee", "shield", "magic", "ranged"],
+      "label": "En ligne — Méta coopération / PvP (Remastered)",
+      "game_version": "Dark Souls Remastered (PS4/PS5)",
+      "meta_mode": "online",
+      "summary_safe": "Séparée de la méta solo ! Utile uniquement si tu actives PS Plus et souhaites aider d'autres joueurs (réduire le prérequis du serment solaire ou obtenir des objets de serment plus vite).",
+      "recommended_class": "Pyromancien, Guerrier ou Sorcier selon ton orientation.",
+      "recommended_gift": "Passe-partout.",
+      "tiers": [
+        {
+          "stage": "debut",
+          "stage_label": "Coopération précoce",
+          "level_range": "Niv. 15–35",
+          "priorities": [
+            { "stat": "VIT", "target": 20, "reason": "Tenir face aux envahisseurs." },
+            { "stat": "END", "target": 20, "reason": "Équilibre et esquives rapides." }
+          ],
+          "upgrade_priority": "Sur Dark Souls Remastered, le matchmaking tient compte aussi du niveau d'amélioration de ton arme (weapon matchmaking) : ne monte pas une arme trop vite si tu veux aider dans les premières zones.",
+          "gear_safe": "Arme modérément améliorée adaptée à la zone d'invocation.",
+          "gear_spoiler": "Évite de ramasser trop tôt une arme unique (+5 équivalent) si tu veux être invoqué facilement sur les premiers boss.",
+          "sources": [
+            { "label": "Fextralife — PvP Builds", "url": "https://darksouls.wiki.fextralife.com/PvP+Builds", "status": "non_verifie", "note": "Page de guides communautaires — plusieurs variantes coexistent." }
+          ]
+        },
+        {
+          "stage": "milieu",
+          "stage_label": "Coopération milieu de jeu",
+          "level_range": "Niv. 45–65",
+          "priorities": [
+            { "stat": "VIT", "target": 35, "reason": "Survivre aux duels PvP et boss en duo." },
+            { "stat": "END", "target": 30, "reason": "Stamina et armure à équilibre moyen." }
+          ],
+          "upgrade_priority": "Privilégie un équipement polyvalent et résistant plutôt que des armes fragiles (évite la voie Cristal en PvP).",
+          "gear_safe": "Arme standard fiable + bouclier stable + soins rapides.",
+          "gear_spoiler": "Arme +10 à +15 selon la zone ; les joueurs en ligne s'arrêtent souvent vers SL 120–125 pour les duels organisés.",
+          "sources": [
+            { "label": "Fextralife — PvP Builds", "url": "https://darksouls.wiki.fextralife.com/PvP+Builds", "status": "non_verifie" }
+          ]
+        }
+      ],
+      "alternatives": [
+        "Si tu joues sans PS Plus, ignore entièrement cette méta : aucun trophée n'exige le jeu en ligne."
+      ],
+      "source_divergences": [
+        "La communauté PvP débat entre le palier SL 120, SL 125 et SL 135 — pour le platine, il n'y a aucune limite de niveau à respecter."
+      ],
+      "sources": [
+        { "label": "Fextralife — PvP Builds", "url": "https://darksouls.wiki.fextralife.com/PvP+Builds", "status": "non_verifie" },
+        { "label": "Wikidot — Covenants", "url": "https://darksouls.wikidot.com/covenants", "status": "verifie" }
+      ]
+    }
+  ],
+  "upgrade_rules": [
+    {
+      "id": "upg_std",
+      "safe_title": "Voie standard (+15)",
+      "real_title": "Renfort Standard +15 (Strongest Weapon)",
+      "trophy_id": "t_upg_std",
+      "path_summary": "Forgeron principal (paroisse) + Grande braise + Très grande braise + Plaque de titanite.",
+      "material_warning": "Priorité n°1 pour ton arme principale ! Les plaques sont très rares (2 garanties dans le jeu de base par cycle).",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" },
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "upg_raw",
+      "safe_title": "Voie brute (+5)",
+      "real_title": "Renfort Brut +5 (Raw Weapon)",
+      "trophy_id": "t_upg_raw",
+      "path_summary": "Depuis +5 avec la Grande braise chez le forgeron principal (ne demande pas de plaque rare).",
+      "material_warning": "À faire sur une arme secondaire jetable pour ne pas bloquer la montée +15 de ton arme principale.",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "upg_crystal",
+      "safe_title": "Voie cristal (+5)",
+      "real_title": "Renfort Cristal +5 (Crystal Weapon)",
+      "trophy_id": "t_upg_crystal",
+      "path_summary": "Depuis +10 avec la braise de cristal chez le forgeron géant (zone 10) + Plaque de titanite.",
+      "material_warning": "Irréparable classiquement ! Utilise une arme sacrificielle ou recharge une copie de sauvegarde après le trophée.",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "upg_lightning",
+      "safe_title": "Voie foudre (+5)",
+      "real_title": "Renfort Foudre +5 (Lightning Weapon)",
+      "trophy_id": "t_upg_lightning",
+      "path_summary": "Depuis +10 chez le forgeron géant (zone 10) + Plaque de titanite.",
+      "material_warning": "Ne dépense pas ta plaque standard ici si tu as encore besoin de Standard +15 ou Cristal +5 sans sauvegarde.",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — Trophies", "url": "https://darksouls.wikidot.com/trophies", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "upg_magic_enchanted",
+      "safe_title": "Voies magique (+10) et enchantée (+5)",
+      "real_title": "Magique +10 & Enchantée +5",
+      "trophy_id": "t_upg_magic",
+      "path_summary": "Forgeron sous le hub : braise magique / grande braise magique / braise enchantée + Plaque bleue.",
+      "material_warning": "1 seule plaque bleue garantie par cycle dans le jeu de base (2 avec DLC).",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "upg_divine_occult",
+      "safe_title": "Voies divine (+10) et occulte (+5)",
+      "real_title": "Divine +10 & Occulte +5",
+      "trophy_id": "t_upg_divine",
+      "path_summary": "Forgeron principal : braise divine / grande braise divine / braise noire + Plaque blanche.",
+      "material_warning": "1 seule plaque blanche garantie par cycle dans le jeu de base (2 avec DLC). Prépare une arme divine +5 tôt pour les souterrains.",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    },
+    {
+      "id": "upg_fire_chaos",
+      "safe_title": "Voies feu (+10) et chaos (+5)",
+      "real_title": "Feu +10 & Chaos +5",
+      "trophy_id": "t_upg_fire",
+      "path_summary": "Forgeron des souterrains funéraires : grande braise de feu / braise du chaos + Plaque rouge.",
+      "material_warning": "2 plaques rouges garanties par cycle dans le jeu de base : faisables sans sauvegarde dès le NG.",
+      "verified": true,
+      "sources": [
+        { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+      ]
+    }
+  ],
+  "general_sources": [
+    { "label": "Wikidot — Classes", "url": "https://darksouls.wikidot.com/classes", "status": "verifie" },
+    { "label": "Wikidot — Gifts", "url": "https://darksouls.wikidot.com/gifts", "status": "verifie" },
+    { "label": "Wikidot — Upgrades", "url": "https://darksouls.wikidot.com/upgrade", "status": "verifie" },
+    { "label": "Wikidot — New Game Plus", "url": "https://darksouls.wikidot.com/new-game-plus", "status": "verifie" }
+  ]
+}
